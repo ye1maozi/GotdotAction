@@ -50,4 +50,4 @@
 
 安装 Godot 4.8 标准版及对应的 Web 导出模板。在项目目录运行 `./tools/build_web.ps1 -Godot <Godot可执行文件>`。脚本从当前 Git 提交提取游戏运行文件并导出到 `exports/web/`。再次构建可用 `-OutputDirectory` 指定另一个空目录。
 
-网页包使用单线程导出，发布时将整个输出目录作为静态站点托管。GitHub Pages 使用 `gh-pages` 分支根目录。浏览器存档存在访问该站点的浏览器内。[在线版](https://ye1maozi.github.io/GotdotAction/)
+网页包使用单线程导出，发布时将输出目录中的 `index.*` 和 `.nojekyll` 作为静态站点托管。GitHub Pages 使用 `gh-pages` 分支根目录。浏览器存档存在访问该站点的浏览器内。[在线版](https://ye1maozi.github.io/GotdotAction/)

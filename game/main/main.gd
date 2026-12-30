@@ -7,6 +7,10 @@ var menu_fx: SceneFeedback
 
 
 func _ready() -> void:
+	if OS.has_feature("web"):
+		var web_font := load("res://assets/fonts/GotdotSansSC-Regular.ttf") as Font
+		ThemeDB.get_default_theme().default_font = web_font
+		ThemeDB.fallback_font = web_font
 	menu_fx = GameFeel
 	menu_fx.bind(self, Sfx, SaveManager.options)
 	SaveManager.options.load_all()

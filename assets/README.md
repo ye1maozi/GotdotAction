@@ -15,6 +15,8 @@
 
 现行 PNG 与音频共 8,387,776 字节（约 8.00 MiB），比替换前减少 90.8%。传送点沿用 64×64 画布，采用青色符文环。法球分别提供 16×16 背包图标和 9×9 手持贴图。
 
+Web 界面使用 Gotdot Sans SC。它基于 Noto Sans SC 的常规字重，保留了项目使用的字符和 GB2312 常用字，按 SIL Open Font License 1.1 分发。[字体上游](https://github.com/google/fonts/tree/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc) · [授权文本](licenses/gotdot-sans-sc-ofl.txt)
+
 `assets_original_backup/` 是本地素材备份，已加入 Git 忽略规则。运行项目使用仓库中的 `assets/`。地图按 32 像素网格计算通行和导航。
 
 持有本地备份时，可运行 `python tools/assets/check_theme.py assets_original_backup/assets assets` 对比资源。图形与玩法验证用 PowerShell 运行 `./tests/run.ps1 -All -Render`。

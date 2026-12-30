@@ -51,7 +51,7 @@ func _ready() -> void:
 	left.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
 	left.position = Vector2(10, 10)
 	add_child(left)
-	var ver := UiKit.label(VERSION, 11, UiKit.DIM)
+	var ver := UiKit.label("Web · 浏览器存档" if OS.has_feature("web") else VERSION, 11, UiKit.DIM)
 	ver.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	left.add_child(ver)
 

@@ -62,6 +62,7 @@ try {
     }
     [IO.File]::WriteAllText((Join-Path $site '.nojekyll'), '')
     [IO.Directory]::CreateDirectory($output) | Out-Null
+    [IO.File]::WriteAllText((Join-Path $output '.gdignore'), '')
     foreach ($file in Get-ChildItem -LiteralPath $site -File -Force) {
         Copy-Item -LiteralPath $file.FullName -Destination (Join-Path $output $file.Name)
     }
