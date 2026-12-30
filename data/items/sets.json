@@ -1,0 +1,1359 @@
+[
+ {
+  "id": "set_storm",
+  "name": "风暴之主",
+  "pieces": [
+   {
+    "id": "s_storm_crown",
+    "name": "风暴之冠",
+    "base": "bonehelm_2",
+    "req_level": 18,
+    "mods": [
+     {
+      "stat": "skill_whirlwind",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "stat": "life_max",
+      "min": 11,
+      "max": 11,
+      "unit": "life"
+     },
+     {
+      "stat": "res_light",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_storm_mail",
+    "name": "风暴之铠",
+    "base": "chain_2",
+    "req_level": 18,
+    "mods": [
+     {
+      "stat": "armor_flat",
+      "min": 15,
+      "max": 15,
+      "unit": "armor"
+     },
+     {
+      "stat": "life_max",
+      "min": 15,
+      "max": 15,
+      "unit": "life"
+     },
+     {
+      "stat": "res_light",
+      "min": 20,
+      "max": 20
+     }
+    ]
+   },
+   {
+    "id": "s_storm_grip",
+    "name": "风暴之戒",
+    "base": "ring",
+    "req_level": 18,
+    "mods": [
+     {
+      "stat": "atk_speed",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "light_dmg",
+      "min": 6,
+      "max": 6,
+      "unit": "hit"
+     }
+    ]
+   },
+   {
+    "id": "s_storm_cord",
+    "name": "风暴之束",
+    "base": "girdle_2",
+    "req_level": 18,
+    "mods": [
+     {
+      "stat": "resource_max",
+      "min": 15,
+      "max": 15
+     },
+     {
+      "stat": "res_light",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "text": "+闪电伤害（约参照一刀的 5%，随等级涨）",
+    "mods": [
+     {
+      "stat": "light_dmg",
+      "value": 5,
+      "unit": "hit"
+     }
+    ]
+   },
+   {
+    "count": 3,
+    "text": "技能的怒气消耗 -25%；弱版特效：旋风斩期间，每 1 秒向附近最多 2 个敌人释放连锁闪电",
+    "mods": [
+     {
+      "stat": "cost_reduction",
+      "value": 25
+     }
+    ],
+    "effect": "whirlwind_chain_lightning",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "text": "完整版特效：旋风斩期间，每 0.5 秒向附近最多 3 个敌人释放连锁闪电",
+    "effect": "whirlwind_chain_lightning"
+   }
+  ]
+ },
+ {
+  "id": "set_stargazer",
+  "name": "观星者",
+  "pieces": [
+   {
+    "id": "s_star_hood",
+    "name": "观星者的兜帽",
+    "base": "cap_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "skill_thunderstorm",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "stat": "life_max",
+      "min": 8,
+      "max": 8,
+      "unit": "life"
+     },
+     {
+      "stat": "res_light",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_star_robe",
+    "name": "观星者的长袍",
+    "base": "leather_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 10,
+      "max": 10,
+      "unit": "life"
+     },
+     {
+      "stat": "armor_pct",
+      "min": 20,
+      "max": 20
+     },
+     {
+      "stat": "res_light",
+      "min": 20,
+      "max": 20
+     }
+    ]
+   },
+   {
+    "id": "s_star_gloves",
+    "name": "观星者的手套",
+    "base": "gloves_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "spell_dmg",
+      "min": 5,
+      "max": 5
+     },
+     {
+      "stat": "res_light",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_star_orb",
+    "name": "观星者的星坠",
+    "base": "amulet",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "spell_dmg",
+      "min": 18,
+      "max": 18
+     },
+     {
+      "stat": "cast_speed",
+      "min": 6,
+      "max": 6
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "text": "+10% 法术增强",
+    "mods": [
+     {
+      "stat": "spell_dmg",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "count": 3,
+    "text": "感电导电多跳 1 个敌人；弱版特效：雷暴的雷云大一些（+15%）",
+    "mods": [
+     {
+      "stat": "shock_jumps",
+      "value": 1
+     }
+    ],
+    "effect": "storm_jump",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "text": "完整版特效：雷暴的雷云更大，劈中感电的敌人时再跳一下",
+    "effect": "storm_jump"
+   }
+  ]
+ },
+ {
+  "id": "set_ember_priest",
+  "name": "余烬祭司",
+  "pieces": [
+   {
+    "id": "s_ember_hood",
+    "name": "余烬祭司的兜帽",
+    "base": "cap_1",
+    "req_level": 26,
+    "mods": [
+     {
+      "stat": "regen_pct",
+      "min": 50,
+      "max": 50
+     },
+     {
+      "stat": "life_max",
+      "min": 8,
+      "max": 8,
+      "unit": "life"
+     },
+     {
+      "stat": "res_fire",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_ember_robe",
+    "name": "余烬祭司的长袍",
+    "base": "leather_1",
+    "req_level": 26,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 10,
+      "max": 10,
+      "unit": "life"
+     },
+     {
+      "stat": "armor_pct",
+      "min": 20,
+      "max": 20
+     },
+     {
+      "stat": "burn_dmg",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_ember_gloves",
+    "name": "余烬祭司的手套",
+    "base": "gloves_1",
+    "req_level": 26,
+    "mods": [
+     {
+      "stat": "cost_reduction",
+      "min": 8,
+      "max": 8
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "res_fire",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_ember_ring",
+    "name": "余烬祭司的指环",
+    "base": "ring",
+    "req_level": 26,
+    "mods": [
+     {
+      "stat": "regen_pct",
+      "min": 40,
+      "max": 40
+     },
+     {
+      "stat": "spell_dmg",
+      "min": 6,
+      "max": 6
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "mods": [
+     {
+      "stat": "regen_pct",
+      "value": 60
+     }
+    ],
+    "text": "+60% 法力回复"
+   },
+   {
+    "count": 3,
+    "mods": [
+     {
+      "stat": "regen_pct",
+      "value": 50
+     }
+    ],
+    "text": "+50% 法力回复；弱版特效：火焰法术打死一个敌人回 1.5% 法力（同一下最多算 5 个）",
+    "effect": "ember_kill_mana",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "mods": [
+     {
+      "stat": "cost_reduction",
+      "value": 15
+     }
+    ],
+    "effect": "ember_kill_mana",
+    "text": "技能法力消耗 -15%；完整版特效：火焰法术打死一个敌人回 3% 法力（同一下最多算 5 个）"
+   }
+  ]
+ },
+ {
+  "id": "set_thunder_walker",
+  "name": "雷行者",
+  "pieces": [
+   {
+    "id": "s_walker_gloves",
+    "name": "雷行者的手套",
+    "base": "gloves_1",
+    "req_level": 30,
+    "mods": [
+     {
+      "stat": "atk_speed",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "res_light",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_walker_boots",
+    "name": "雷行者的长靴",
+    "base": "boots_1",
+    "req_level": 30,
+    "mods": [
+     {
+      "stat": "atk_speed",
+      "min": 3,
+      "max": 3
+     },
+     {
+      "stat": "move_speed",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "res_light",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_walker_sash",
+    "name": "雷行者的腰带",
+    "base": "sash_1",
+    "req_level": 30,
+    "mods": [
+     {
+      "stat": "atk_speed",
+      "min": 5,
+      "max": 5
+     },
+     {
+      "stat": "life_max",
+      "min": 8,
+      "max": 8,
+      "unit": "life"
+     },
+     {
+      "stat": "res_cold",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_walker_ring",
+    "name": "雷行者的指环",
+    "base": "ring",
+    "req_level": 30,
+    "mods": [
+     {
+      "stat": "atk_speed",
+      "min": 5,
+      "max": 5
+     },
+     {
+      "stat": "cast_speed",
+      "min": 5,
+      "max": 5
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "mods": [
+     {
+      "stat": "atk_speed",
+      "value": 8
+     }
+    ],
+    "text": "+8% 攻击速度"
+   },
+   {
+    "count": 3,
+    "mods": [
+     {
+      "stat": "cast_speed",
+      "value": 8
+     }
+    ],
+    "text": "+8% 施法速度；弱版特效：连锁闪电的法力消耗 -25%，每第 5 次多射一条",
+    "effect": "chain_rapid",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "mods": [],
+    "effect": "chain_rapid",
+    "text": "完整版特效：连锁闪电的法力消耗减半，每第 3 次多射一条"
+   }
+  ]
+ },
+ {
+  "id": "set_mourner",
+  "name": "送葬人",
+  "pieces": [
+   {
+    "id": "s_mourn_hood",
+    "name": "送葬人的兜帽",
+    "base": "cap_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "skill_amplify",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "stat": "life_max",
+      "min": 8,
+      "max": 8,
+      "unit": "life"
+     },
+     {
+      "stat": "res_cold",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_mourn_robe",
+    "name": "送葬人的长袍",
+    "base": "leather_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 10,
+      "max": 10,
+      "unit": "life"
+     },
+     {
+      "stat": "armor_pct",
+      "min": 20,
+      "max": 20
+     },
+     {
+      "stat": "res_poison",
+      "min": 20,
+      "max": 20
+     }
+    ]
+   },
+   {
+    "id": "s_mourn_gloves",
+    "name": "送葬人的布靴",
+    "base": "boots_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "crit_chance",
+      "min": 2,
+      "max": 2
+     },
+     {
+      "stat": "res_fire",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_mourn_skull",
+    "name": "送葬人的念珠",
+    "base": "amulet",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "spell_dmg",
+      "min": 18,
+      "max": 18
+     },
+     {
+      "stat": "curse_area",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "text": "+20% 诅咒时间",
+    "mods": [
+     {
+      "stat": "curse_time",
+      "value": 20
+     }
+    ]
+   },
+   {
+    "count": 3,
+    "text": "+10% 法术增强；弱版特效：一个敌人能同时挂两个诅咒（第二个只挂一半的时间）",
+    "mods": [
+     {
+      "stat": "spell_dmg",
+      "value": 10
+     }
+    ],
+    "effect": "two_curses",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "text": "完整版特效：一个敌人能同时挂两个诅咒",
+    "effect": "two_curses"
+   }
+  ]
+ },
+ {
+  "id": "set_dancer",
+  "name": "剑舞者",
+  "pieces": [
+   {
+    "id": "s_dance_helm",
+    "name": "剑舞者的头盔",
+    "base": "cap_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "phys_pct",
+      "min": 8,
+      "max": 8
+     },
+     {
+      "stat": "atk_speed",
+      "min": 3,
+      "max": 3
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     }
+    ]
+   },
+   {
+    "id": "s_dance_wrist",
+    "name": "剑舞者的护腕",
+    "base": "gauntlets_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "atk_speed",
+      "min": 6,
+      "max": 6
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "crit_chance",
+      "min": 2,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "id": "s_dance_boots",
+    "name": "剑舞者的软靴",
+    "base": "boots_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "move_speed",
+      "min": 12,
+      "max": 12
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "res_cold",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_dance_sash",
+    "name": "剑舞者的腰带",
+    "base": "sash_1",
+    "req_level": 22,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 8,
+      "max": 8,
+      "unit": "life"
+     },
+     {
+      "stat": "crit_dmg",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "res_fire",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "text": "+5% 攻击速度",
+    "mods": [
+     {
+      "stat": "atk_speed",
+      "value": 5
+     }
+    ]
+   },
+   {
+    "count": 3,
+    "text": "+3% 暴击率；弱版特效：狂乱的层数上限 +1，满层时每 4 下朝前放一道剑气",
+    "mods": [
+     {
+      "stat": "crit_chance",
+      "value": 3
+     }
+    ],
+    "effect": "frenzy_more",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "text": "完整版特效：狂乱的层数上限 +2，满层时每 2 下朝前放一道剑气（1.5 倍武器伤害，能穿过一排敌人）",
+    "effect": "frenzy_more"
+   }
+  ]
+ },
+ {
+  "id": "set_wanderer",
+  "name": "流浪者",
+  "pieces": [
+   {
+    "id": "s_wander_ring",
+    "name": "流浪者的指环",
+    "base": "ring",
+    "req_level": 16,
+    "mods": [
+     {
+      "stat": "res_all",
+      "min": 8,
+      "max": 8
+     },
+     {
+      "stat": "magic_find",
+      "min": 10,
+      "max": 10
+     }
+    ]
+   },
+   {
+    "id": "s_wander_charm",
+    "name": "流浪者的护符",
+    "base": "amulet",
+    "req_level": 16,
+    "mods": [
+     {
+      "stat": "res_all",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     }
+    ]
+   },
+   {
+    "id": "s_wander_boots",
+    "name": "流浪者的旧靴",
+    "base": "boots_1",
+    "req_level": 16,
+    "mods": [
+     {
+      "stat": "move_speed",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "res_fire",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "res_cold",
+      "min": 10,
+      "max": 10
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "text": "+8% 全抗性；弱版特效：受到某种元素伤害以后，5 秒里这种抗性 +12%（不超过上限）",
+    "mods": [
+     {
+      "stat": "res_all",
+      "value": 8
+     }
+    ],
+    "effect": "elem_ward",
+    "effect_level": 1
+   },
+   {
+    "count": 3,
+    "text": "完整版特效：受到某种元素伤害以后，5 秒里这种抗性 +25%（不超过上限）",
+    "effect": "elem_ward"
+   }
+  ]
+ },
+ {
+  "id": "set_bone_speaker",
+  "name": "骨语者",
+  "pieces": [
+   {
+    "id": "s_bspk_robe",
+    "name": "骨语者的长袍",
+    "base": "leather_1",
+    "req_level": 26,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 10,
+      "max": 10,
+      "unit": "life"
+     },
+     {
+      "stat": "armor_pct",
+      "min": 20,
+      "max": 20
+     },
+     {
+      "stat": "res_cold",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_bspk_gloves",
+    "name": "骨语者的手套",
+    "base": "gloves_1",
+    "req_level": 26,
+    "mods": [
+     {
+      "stat": "cast_speed",
+      "min": 6,
+      "max": 6
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "res_poison",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_bspk_boots",
+    "name": "骨语者的骨靴",
+    "base": "boots_1",
+    "req_level": 26,
+    "mods": [
+     {
+      "stat": "move_speed",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "res_fire",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_bspk_flute",
+    "name": "骨语者的骨笛",
+    "base": "amulet",
+    "req_level": 26,
+    "mods": [
+     {
+      "stat": "spell_dmg",
+      "min": 14,
+      "max": 14
+     },
+     {
+      "stat": "skill_bone_spear",
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "mods": [
+     {
+      "stat": "spell_dmg",
+      "value": 10
+     }
+    ],
+    "text": "+10% 法术增强"
+   },
+   {
+    "count": 3,
+    "mods": [
+     {
+      "stat": "extra_proj",
+      "value": 1
+     }
+    ],
+    "text": "投射技能多射 1 发；弱版特效：骨矛出手时 12% 几率紧跟着再射一根",
+    "effect": "bone_echo",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "mods": [],
+    "effect": "bone_echo",
+    "text": "完整版特效：骨矛出手时 25% 几率紧跟着再射一根"
+   }
+  ]
+ },
+ {
+  "id": "set_night_watch",
+  "name": "守夜人",
+  "pieces": [
+   {
+    "id": "s_watch_hood",
+    "name": "守夜人的兜帽",
+    "base": "cap_1",
+    "req_level": 24,
+    "mods": [
+     {
+      "stat": "regen_pct",
+      "min": 20,
+      "max": 20
+     },
+     {
+      "stat": "life_max",
+      "min": 8,
+      "max": 8,
+      "unit": "life"
+     },
+     {
+      "stat": "res_cold",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_watch_gloves",
+    "name": "守夜人的手套",
+    "base": "gloves_1",
+    "req_level": 24,
+    "mods": [
+     {
+      "stat": "cost_reduction",
+      "min": 8,
+      "max": 8
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "res_light",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_watch_sash",
+    "name": "守夜人的腰绳",
+    "base": "sash_1",
+    "req_level": 24,
+    "mods": [
+     {
+      "stat": "regen_pct",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "life_max",
+      "min": 8,
+      "max": 8,
+      "unit": "life"
+     },
+     {
+      "stat": "res_fire",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_watch_ring",
+    "name": "守夜人的指环",
+    "base": "ring",
+    "req_level": 24,
+    "mods": [
+     {
+      "stat": "regen_pct",
+      "min": 15,
+      "max": 15
+     },
+     {
+      "stat": "spell_dmg",
+      "min": 6,
+      "max": 6
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "mods": [
+     {
+      "stat": "regen_pct",
+      "value": 25
+     }
+    ],
+    "text": "+25% 法力回复"
+   },
+   {
+    "count": 3,
+    "mods": [
+     {
+      "stat": "cost_reduction",
+      "value": 10
+     }
+    ],
+    "text": "技能法力消耗 -10%；弱版特效：白骨法术、尸爆打死一个敌人回 1.5% 法力（同一下最多算 5 个）",
+    "effect": "watch_kill_mana",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "mods": [],
+    "effect": "watch_kill_mana",
+    "text": "完整版特效：白骨法术、尸爆打死一个敌人回 3% 法力（同一下最多算 5 个）"
+   }
+  ]
+ },
+ {
+  "id": "set_legion",
+  "name": "亡军统帅",
+  "pieces": [
+   {
+    "id": "s_legion_crown",
+    "name": "亡军统帅的骨冠",
+    "base": "cap_1",
+    "req_level": 30,
+    "mods": [
+     {
+      "stat": "skill_raise_skeleton",
+      "min": 1,
+      "max": 1
+     },
+     {
+      "stat": "life_max",
+      "min": 8,
+      "max": 8,
+      "unit": "life"
+     },
+     {
+      "stat": "res_poison",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_legion_robe",
+    "name": "亡军统帅的战袍",
+    "base": "leather_1",
+    "req_level": 30,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 10,
+      "max": 10,
+      "unit": "life"
+     },
+     {
+      "stat": "armor_pct",
+      "min": 20,
+      "max": 20
+     },
+     {
+      "stat": "minion_life",
+      "min": 15,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "id": "s_legion_boots",
+    "name": "亡军统帅的长靴",
+    "base": "boots_1",
+    "req_level": 30,
+    "mods": [
+     {
+      "stat": "minion_speed",
+      "min": 4,
+      "max": 4
+     },
+     {
+      "stat": "life_max",
+      "min": 6,
+      "max": 6,
+      "unit": "life"
+     },
+     {
+      "stat": "minion_life",
+      "min": 10,
+      "max": 10
+     }
+    ]
+   },
+   {
+    "id": "s_legion_seal",
+    "name": "亡军统帅的兵符",
+    "base": "amulet",
+    "req_level": 30,
+    "mods": [
+     {
+      "stat": "minion_dmg",
+      "min": 10,
+      "max": 10
+     },
+     {
+      "stat": "minion_leech",
+      "min": 3,
+      "max": 3
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "mods": [
+     {
+      "stat": "minion_dmg",
+      "value": 8
+     }
+    ],
+    "text": "+8% 召唤物伤害"
+   },
+   {
+    "count": 3,
+    "mods": [
+     {
+      "stat": "minion_life",
+      "value": 20
+     },
+     {
+      "stat": "minion_leech",
+      "value": 5
+     }
+    ],
+    "text": "+20% 召唤物生命，召唤物打中回 5% 伤害的生命；弱版特效：骷髅战士上限 +1",
+    "effect": "legion_count",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "text": "完整版特效：骷髅战士、骷髅弓手上限各 +1",
+    "effect": "legion_count"
+   }
+  ]
+ },
+ {
+  "id": "set_lockkeeper",
+  "name": "守锁人",
+  "exclusive": true,
+  "pieces": [
+   {
+    "id": "s_lock_crown",
+    "name": "守锁人的血冠",
+    "base": "bonehelm_3",
+    "req_level": 66,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 11,
+      "max": 11,
+      "unit": "life"
+     },
+     {
+      "stat": "crit_chance",
+      "min": 4,
+      "max": 4
+     },
+     {
+      "stat": "res_fire",
+      "min": 25,
+      "max": 25
+     }
+    ]
+   },
+   {
+    "id": "s_lock_mail",
+    "name": "守锁人的骨甲",
+    "base": "chain_3",
+    "req_level": 66,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 12,
+      "max": 12,
+      "unit": "life"
+     },
+     {
+      "stat": "armor_pct",
+      "min": 35,
+      "max": 35
+     },
+     {
+      "stat": "res_cold",
+      "min": 25,
+      "max": 25
+     }
+    ]
+   },
+   {
+    "id": "s_lock_grip",
+    "name": "守锁人的炉手",
+    "base": "gauntlets_3",
+    "req_level": 66,
+    "mods": [
+     {
+      "stat": "life_max",
+      "min": 10,
+      "max": 10,
+      "unit": "life"
+     },
+     {
+      "stat": "crit_chance",
+      "min": 4,
+      "max": 4
+     },
+     {
+      "stat": "res_light",
+      "min": 25,
+      "max": 25
+     }
+    ]
+   },
+   {
+    "id": "s_lock_boots",
+    "name": "守锁人的门靴",
+    "base": "greaves_3",
+    "req_level": 66,
+    "mods": [
+     {
+      "stat": "move_speed",
+      "min": 18,
+      "max": 18
+     },
+     {
+      "stat": "life_max",
+      "min": 10,
+      "max": 10,
+      "unit": "life"
+     },
+     {
+      "stat": "res_poison",
+      "min": 25,
+      "max": 25
+     }
+    ]
+   }
+  ],
+  "bonuses": [
+   {
+    "count": 2,
+    "text": "+10% 全抗性",
+    "mods": [
+     {
+      "stat": "res_all",
+      "value": 10
+     }
+    ]
+   },
+   {
+    "count": 3,
+    "text": "所有技能 +1 级；弱版特效：每 10 秒，下一次打中敌人时留下一个回响，0.5 秒后在原地再打一下（伤害一半）",
+    "mods": [
+     {
+      "stat": "all_skills",
+      "value": 1
+     }
+    ],
+    "effect": "echo_strike",
+    "effect_level": 1
+   },
+   {
+    "count": 4,
+    "text": "完整版特效：每 6 秒，下一次打中敌人时留下一个回响，0.5 秒后在原地再打一下（伤害一半）",
+    "effect": "echo_strike"
+   }
+  ]
+ }
+]

@@ -1,0 +1,296 @@
+{
+ "name": "roofs",
+ "title": "屋脊巷",
+ "kind": "outdoor",
+ "void": "#1d3537",
+ "has_b": true,
+ "ground_weights_a": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": true,
+ "decal_density": 0.05,
+ "water": true,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "shop",
+   "size": "building",
+   "base": [
+    5,
+    3
+   ],
+   "weight": 0,
+   "fade": true,
+   "on_water": true,
+   "light": "#ffc070",
+   "light_y": 40,
+   "light_radius": 170,
+   "file": "prop_shop.png",
+   "w": 160,
+   "h": 128
+  },
+  {
+   "name": "alchemy",
+   "size": "building",
+   "base": [
+    4,
+    3
+   ],
+   "weight": 0,
+   "fade": true,
+   "light": "#90e8b8",
+   "light_y": 50,
+   "light_radius": 160,
+   "file": "prop_alchemy.png",
+   "w": 160,
+   "h": 144
+  },
+  {
+   "name": "tent",
+   "size": "building",
+   "base": [
+    3,
+    2
+   ],
+   "weight": 0,
+   "fade": true,
+   "on_water": true,
+   "light": "#c8a0f0",
+   "light_y": 44,
+   "light_radius": 120,
+   "file": "prop_tent.png",
+   "w": 96,
+   "h": 88
+  },
+  {
+   "name": "stash",
+   "size": "building",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_stash.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "waypoint",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "glow": "#6ab8ff",
+   "glow_y": 20,
+   "file": "prop_waypoint.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "campfire",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ff8a2a",
+   "glow_y": 14,
+   "flicker": true,
+   "light_radius": 190,
+   "file": "prop_campfire.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "arch_l",
+   "size": "building",
+   "base": [
+    3,
+    2
+   ],
+   "weight": 0,
+   "fade": true,
+   "on_water": true,
+   "file": "prop_arch_l.png",
+   "w": 176,
+   "h": 176
+  },
+  {
+   "name": "arch_r",
+   "size": "building",
+   "base": [
+    3,
+    2
+   ],
+   "weight": 0,
+   "fade": true,
+   "on_water": true,
+   "file": "prop_arch_r.png",
+   "w": 176,
+   "h": 176
+  },
+  {
+   "name": "boat_a",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "on_water": true,
+   "file": "prop_boat_a.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "boat_b",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "on_water": true,
+   "file": "prop_boat_b.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "boathouse",
+   "size": "building",
+   "base": [
+    3,
+    2
+   ],
+   "weight": 0,
+   "fade": true,
+   "light": "#ffb060",
+   "light_y": 30,
+   "light_radius": 110,
+   "file": "prop_boathouse.png",
+   "w": 96,
+   "h": 96
+  },
+  {
+   "name": "lantern_post",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ffb860",
+   "glow_y": 36,
+   "flicker": true,
+   "light_radius": 130,
+   "file": "prop_lantern_post.png",
+   "w": 32,
+   "h": 56
+  },
+  {
+   "name": "net_rack",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_net_rack.png",
+   "w": 64,
+   "h": 48
+  },
+  {
+   "name": "gate",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_gate.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "crates",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_crates.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "barrels",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_barrels.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "fish_rack",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_fish_rack.png",
+   "w": 32,
+   "h": 40
+  }
+ ],
+ "decals": [
+  {
+   "name": "rope",
+   "file": "deco_rope.png"
+  },
+  {
+   "name": "wet",
+   "file": "deco_wet.png"
+  },
+  {
+   "name": "scales",
+   "file": "deco_scales.png"
+  }
+ ]
+}

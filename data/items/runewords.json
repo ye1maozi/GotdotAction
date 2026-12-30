@@ -1,0 +1,263 @@
+[
+ {
+  "id": "rw_embers",
+  "name": "余烬",
+  "runes": [
+   "rune_ember",
+   "rune_thunder"
+  ],
+  "tags": [
+   "weapon"
+  ],
+  "sockets": 2,
+  "req_level": 6,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "value": 25
+   },
+   {
+    "stat": "fire_dmg",
+    "value": 4,
+    "unit": "hit"
+   },
+   {
+    "stat": "atk_speed",
+    "value": 10
+   }
+  ]
+ },
+ {
+  "id": "rw_bulwark",
+  "name": "铁壁",
+  "runes": [
+   "rune_frost",
+   "rune_edge"
+  ],
+  "tags": [
+   "shield"
+  ],
+  "sockets": 2,
+  "req_level": 15,
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "value": 50
+   },
+   {
+    "stat": "block",
+    "value": 10
+   }
+  ],
+  "effect": "block_gain_rage"
+ },
+ {
+  "id": "rw_thunder",
+  "name": "雷霆",
+  "runes": [
+   "rune_thunder",
+   "rune_edge",
+   "rune_swift"
+  ],
+  "tags": [
+   "two_hand"
+  ],
+  "sockets": 3,
+  "req_level": 21,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "value": 35
+   },
+   {
+    "stat": "light_dmg",
+    "value": 6,
+    "unit": "hit"
+   }
+  ],
+  "effect": "bash_lightning_strike"
+ },
+ {
+  "id": "rw_whisper",
+  "name": "战神低语",
+  "runes": [
+   "rune_devour",
+   "rune_wrath"
+  ],
+  "tags": [
+   "helm"
+  ],
+  "sockets": 2,
+  "req_level": 30,
+  "mods": [
+   {
+    "stat": "skill_warcry",
+    "value": 3
+   },
+   {
+    "stat": "life_max",
+    "value": 10,
+    "unit": "life"
+   }
+  ]
+ },
+ {
+  "id": "rw_unbowed",
+  "name": "不屈",
+  "runes": [
+   "rune_edge",
+   "rune_devour",
+   "rune_king"
+  ],
+  "tags": [
+   "armor"
+  ],
+  "sockets": 3,
+  "req_level": 38,
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "value": 100
+   },
+   {
+    "stat": "all_skills",
+    "value": 1
+   },
+   {
+    "stat": "res_all",
+    "value": 20
+   }
+  ],
+  "effect": "stagger_immune"
+ },
+ {
+  "id": "rw_clarity",
+  "name": "澄心",
+  "runes": [
+   "rune_thunder",
+   "rune_frost",
+   "rune_wrath"
+  ],
+  "tags": [
+   "staff"
+  ],
+  "sockets": 3,
+  "req_level": 30,
+  "mods": [
+   {
+    "stat": "resource_max",
+    "value": 20
+   },
+   {
+    "stat": "resource_regen",
+    "value": 3
+   },
+   {
+    "stat": "spell_dmg",
+    "value": 25
+   }
+  ],
+  "effect": "shield_more"
+ },
+ {
+  "id": "rw_rime",
+  "name": "凛冬",
+  "runes": [
+   "rune_frost",
+   "rune_swift"
+  ],
+  "tags": [
+   "wand"
+  ],
+  "sockets": 2,
+  "req_level": 18,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "value": 18
+   },
+   {
+    "stat": "freeze_chance",
+    "value": 6
+   }
+  ],
+  "effect": "chill_longer"
+ },
+ {
+  "id": "rw_bonepath",
+  "name": "骨径",
+  "runes": [
+   "rune_blight",
+   "rune_edge"
+  ],
+  "tags": [
+   "wand"
+  ],
+  "sockets": 2,
+  "req_level": 15,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "value": 15
+   },
+   {
+    "stat": "proj_dmg",
+    "value": 12
+   },
+   {
+    "stat": "proj_pierce",
+    "value": 1
+   }
+  ]
+ },
+ {
+  "id": "rw_feast",
+  "name": "食腐",
+  "runes": [
+   "rune_blight",
+   "rune_devour"
+  ],
+  "tags": [
+   "helm"
+  ],
+  "sockets": 2,
+  "req_level": 21,
+  "mods": [
+   {
+    "stat": "skill_soul_harvest",
+    "value": 2
+   },
+   {
+    "stat": "life_max",
+    "value": 8,
+    "unit": "life"
+   }
+  ],
+  "effect": "harvest_wide"
+ },
+ {
+  "id": "rw_shelter",
+  "name": "庇护",
+  "runes": [
+   "rune_ember",
+   "rune_frost",
+   "rune_thunder"
+  ],
+  "tags": [
+   "armor"
+  ],
+  "sockets": 3,
+  "req_level": 8,
+  "mods": [
+   {
+    "stat": "res_all",
+    "value": 12
+   },
+   {
+    "stat": "life_max",
+    "value": 4,
+    "unit": "life"
+   }
+  ]
+ }
+]

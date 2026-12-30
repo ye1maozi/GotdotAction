@@ -1,0 +1,2099 @@
+[
+ {
+  "id": "u_butcher",
+  "name": "屠夫之刃",
+  "base": "axe_1",
+  "req_level": 6,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 40,
+    "max": 60
+   },
+   {
+    "stat": "life_steal",
+    "min": 4,
+    "max": 6
+   }
+  ],
+  "effect": "kill_heal",
+  "source": "獠牙（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_tombward",
+  "name": "墓守之盾",
+  "base": "tower_1",
+  "req_level": 10,
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "min": 30,
+    "max": 40
+   },
+   {
+    "stat": "life_max",
+    "min": 6,
+    "max": 8,
+    "unit": "life"
+   },
+   {
+    "stat": "block",
+    "min": 6,
+    "max": 8
+   }
+  ],
+  "effect": "block_retaliate",
+  "source": "血之女王（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_bonecrusher",
+  "name": "碎骨者",
+  "base": "maul_1",
+  "req_level": 12,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 30,
+    "max": 45
+   },
+   {
+    "stat": "crit_dmg",
+    "min": 20,
+    "max": 30
+   }
+  ],
+  "effect": "bash_knockback_collision",
+  "source": "掘墓人（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_queenring",
+  "name": "血之女王的指环",
+  "base": "ring",
+  "req_level": 13,
+  "mods": [
+   {
+    "stat": "life_steal",
+    "min": 4,
+    "max": 6
+   },
+   {
+    "stat": "life_max",
+    "min": 9,
+    "max": 14,
+    "unit": "life"
+   },
+   {
+    "stat": "crit_chance",
+    "min": 3,
+    "max": 5
+   }
+  ],
+  "effect": "low_life_damage",
+  "source": "只从血之女王掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_windwalker",
+  "name": "风行者",
+  "base": "boots_2",
+  "req_level": 18,
+  "mods": [
+   {
+    "stat": "move_speed",
+    "min": 20,
+    "max": 25
+   },
+   {
+    "stat": "armor_flat",
+    "min": 7,
+    "max": 11,
+    "unit": "armor"
+   }
+  ],
+  "effect": "leap_double_cast",
+  "source": "骸骨君王（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_greedeye",
+  "name": "贪婪之眼",
+  "base": "amulet",
+  "req_level": 20,
+  "mods": [
+   {
+    "stat": "magic_find",
+    "min": 30,
+    "max": 50
+   },
+   {
+    "stat": "gold_find",
+    "min": 40,
+    "max": 60
+   }
+  ],
+  "effect": null,
+  "source": "全地图",
+  "exclusive": false
+ },
+ {
+  "id": "u_lavaheart",
+  "name": "熔岩之心",
+  "base": "greataxe_2",
+  "req_level": 22,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 55,
+    "max": 75
+   },
+   {
+    "stat": "fire_dmg",
+    "min": 5,
+    "max": 7,
+    "unit": "hit"
+   }
+  ],
+  "effect": "slam_burning_ground",
+  "source": "全地图",
+  "exclusive": false
+ },
+ {
+  "id": "u_sleepless",
+  "name": "不眠者护手",
+  "base": "gauntlets_2",
+  "req_level": 25,
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "resource_on_hit",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "effect": "whirlwind_hit_rage",
+  "source": "熔炉之主（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_wargodcrown",
+  "name": "战神之冠",
+  "base": "bonehelm_3",
+  "req_level": 32,
+  "mods": [
+   {
+    "stat": "skill_warcry",
+    "min": 2,
+    "max": 3
+   },
+   {
+    "stat": "life_max",
+    "min": 10,
+    "max": 15,
+    "unit": "life"
+   }
+  ],
+  "effect": "kill_auto_warcry",
+  "source": "全地图",
+  "exclusive": false
+ },
+ {
+  "id": "u_berserkheart",
+  "name": "狂战之心",
+  "base": "chain_3",
+  "req_level": 38,
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "min": 100,
+    "max": 140
+   },
+   {
+    "stat": "all_skills",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "effect": "rage_no_decay",
+  "source": "全地图",
+  "exclusive": false
+ },
+ {
+  "id": "u_tusk_skull",
+  "name": "獠牙骨颅",
+  "base": "skull_1",
+  "req_level": 6,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 10,
+    "max": 15
+   },
+   {
+    "stat": "proj_dmg",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "cast_speed",
+    "min": 4,
+    "max": 6
+   }
+  ],
+  "effect": "teeth_extra",
+  "source": "只从獠牙掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_ember_wand",
+  "name": "余烬魔杖",
+  "base": "wand_1",
+  "req_level": 6,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 12,
+    "max": 18
+   },
+   {
+    "stat": "burn_dmg",
+    "min": 15,
+    "max": 25
+   },
+   {
+    "stat": "cast_speed",
+    "min": 4,
+    "max": 6
+   }
+  ],
+  "effect": "bolt_ignite",
+  "source": "獠牙（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_warden_lamp",
+  "name": "守墓人的冰灯",
+  "base": "orb_1",
+  "req_level": 12,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 12,
+    "max": 20
+   },
+   {
+    "stat": "freeze_chance",
+    "min": 4,
+    "max": 6
+   },
+   {
+    "stat": "area_dmg",
+    "min": 8,
+    "max": 12
+   }
+  ],
+  "effect": "frozen_shatter",
+  "source": "只从掘墓人掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_digger_cord",
+  "name": "掘墓人的腰绳",
+  "base": "sash_1",
+  "req_level": 11,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "armor_pct",
+    "min": 15,
+    "max": 25
+   },
+   {
+    "stat": "res_poison",
+    "min": 12,
+    "max": 18
+   }
+  ],
+  "effect": "dig_corpse",
+  "source": "掘墓人（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_rotblood_belt",
+  "name": "腐血战带",
+  "base": "girdle_1",
+  "req_level": 15,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "crit_dmg",
+    "min": 10,
+    "max": 15
+   },
+   {
+    "stat": "res_poison",
+    "min": 12,
+    "max": 18
+   }
+  ],
+  "effect": "low_life_steal",
+  "source": "只从溃腐之母掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_rotblood_skull",
+  "name": "腐血骨颅",
+  "base": "skull_1",
+  "req_level": 14,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 12,
+    "max": 18
+   },
+   {
+    "stat": "area_dmg",
+    "min": 10,
+    "max": 15
+   },
+   {
+    "stat": "curse_area",
+    "min": 10,
+    "max": 15
+   }
+  ],
+  "effect": "corpse_pool",
+  "source": "溃腐之母（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_festering_gloves",
+  "name": "溃疮手套",
+  "base": "gloves_1",
+  "req_level": 14,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 6,
+    "max": 9,
+    "unit": "life"
+   },
+   {
+    "stat": "crit_chance",
+    "min": 2,
+    "max": 3
+   },
+   {
+    "stat": "res_fire",
+    "min": 12,
+    "max": 18
+   }
+  ],
+  "effect": "burn_spread",
+  "source": "溃腐之母（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_bloodpact_beads",
+  "name": "血契念珠",
+  "base": "amulet",
+  "req_level": 16,
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 4,
+    "max": 7
+   },
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "res_all",
+    "min": 6,
+    "max": 10
+   }
+  ],
+  "effect": "sacrifice_heal",
+  "source": "血之女王（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_drownhook",
+  "name": "溺钩",
+  "base": "axe_1",
+  "req_level": 19,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 50,
+    "max": 70
+   },
+   {
+    "stat": "life_steal",
+    "min": 3,
+    "max": 5
+   },
+   {
+    "stat": "resource_on_hit",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "effect": "hook_double",
+  "source": "只从溺钩掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_tide_orb",
+  "name": "潮汐法球",
+  "base": "orb_1",
+  "req_level": 20,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 18,
+    "max": 26
+   },
+   {
+    "stat": "freeze_chance",
+    "min": 6,
+    "max": 9
+   },
+   {
+    "stat": "cast_speed",
+    "min": 6,
+    "max": 9
+   }
+  ],
+  "effect": "lance_freeze",
+  "source": "溺钩（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_sunken_wand",
+  "name": "沉城骨杖",
+  "base": "wand_1",
+  "req_level": 20,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 18,
+    "max": 26
+   },
+   {
+    "stat": "proj_dmg",
+    "min": 12,
+    "max": 18
+   },
+   {
+    "stat": "area_dmg",
+    "min": 12,
+    "max": 18
+   }
+  ],
+  "effect": "spear_corpse_blast",
+  "source": "溺钩（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_sluice_boots",
+  "name": "闸门之靴",
+  "base": "boots_1",
+  "req_level": 20,
+  "mods": [
+   {
+    "stat": "move_speed",
+    "min": 12,
+    "max": 16
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 25
+   },
+   {
+    "stat": "life_max",
+    "min": 7,
+    "max": 10,
+    "unit": "life"
+   }
+  ],
+  "effect": "teleport_frost",
+  "source": "只从铁颚掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_sluice_fists",
+  "name": "闸工铁拳",
+  "base": "gauntlets_1",
+  "req_level": 20,
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "life_max",
+    "min": 7,
+    "max": 10,
+    "unit": "life"
+   },
+   {
+    "stat": "armor_pct",
+    "min": 20,
+    "max": 30
+   }
+  ],
+  "effect": "fury_break_steal",
+  "source": "铁颚（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_drowned_knuckle",
+  "name": "溺亡弓手的指骨",
+  "base": "ring",
+  "req_level": 21,
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 6,
+    "max": 8
+   },
+   {
+    "stat": "crit_chance",
+    "min": 2,
+    "max": 3
+   },
+   {
+    "stat": "resource_max",
+    "min": 7,
+    "max": 12
+   }
+  ],
+  "effect": "archer_pierce_slow",
+  "source": "铁颚（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_boneking_crown",
+  "name": "骸骨王冠",
+  "base": "bonehelm_1",
+  "req_level": 22,
+  "mods": [
+   {
+    "stat": "skill_raise_skeleton",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "minion_life",
+    "min": 10,
+    "max": 18
+   },
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 12,
+    "unit": "life"
+   }
+  ],
+  "effect": "skel_shield",
+  "source": "只从骸骨君王掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_warden_scepter",
+  "name": "守陵人的权杖",
+  "base": "staff_1",
+  "req_level": 22,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 22,
+    "max": 32
+   },
+   {
+    "stat": "skill_ice_turret",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "cast_speed",
+    "min": 8,
+    "max": 12
+   }
+  ],
+  "effect": "turret_three",
+  "source": "骸骨君王（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_throat_axe",
+  "name": "灼喉巨斧",
+  "base": "greataxe_1",
+  "req_level": 23,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 45,
+    "max": 65
+   },
+   {
+    "stat": "crit_dmg",
+    "min": 15,
+    "max": 25
+   },
+   {
+    "stat": "fire_dmg",
+    "min": 3,
+    "max": 6,
+    "unit": "hit"
+   }
+  ],
+  "effect": "fury_fire_trail",
+  "source": "只从灼喉掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_flamer_belt",
+  "name": "喷火者腰带",
+  "base": "sash_1",
+  "req_level": 24,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "res_fire",
+    "min": 20,
+    "max": 30
+   },
+   {
+    "stat": "crit_dmg",
+    "min": 12,
+    "max": 20
+   }
+  ],
+  "effect": "jet_walk",
+  "source": "灼喉（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_scorch_skull",
+  "name": "灼骨颅",
+  "base": "skull_1",
+  "req_level": 24,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 20,
+    "max": 28
+   },
+   {
+    "stat": "area_dmg",
+    "min": 14,
+    "max": 20
+   },
+   {
+    "stat": "cast_speed",
+    "min": 6,
+    "max": 9
+   }
+  ],
+  "effect": "spirit_split",
+  "source": "灼喉（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_anvil_heart",
+  "name": "铁砧之心",
+  "base": "chain_1",
+  "req_level": 25,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 9,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "minion_life",
+    "min": 14,
+    "max": 21
+   },
+   {
+    "stat": "armor_pct",
+    "min": 25,
+    "max": 35
+   }
+  ],
+  "effect": "golem_sparks",
+  "source": "只从铁砧掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_anvil_hammer",
+  "name": "铁砧之锤",
+  "base": "mace_1",
+  "req_level": 26,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 35,
+    "max": 55
+   },
+   {
+    "stat": "atk_speed",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "crit_chance",
+    "min": 3,
+    "max": 4
+   }
+  ],
+  "effect": "execute_quake",
+  "source": "铁砧（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_meteor_amulet",
+  "name": "坠火项链",
+  "base": "amulet",
+  "req_level": 26,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 8,
+    "max": 14
+   },
+   {
+    "stat": "skill_meteor",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "res_all",
+    "min": 8,
+    "max": 12
+   }
+  ],
+  "effect": "meteor_big_fire",
+  "source": "铁砧（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_furnace_crown",
+  "name": "炉主的冠冕",
+  "base": "cap_1",
+  "req_level": 26,
+  "mods": [
+   {
+    "stat": "skill_combust",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "life_max",
+    "min": 9,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "cost_reduction",
+    "min": 6,
+    "max": 9
+   }
+  ],
+  "effect": "combust_reignite",
+  "source": "只从熔炉之主掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_bellows_gloves",
+  "name": "风箱手套",
+  "base": "gloves_1",
+  "req_level": 26,
+  "mods": [
+   {
+    "stat": "minion_speed",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 11,
+    "unit": "life"
+   },
+   {
+    "stat": "res_fire",
+    "min": 15,
+    "max": 25
+   }
+  ],
+  "effect": "curse_pull",
+  "source": "熔炉之主（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_mirror_orb",
+  "name": "千面之镜",
+  "base": "orb_1",
+  "req_level": 27,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 20,
+    "max": 28
+   },
+   {
+    "stat": "cast_speed",
+    "min": 6,
+    "max": 9
+   },
+   {
+    "stat": "shock_jumps",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "effect": "chain_decoy",
+  "source": "只从千面掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_phantom_blade",
+  "name": "虚影之刃",
+  "base": "sword_1",
+  "req_level": 27,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 35,
+    "max": 55
+   },
+   {
+    "stat": "atk_speed",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "crit_chance",
+    "min": 3,
+    "max": 4
+   }
+  ],
+  "effect": "frenzy_phantom",
+  "source": "千面（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_faceless",
+  "name": "无面者",
+  "base": "bonehelm_1",
+  "req_level": 27,
+  "mods": [
+   {
+    "stat": "skill_reanimate",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "life_max",
+    "min": 9,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "curse_time",
+    "min": 15,
+    "max": 25
+   }
+  ],
+  "effect": "reanimate_more",
+  "source": "千面（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_abyss_ring",
+  "name": "深渊之戒",
+  "base": "ring",
+  "req_level": 28,
+  "mods": [
+   {
+    "stat": "all_skills",
+    "min": 1,
+    "max": 1
+   },
+   {
+    "stat": "res_all",
+    "min": 10,
+    "max": 15
+   },
+   {
+    "stat": "crit_chance",
+    "min": 3,
+    "max": 4
+   }
+  ],
+  "effect": "elite_kill_power",
+  "source": "只从暗黑之神掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_tri_staff",
+  "name": "三色法杖",
+  "base": "staff_1",
+  "req_level": 40,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 25,
+    "max": 30
+   },
+   {
+    "stat": "cast_speed",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "crit_chance",
+    "min": 3,
+    "max": 4
+   }
+  ],
+  "effect": "tri_element",
+  "source": "暗黑之神（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_bone_robe",
+  "name": "万骨长袍",
+  "base": "chain_1",
+  "req_level": 40,
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 18,
+    "max": 24
+   },
+   {
+    "stat": "life_max",
+    "min": 9,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "armor_pct",
+    "min": 25,
+    "max": 35
+   }
+  ],
+  "effect": "bone_robe",
+  "source": "暗黑之神（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_traveler_boots",
+  "name": "旅人之靴",
+  "base": "boots_1",
+  "req_level": 14,
+  "mods": [
+   {
+    "stat": "move_speed",
+    "min": 10,
+    "max": 15
+   },
+   {
+    "stat": "res_all",
+    "min": 6,
+    "max": 10
+   },
+   {
+    "stat": "life_max",
+    "min": 5,
+    "max": 7,
+    "unit": "life"
+   }
+  ],
+  "effect": null,
+  "source": "全地图",
+  "exclusive": false
+ },
+ {
+  "id": "u_scavenger_pouch",
+  "name": "拾荒者的口袋",
+  "base": "sash_1",
+  "req_level": 18,
+  "mods": [
+   {
+    "stat": "magic_find",
+    "min": 15,
+    "max": 25
+   },
+   {
+    "stat": "gold_find",
+    "min": 25,
+    "max": 40
+   },
+   {
+    "stat": "life_max",
+    "min": 5,
+    "max": 8,
+    "unit": "life"
+   }
+  ],
+  "effect": null,
+  "source": "全地图",
+  "exclusive": false
+ },
+ {
+  "id": "u_lockbreaker",
+  "name": "断锁者",
+  "base": "greatsword_3",
+  "req_level": 66,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 55,
+    "max": 80
+   },
+   {
+    "stat": "crit_dmg",
+    "min": 25,
+    "max": 40
+   },
+   {
+    "stat": "atk_speed",
+    "min": 10,
+    "max": 15
+   }
+  ],
+  "effect": "lockbreaker",
+  "source": "只从暗黑之神的回响掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_beyond_star",
+  "name": "门后之星",
+  "base": "orb_3",
+  "req_level": 66,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 32,
+    "max": 50
+   },
+   {
+    "stat": "cast_speed",
+    "min": 12,
+    "max": 18
+   },
+   {
+    "stat": "crit_chance",
+    "min": 4,
+    "max": 7
+   }
+  ],
+  "effect": "star_burst",
+  "source": "只从暗黑之神的回响掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_gatekeeper_bone",
+  "name": "守门人的骨",
+  "base": "skull_3",
+  "req_level": 66,
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 24,
+    "max": 38
+   },
+   {
+    "stat": "minion_life",
+    "min": 24,
+    "max": 38
+   },
+   {
+    "stat": "minion_speed",
+    "min": 12,
+    "max": 18
+   }
+  ],
+  "effect": "minion_rebirth",
+  "source": "只从暗黑之神的回响掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_citadel_lance",
+  "name": "卫城长枪",
+  "base": "greatsword_2",
+  "req_level": 22,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 80,
+    "max": 110
+   },
+   {
+    "stat": "life_max",
+    "min": 6,
+    "max": 10,
+    "unit": "life"
+   },
+   {
+    "stat": "res_all",
+    "min": 8,
+    "max": 12
+   }
+  ],
+  "effect": null,
+  "source": "任务「最后的卫兵」",
+  "exclusive": true
+ },
+ {
+  "id": "u_postman_bell",
+  "name": "邮差的铜铃",
+  "base": "amulet",
+  "req_level": 22,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 10,
+    "max": 13,
+    "unit": "life"
+   },
+   {
+    "stat": "res_all",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "magic_find",
+    "min": 15,
+    "max": 25
+   }
+  ],
+  "effect": null,
+  "source": "长线「未寄出的信」",
+  "exclusive": true
+ },
+ {
+  "id": "u_jim_lamp",
+  "name": "吉姆的矿灯",
+  "base": "amulet",
+  "req_level": 30,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 9,
+    "max": 12,
+    "unit": "life"
+   },
+   {
+    "stat": "res_all",
+    "min": 12,
+    "max": 16
+   },
+   {
+    "stat": "magic_find",
+    "min": 15,
+    "max": 25
+   }
+  ],
+  "effect": null,
+  "source": "长线「老风箱」",
+  "exclusive": true
+ },
+ {
+  "id": "u_bell_tongue",
+  "name": "守门人的钟舌",
+  "base": "amulet",
+  "req_level": 36,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 9,
+    "max": 11,
+    "unit": "life"
+   },
+   {
+    "stat": "res_all",
+    "min": 14,
+    "max": 18
+   },
+   {
+    "stat": "magic_find",
+    "min": 20,
+    "max": 30
+   }
+  ],
+  "effect": null,
+  "source": "长线「最后的钟」",
+  "exclusive": true
+ },
+ {
+  "id": "u_frostmane_crown",
+  "name": "霜鬃传承之冠",
+  "base": "bonehelm_3",
+  "req_level": 36,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 10,
+    "max": 13,
+    "unit": "life"
+   },
+   {
+    "stat": "phys_pct",
+    "min": 20,
+    "max": 30
+   },
+   {
+    "stat": "res_all",
+    "min": 10,
+    "max": 15
+   }
+  ],
+  "effect": null,
+  "source": "狂战士长线「霜鬃部族的圣物」集齐",
+  "exclusive": true
+ },
+ {
+  "id": "u_mentor_astrolabe",
+  "name": "导师的星盘",
+  "base": "amulet",
+  "req_level": 36,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 20,
+    "max": 30
+   },
+   {
+    "stat": "resource_max",
+    "min": 30,
+    "max": 45
+   },
+   {
+    "stat": "res_all",
+    "min": 10,
+    "max": 15
+   }
+  ],
+  "effect": null,
+  "source": "法师长线「导师的刻印石板」",
+  "exclusive": true
+ },
+ {
+  "id": "u_vigil_skull",
+  "name": "守夜人的长明骨颅",
+  "base": "skull_3",
+  "req_level": 36,
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 14,
+    "max": 21
+   },
+   {
+    "stat": "resource_max",
+    "min": 30,
+    "max": 45
+   },
+   {
+    "stat": "res_all",
+    "min": 10,
+    "max": 15
+   }
+  ],
+  "effect": null,
+  "source": "死灵长线「守夜人的骨铃」",
+  "exclusive": true
+ },
+ {
+  "id": "u_oathblade",
+  "name": "誓约之剑",
+  "base": "sword_1",
+  "req_level": 8,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 50,
+    "max": 70
+   },
+   {
+    "stat": "life_max",
+    "min": 9,
+    "max": 14,
+    "unit": "life"
+   },
+   {
+    "stat": "res_all",
+    "min": 5,
+    "max": 8
+   }
+  ],
+  "effect": null,
+  "source": "任务「老兵的誓言」",
+  "exclusive": true
+ },
+ {
+  "id": "u_silverrosary",
+  "name": "银誓念珠",
+  "base": "amulet",
+  "req_level": 12,
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 11,
+    "max": 15,
+    "unit": "life"
+   },
+   {
+    "stat": "res_all",
+    "min": 10,
+    "max": 12
+   },
+   {
+    "stat": "life_steal",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "effect": null,
+  "source": "任务「塞拉菲娜的日记」",
+  "exclusive": true
+ },
+ {
+  "id": "u_salt_ladle",
+  "name": "盐婆的盐勺",
+  "base": "mace_2",
+  "req_level": 33,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 45,
+    "max": 60
+   },
+   {
+    "stat": "cold_dmg",
+    "min": 3,
+    "max": 5,
+    "unit": "hit"
+   },
+   {
+    "stat": "crit_dmg",
+    "min": 12,
+    "max": 18
+   }
+  ],
+  "effect": "salt_brine",
+  "source": "只从盐婆掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_brine_orb",
+  "name": "盐晶法球",
+  "base": "orb_2",
+  "req_level": 34,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 18,
+    "max": 24
+   },
+   {
+    "stat": "freeze_chance",
+    "min": 5,
+    "max": 8
+   },
+   {
+    "stat": "cast_speed",
+    "min": 5,
+    "max": 7
+   }
+  ],
+  "source": "盐婆（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_pickled_skull",
+  "name": "腌过的骨颅",
+  "base": "skull_2",
+  "req_level": 34,
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 15,
+    "max": 20
+   },
+   {
+    "stat": "minion_dmg",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 20
+   }
+  ],
+  "source": "盐婆（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_late_bell",
+  "name": "晚钟",
+  "base": "staff_2",
+  "req_level": 34,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 25,
+    "max": 32
+   },
+   {
+    "stat": "area_dmg",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "cast_speed",
+    "min": 6,
+    "max": 8
+   }
+  ],
+  "effect": "late_bell",
+  "source": "只从报潮人埃里克掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_drunk_grip",
+  "name": "醉步护手",
+  "base": "gauntlets_2",
+  "req_level": 35,
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 8,
+    "max": 11
+   },
+   {
+    "stat": "crit_dmg",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "life_max",
+    "min": 6,
+    "max": 9,
+    "unit": "life"
+   }
+  ],
+  "source": "报潮人埃里克（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_blue_coat",
+  "name": "报潮人的蓝外套",
+  "base": "leather_2",
+  "req_level": 35,
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 12,
+    "max": 16
+   },
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 11,
+    "unit": "life"
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 20
+   }
+  ],
+  "source": "报潮人埃里克（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_roll_of_names",
+  "name": "被献者的名册",
+  "base": "skull_3",
+  "req_level": 40,
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 14,
+    "max": 20
+   },
+   {
+    "stat": "skill_raise_skeleton",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "minion_leech",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "effect": "roll_call",
+  "source": "只从潮主奥德温掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_lord_blade",
+  "name": "城主的长剑",
+  "base": "greatsword_2",
+  "req_level": 41,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 50,
+    "max": 65
+   },
+   {
+    "stat": "crit_chance",
+    "min": 3,
+    "max": 4
+   },
+   {
+    "stat": "res_all",
+    "min": 8,
+    "max": 12
+   }
+  ],
+  "source": "潮主奥德温（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_tide_ring",
+  "name": "潮主的戒指",
+  "base": "ring",
+  "req_level": 41,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 9,
+    "max": 13
+   },
+   {
+    "stat": "regen_pct",
+    "min": 15,
+    "max": 20
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 20
+   }
+  ],
+  "source": "潮主奥德温（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_lu_compass",
+  "name": "老鲁的罗盘",
+  "base": "amulet",
+  "req_level": 36,
+  "mods": [
+   {
+    "stat": "move_speed",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "magic_find",
+    "min": 20,
+    "max": 30
+   },
+   {
+    "stat": "res_all",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "all_skills",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "source": "长线「一条船」",
+  "exclusive": true
+ },
+ {
+  "id": "u_kamen_purse",
+  "name": "卡缅的钱袋",
+  "base": "orb_3",
+  "req_level": 45,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 20,
+    "max": 26
+   },
+   {
+    "stat": "crit_chance",
+    "min": 3,
+    "max": 4
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 20
+   }
+  ],
+  "effect": "kamen_coins",
+  "source": "只从卡缅掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_caravan_weight",
+  "name": "商队的秤砣",
+  "base": "maul_3",
+  "req_level": 47,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 55,
+    "max": 70
+   },
+   {
+    "stat": "crit_dmg",
+    "min": 12,
+    "max": 16
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 20
+   }
+  ],
+  "source": "卡缅（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_clerk_coat",
+  "name": "账房先生的皮袄",
+  "base": "leather_2",
+  "req_level": 46,
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 14,
+    "max": 18
+   },
+   {
+    "stat": "minion_speed",
+    "min": 5,
+    "max": 7
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 20
+   }
+  ],
+  "source": "卡缅（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_whitethroat_fang",
+  "name": "白喉的獠牙",
+  "base": "skull_3",
+  "req_level": 46,
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 14,
+    "max": 18
+   },
+   {
+    "stat": "minion_speed",
+    "min": 6,
+    "max": 8
+   },
+   {
+    "stat": "minion_life",
+    "min": 10,
+    "max": 14
+   }
+  ],
+  "effect": "pack_howl",
+  "source": "只从白喉掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_wolf_grip",
+  "name": "狼皮护手",
+  "base": "gauntlets_3",
+  "req_level": 47,
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 8,
+    "max": 11
+   },
+   {
+    "stat": "crit_chance",
+    "min": 2,
+    "max": 3
+   },
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 11,
+    "unit": "life"
+   }
+  ],
+  "source": "白喉（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_wolf_torch",
+  "name": "狼道的火把",
+  "base": "wand_3",
+  "req_level": 47,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 22,
+    "max": 28
+   },
+   {
+    "stat": "burn_dmg",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "cast_speed",
+    "min": 5,
+    "max": 7
+   }
+  ],
+  "source": "白喉（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_vasily_axe",
+  "name": "瓦西里的斧",
+  "base": "axe_3",
+  "req_level": 48,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 60,
+    "max": 75
+   },
+   {
+    "stat": "atk_speed",
+    "min": 6,
+    "max": 8
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 20
+   }
+  ],
+  "effect": "guide_axe",
+  "source": "只从向导瓦西里掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_guide_lamp",
+  "name": "向导的灯",
+  "base": "amulet",
+  "req_level": 49,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "regen_pct",
+    "min": 15,
+    "max": 20
+   },
+   {
+    "stat": "res_cold",
+    "min": 15,
+    "max": 20
+   }
+  ],
+  "source": "向导瓦西里（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_carry_rope",
+  "name": "向导的背绳",
+  "base": "sash_3",
+  "req_level": 49,
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 12,
+    "max": 16
+   },
+   {
+    "stat": "minion_dmg",
+    "min": 8,
+    "max": 12
+   },
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 11,
+    "unit": "life"
+   }
+  ],
+  "source": "向导瓦西里（主要）",
+  "exclusive": false
+ },
+ {
+  "id": "u_pass_boots",
+  "name": "翻山人的靴子",
+  "base": "boots_3",
+  "req_level": 48,
+  "mods": [
+   {
+    "stat": "move_speed",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "res_all",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "magic_find",
+    "min": 15,
+    "max": 25
+   },
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 11,
+    "unit": "life"
+   }
+  ],
+  "source": "长线「路标」",
+  "exclusive": true
+ },
+ {
+  "id": "u_ember_heart",
+  "name": "炎魔之心",
+  "base": "orb_3",
+  "req_level": 45,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 18,
+    "max": 24
+   },
+   {
+    "stat": "skill_fireball",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "burn_dmg",
+    "min": 10,
+    "max": 14
+   }
+  ],
+  "effect": "demon_fireball",
+  "source": "只从火焰恶魔掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_tide_shield",
+  "name": "潮汐之盾",
+  "base": "tower_2",
+  "req_level": 45,
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "min": 40,
+    "max": 55
+   },
+   {
+    "stat": "block",
+    "min": 6,
+    "max": 8
+   },
+   {
+    "stat": "life_max",
+    "min": 8,
+    "max": 11,
+    "unit": "life"
+   }
+  ],
+  "effect": "tide_form",
+  "source": "只从水魔王掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_spirit_axe",
+  "name": "英魂狂斧",
+  "base": "axe_3",
+  "req_level": 45,
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 50,
+    "max": 65
+   },
+   {
+    "stat": "atk_speed",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "life_steal",
+    "min": 3,
+    "max": 4
+   }
+  ],
+  "effect": "spirit_frenzy",
+  "source": "只从古代狂战士掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_altar_skull",
+  "name": "献祭石颅",
+  "base": "skull_3",
+  "req_level": 45,
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 14,
+    "max": 18
+   },
+   {
+    "stat": "minion_life",
+    "min": 10,
+    "max": 14
+   },
+   {
+    "stat": "skill_raise_skeleton",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "effect": "stone_rise",
+  "source": "只从邪恶术士掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_ice_claw",
+  "name": "冰魔之爪",
+  "base": "wand_3",
+  "req_level": 45,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 18,
+    "max": 24
+   },
+   {
+    "stat": "skill_ice_lance",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "freeze_chance",
+    "min": 10,
+    "max": 14
+   }
+  ],
+  "effect": "demon_spire",
+  "source": "只从冰魔掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_plague_wand",
+  "name": "瘟疫之杖",
+  "base": "wand_3",
+  "req_level": 45,
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 18,
+    "max": 24
+   },
+   {
+    "stat": "skill_bone_spirit",
+    "min": 1,
+    "max": 2
+   },
+   {
+    "stat": "proj_dmg",
+    "min": 10,
+    "max": 14
+   }
+  ],
+  "effect": "plague_skull",
+  "source": "只从瘟疫法师掉落",
+  "exclusive": true
+ },
+ {
+  "id": "u_fallen_crown",
+  "name": "堕王之冠",
+  "base": "cap_3",
+  "req_level": 45,
+  "mods": [
+   {
+    "stat": "resource_max",
+    "min": 18,
+    "max": 24
+   },
+   {
+    "stat": "resource_on_hit",
+    "min": 3,
+    "max": 4
+   },
+   {
+    "stat": "cost_reduction",
+    "min": 8,
+    "max": 10
+   }
+  ],
+  "effect": "king_bones",
+  "source": "只从堕落的国王保罗掉落",
+  "exclusive": true
+ }
+]

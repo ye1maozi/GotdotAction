@@ -1,0 +1,326 @@
+{
+ "name": "palace",
+ "title": "王宫",
+ "kind": "dungeon",
+ "void": "#05060a",
+ "has_b": true,
+ "ground_weights_a": [
+  40,
+  30,
+  12,
+  10,
+  4,
+  4
+ ],
+ "ground_weights_b": [
+  50,
+  30,
+  10,
+  6,
+  2,
+  2
+ ],
+ "flip_ground": false,
+ "decal_density": 0.05,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "marble_column",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 5,
+   "fade": true,
+   "file": "prop_marble_column.png",
+   "w": 32,
+   "h": 72
+  },
+  {
+   "name": "king_statue",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "file": "prop_king_statue.png",
+   "w": 32,
+   "h": 80
+  },
+  {
+   "name": "bone_column",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": true,
+   "file": "prop_bone_column.png",
+   "w": 32,
+   "h": 72
+  },
+  {
+   "name": "armor_stand",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_armor_stand.png",
+   "w": 32,
+   "h": 52
+  },
+  {
+   "name": "column_broken",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_column_broken.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "bone_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "bone_throne",
+   "size": "building",
+   "base": [
+    3,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_bone_throne.png",
+   "w": 96,
+   "h": 112
+  },
+  {
+   "name": "bookshelf",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_bookshelf.png",
+   "w": 64,
+   "h": 80
+  },
+  {
+   "name": "bookshelf_b",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_bookshelf_b.png",
+   "w": 64,
+   "h": 80
+  },
+  {
+   "name": "book_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_book_pile.png",
+   "w": 32,
+   "h": 20
+  },
+  {
+   "name": "lectern",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_lectern.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "candelabra",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ffc060",
+   "glow_y": 34,
+   "flicker": true,
+   "light_radius": 150,
+   "file": "prop_candelabra.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "royal_vase",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_royal_vase.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "ossuary_jar",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_ossuary_jar.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "royal_coffin",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_royal_coffin.png",
+   "w": 64,
+   "h": 40
+  },
+  {
+   "name": "royal_coffin_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_royal_coffin_open.png",
+   "w": 64,
+   "h": 40
+  },
+  {
+   "name": "royal_reliquary",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_royal_reliquary.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "royal_reliquary_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_royal_reliquary_open.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "stain",
+   "file": "deco_stain.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "bones",
+   "file": "deco_bones.png"
+  },
+  {
+   "name": "shards",
+   "file": "deco_shards.png"
+  },
+  {
+   "name": "gold_flecks",
+   "file": "deco_gold_flecks.png"
+  }
+ ]
+}

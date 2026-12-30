@@ -1,0 +1,1194 @@
+{
+ "quality": {
+  "monster": {
+   "unique": 0.0,
+   "set": 0.0,
+   "rare": 0.13,
+   "magic": 0.42
+  },
+  "champion": {
+   "unique": 0.04,
+   "set": 0.06,
+   "rare": 0.3,
+   "magic": 0.51
+  },
+  "elite": {
+   "unique": 0.0,
+   "set": 0.1,
+   "rare": 0.22,
+   "magic": 0.62
+  },
+  "boss": {
+   "unique": 0.12,
+   "set": 0.125,
+   "rare": 1.0,
+   "magic": 0.0
+  },
+  "gamble": {
+   "unique": 0.01,
+   "set": 0.01,
+   "rare": 0.08,
+   "magic": 0.35
+  }
+ },
+ "tables": {
+  "monster": {
+   "picks": 1,
+   "quality": "monster",
+   "entries": [
+    [
+     "none",
+     61
+    ],
+    [
+     "gold",
+     22
+    ],
+    [
+     "potion",
+     8
+    ],
+    [
+     "item",
+     6
+    ],
+    [
+     "mats",
+     3
+    ]
+   ]
+  },
+  "champion": {
+   "picks": 2,
+   "quality": "champion",
+   "entries": [
+    [
+     "none",
+     46
+    ],
+    [
+     "gold",
+     25
+    ],
+    [
+     "potion",
+     10
+    ],
+    [
+     "item",
+     14
+    ],
+    [
+     "mats",
+     5
+    ]
+   ]
+  },
+  "elite": {
+   "picks": 2,
+   "quality": "elite",
+   "entries": [
+    [
+     "none",
+     20
+    ],
+    [
+     "gold",
+     25
+    ],
+    [
+     "potion",
+     10
+    ],
+    [
+     "item",
+     35
+    ],
+    [
+     "mats",
+     10
+    ]
+   ],
+   "guarantee": "item"
+  },
+  "chest": {
+   "picks": 2,
+   "quality": "champion",
+   "entries": [
+    [
+     "none",
+     25
+    ],
+    [
+     "gold",
+     40
+    ],
+    [
+     "potion",
+     10
+    ],
+    [
+     "item",
+     20
+    ],
+    [
+     "mats",
+     5
+    ]
+   ]
+  },
+  "pot": {
+   "picks": 1,
+   "quality": "monster",
+   "entries": [
+    [
+     "none",
+     53
+    ],
+    [
+     "gold",
+     30
+    ],
+    [
+     "potion",
+     12
+    ],
+    [
+     "item",
+     2
+    ],
+    [
+     "mats",
+     3
+    ]
+   ]
+  },
+  "relic": {
+   "picks": 3,
+   "quality": "elite",
+   "entries": [
+    [
+     "gold",
+     30
+    ],
+    [
+     "potion",
+     5
+    ],
+    [
+     "item",
+     50
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "item"
+  },
+  "boss_drown_hook": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_drownhook"
+   ],
+   "favored": [
+    "u_tide_orb",
+    "u_sunken_wand"
+   ]
+  },
+  "boss_iron_jaw": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_sluice_boots"
+   ],
+   "favored": [
+    "u_sluice_fists",
+    "u_drowned_knuckle"
+   ]
+  },
+  "boss_bone_king": {
+   "picks": 7,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_boneking_crown"
+   ],
+   "favored": [
+    "u_windwalker",
+    "u_warden_scepter"
+   ],
+   "tier_mats": [
+    [
+     "key_frag_bone",
+     0.33
+    ]
+   ]
+  },
+  "boss_burn_throat": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_throat_axe"
+   ],
+   "favored": [
+    "u_flamer_belt",
+    "u_scorch_skull"
+   ]
+  },
+  "boss_anvil_boss": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_anvil_heart"
+   ],
+   "favored": [
+    "u_anvil_hammer",
+    "u_meteor_amulet"
+   ]
+  },
+  "boss_furnace_lord": {
+   "picks": 7,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_furnace_crown"
+   ],
+   "favored": [
+    "u_sleepless",
+    "u_bellows_gloves"
+   ],
+   "tier_mats": [
+    [
+     "key_frag_fire",
+     0.33
+    ]
+   ]
+  },
+  "boss_thousand_face": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_mirror_orb"
+   ],
+   "favored": [
+    "u_phantom_blade",
+    "u_faceless"
+   ]
+  },
+  "boss_dark_god": {
+   "picks": 9,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_abyss_ring"
+   ],
+   "favored": [
+    "u_tri_staff",
+    "u_bone_robe"
+   ],
+   "tier_mats": [
+    [
+     "key_frag_gate",
+     0.33
+    ]
+   ]
+  },
+  "boss_tusk": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_tusk_skull"
+   ],
+   "favored": [
+    "u_butcher",
+    "u_ember_wand"
+   ]
+  },
+  "boss_watch_warden": {
+   "picks": 3,
+   "quality": "boss",
+   "entries": [["item", 75], ["gold", 15], ["potion", 10]],
+   "guarantee": "rare_item"
+  },
+  "boss_gravedigger": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_warden_lamp"
+   ],
+   "favored": [
+    "u_bonecrusher",
+    "u_digger_cord"
+   ]
+  },
+  "boss_rot_mother": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_rotblood_belt"
+   ],
+   "favored": [
+    "u_rotblood_skull",
+    "u_festering_gloves"
+   ]
+  },
+  "boss_blood_queen": {
+   "picks": 7,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     15
+    ],
+    [
+     "item",
+     70
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_queenring"
+   ],
+   "favored": [
+    "u_tombward",
+    "u_bloodpact_beads"
+   ],
+   "tier_mats": [
+    [
+     "key_frag_blood",
+     0.33
+    ]
+   ]
+  },
+  "mats": {
+   "picks": 1,
+   "entries": [
+    [
+     "rune_low",
+     40
+    ],
+    [
+     "gem_chipped",
+     40
+    ],
+    [
+     "essence",
+     20
+    ]
+   ]
+  },
+  "echo_blood_queen": {
+   "picks": 7,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     25
+    ],
+    [
+     "item",
+     55
+    ],
+    [
+     "mats",
+     20
+    ]
+   ],
+   "guarantee": "rare_item",
+   "mat_drops": [
+    [
+     "key_frag_blood",
+     0.5
+    ],
+    [
+     "key_heart_blood",
+     0.5
+    ],
+    [
+     "ess_legend",
+     0.5
+    ]
+   ],
+   "set_drops": [
+    [
+     "s_lock_crown",
+     0.5
+    ]
+   ]
+  },
+  "echo_bone_king": {
+   "picks": 7,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     25
+    ],
+    [
+     "item",
+     55
+    ],
+    [
+     "mats",
+     20
+    ]
+   ],
+   "guarantee": "rare_item",
+   "mat_drops": [
+    [
+     "key_frag_bone",
+     0.5
+    ],
+    [
+     "key_heart_bone",
+     0.5
+    ],
+    [
+     "ess_legend",
+     0.5
+    ]
+   ],
+   "set_drops": [
+    [
+     "s_lock_mail",
+     0.5
+    ]
+   ]
+  },
+  "echo_furnace_lord": {
+   "picks": 7,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     25
+    ],
+    [
+     "item",
+     55
+    ],
+    [
+     "mats",
+     20
+    ]
+   ],
+   "guarantee": "rare_item",
+   "mat_drops": [
+    [
+     "key_frag_fire",
+     0.5
+    ],
+    [
+     "key_heart_fire",
+     0.5
+    ],
+    [
+     "ess_legend",
+     0.5
+    ]
+   ],
+   "set_drops": [
+    [
+     "s_lock_grip",
+     0.5
+    ]
+   ]
+  },
+  "echo_thousand_face": {
+   "picks": 7,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     25
+    ],
+    [
+     "item",
+     55
+    ],
+    [
+     "mats",
+     20
+    ]
+   ],
+   "guarantee": "rare_item",
+   "mat_drops": [
+    [
+     "key_frag_gate",
+     0.5
+    ],
+    [
+     "key_heart_gate",
+     0.5
+    ],
+    [
+     "ess_legend",
+     0.5
+    ]
+   ],
+   "set_drops": [
+    [
+     "s_lock_boots",
+     0.5
+    ]
+   ]
+  },
+  "echo_dark_god": {
+   "picks": 9,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     25
+    ],
+    [
+     "item",
+     55
+    ],
+    [
+     "mats",
+     20
+    ]
+   ],
+   "guarantee": "rare_item",
+   "mat_drops": [
+    [
+     "ess_legend",
+     1.0
+    ]
+   ],
+   "exclusive": [
+    "u_lockbreaker",
+    "u_beyond_star",
+    "u_gatekeeper_bone"
+   ],
+   "exclusive_chance": 0.5
+  },
+  "boss_salt_hag": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_salt_ladle"
+   ],
+   "favored": [
+    "u_brine_orb",
+    "u_pickled_skull"
+   ]
+  },
+  "boss_tide_caller": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_late_bell"
+   ],
+   "favored": [
+    "u_drunk_grip",
+    "u_blue_coat"
+   ]
+  },
+  "boss_tide_lord": {
+   "picks": 9,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_roll_of_names"
+   ],
+   "favored": [
+    "u_lord_blade",
+    "u_tide_ring"
+   ]
+  },
+  "boss_kamen": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_kamen_purse"
+   ],
+   "favored": [
+    "u_caravan_weight",
+    "u_clerk_coat"
+   ]
+  },
+  "boss_whitethroat": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_whitethroat_fang"
+   ],
+   "favored": [
+    "u_wolf_grip",
+    "u_wolf_torch"
+   ]
+  },
+  "boss_vasily": {
+   "picks": 9,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_vasily_axe"
+   ],
+   "favored": [
+    "u_guide_lamp",
+    "u_carry_rope"
+   ]
+  },
+  "boss_fire_demon": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_ember_heart"
+   ]
+  },
+  "boss_water_lord": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_tide_shield"
+   ]
+  },
+  "boss_ancient_berserker": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_spirit_axe"
+   ]
+  },
+  "boss_evil_warlock": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_altar_skull"
+   ]
+  },
+  "boss_ice_demon": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_ice_claw"
+   ]
+  },
+  "boss_plague_mage": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_plague_wand"
+   ]
+  },
+  "boss_fallen_king": {
+   "picks": 5,
+   "quality": "boss",
+   "entries": [
+    [
+     "gold",
+     20
+    ],
+    [
+     "item",
+     65
+    ],
+    [
+     "mats",
+     15
+    ]
+   ],
+   "guarantee": "rare_item",
+   "exclusive": [
+    "u_fallen_crown"
+   ]
+  }
+ },
+ "gold": {
+  "min": 3,
+  "max": 8,
+  "per_level": 1.05
+ },
+ "essence": [
+  [
+   "ess_magic",
+   70
+  ],
+  [
+   "ess_rare",
+   25
+  ],
+  [
+   "ess_legend",
+   5
+  ]
+ ],
+ "rules": {
+  "plain_white": [
+   0.7,
+   0.3
+  ],
+  "special": {
+   "unique_ref": 30,
+   "set_ref": 18,
+   "story_min_pool": {
+    "unique": 15,
+    "set": 0
+   }
+  },
+  "tier_step": {
+   "unique": 0.03,
+   "set": 0.04,
+   "rare": 0.05,
+   "magic": 0.0
+  },
+  "act_mats": [
+   [
+    [
+     "rune_low",
+     60
+    ],
+    [
+     "gem_chipped",
+     20
+    ],
+    [
+     "essence",
+     20
+    ]
+   ],
+   [
+    [
+     "rune_low",
+     20
+    ],
+    [
+     "gem_chipped",
+     60
+    ],
+    [
+     "essence",
+     20
+    ]
+   ],
+   [
+    [
+     "rune_low",
+     20
+    ],
+    [
+     "gem_chipped",
+     20
+    ],
+    [
+     "essence",
+     60
+    ]
+   ],
+   [
+    [
+     "rune_low",
+     15
+    ],
+    [
+     "rune_high",
+     35
+    ],
+    [
+     "gem_chipped",
+     25
+    ],
+    [
+     "essence",
+     25
+    ]
+   ],
+   [
+    [
+     "rune_low",
+     15
+    ],
+    [
+     "rune_high",
+     30
+    ],
+    [
+     "gem_chipped",
+     30
+    ],
+    [
+     "essence",
+     25
+    ]
+   ],
+   [
+    [
+     "rune_low",
+     10
+    ],
+    [
+     "rune_high",
+     35
+    ],
+    [
+     "gem_chipped",
+     25
+    ],
+    [
+     "essence",
+     30
+    ]
+   ]
+  ],
+  "boss": {
+   "exclusive": 0.08,
+   "favored": 0.04
+  },
+  "key": {
+   "min_layer": 7
+  },
+  "boss_pity": {
+   "set": 5,
+   "unique": 8
+  }
+ }
+}

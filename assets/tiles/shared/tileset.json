@@ -1,0 +1,145 @@
+{
+ "name": "shared",
+ "props": [
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "waypoint",
+   "base": [
+    0,
+    0
+   ],
+   "flat": true,
+   "glow": "#6ab8ff",
+   "glow_y": 20,
+   "file": "prop_waypoint.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": true,
+   "name": "gate",
+   "base": [
+    0,
+    0
+   ],
+   "file": "prop_gate.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "stairs_down",
+   "base": [
+    0,
+    0
+   ],
+   "flat": true,
+   "file": "prop_stairs_down.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "shrine",
+   "base": [
+    1,
+    1
+   ],
+   "glow": "#ffd070",
+   "glow_y": 32,
+   "file": "prop_shrine.png",
+   "w": 32,
+   "h": 64
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "chest",
+   "base": [
+    1,
+    1
+   ],
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "burrow",
+   "base": [
+    0,
+    0
+   ],
+   "flat": true,
+   "file": "prop_burrow.png",
+   "w": 48,
+   "h": 28
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "ladder_hole",
+   "base": [
+    0,
+    0
+   ],
+   "flat": true,
+   "file": "prop_ladder_hole.png",
+   "w": 52,
+   "h": 34
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "open_grave",
+   "base": [
+    0,
+    0
+   ],
+   "flat": true,
+   "file": "prop_open_grave.png",
+   "w": 60,
+   "h": 36
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "bone_pile",
+   "base": [
+    1,
+    1
+   ],
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "size": "fixed",
+   "weight": 0,
+   "fade": false,
+   "name": "stash",
+   "base": [
+    1,
+    1
+   ],
+   "file": "prop_stash.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": []
+}

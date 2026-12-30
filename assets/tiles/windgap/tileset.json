@@ -1,0 +1,231 @@
+{
+ "name": "windgap",
+ "title": "风口",
+ "kind": "outdoor",
+ "void": "#0a0d12",
+ "has_b": true,
+ "ground_weights_a": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": true,
+ "decal_density": 0.07,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "dead_tree",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_dead_tree.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "dead_tree_big",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "file": "prop_dead_tree_big.png",
+   "w": 64,
+   "h": 96
+  },
+  {
+   "name": "rock",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_rock.png",
+   "w": 32,
+   "h": 28
+  },
+  {
+   "name": "boulder",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_boulder.png",
+   "w": 64,
+   "h": 48
+  },
+  {
+   "name": "brazier",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ff7a2a",
+   "glow_y": 26,
+   "flicker": true,
+   "light_radius": 150,
+   "file": "prop_brazier.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "crate",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_crate.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "clay_pot",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_clay_pot.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "loot_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_loot_pile.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "loot_pile_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_loot_pile_open.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "dead_traveler",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_dead_traveler.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "dead_traveler_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_dead_traveler_open.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "scorch",
+   "file": "deco_scorch.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "pebbles",
+   "file": "deco_pebbles.png"
+  },
+  {
+   "name": "tuft",
+   "file": "deco_tuft.png"
+  }
+ ]
+}

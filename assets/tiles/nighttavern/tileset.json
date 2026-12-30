@@ -1,0 +1,232 @@
+{
+ "name": "nighttavern",
+ "title": "长夜酒馆",
+ "kind": "outdoor",
+ "void": "#060908",
+ "has_b": true,
+ "ground_weights_a": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": true,
+ "decal_density": 0.04,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "stash",
+   "size": "building",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_stash.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "waypoint",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "glow": "#6ab8ff",
+   "glow_y": 20,
+   "file": "prop_waypoint.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "tree",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "file": "prop_tree.png",
+   "w": 64,
+   "h": 96,
+   "pass": true
+  },
+  {
+   "name": "bush_tree",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_bush_tree.png",
+   "w": 32,
+   "h": 48,
+   "pass": true
+  },
+  {
+   "name": "bonfire",
+   "weight": 0,
+   "fade": false,
+   "size": "building",
+   "base": [
+    3,
+    1
+   ],
+   "glow": "#ff8a2a",
+   "glow_y": 14,
+   "flicker": true,
+   "light_radius": 260,
+   "file": "prop_bonfire.png",
+   "w": 48,
+   "h": 22
+  },
+  {
+   "name": "log_seat",
+   "weight": 0,
+   "fade": false,
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "file": "prop_log_seat.png",
+   "w": 30,
+   "h": 10,
+   "pass": true
+  },
+  {
+   "name": "stump",
+   "weight": 0,
+   "fade": false,
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "file": "prop_stump.png",
+   "w": 16,
+   "h": 14,
+   "pass": true
+  },
+  {
+   "name": "bar",
+   "weight": 0,
+   "fade": true,
+   "size": "building",
+   "base": [
+    3,
+    1
+   ],
+   "light": "#ffb060",
+   "light_y": 44,
+   "light_radius": 120,
+   "file": "prop_bar.png",
+   "w": 96,
+   "h": 72
+  },
+  {
+   "name": "barrels",
+   "weight": 0,
+   "fade": false,
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "file": "prop_barrels.png",
+   "w": 32,
+   "h": 32,
+   "pass": true
+  },
+  {
+   "name": "round_table",
+   "weight": 0,
+   "fade": false,
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "glow": "#ffb060",
+   "glow_y": 16,
+   "flicker": true,
+   "light_radius": 70,
+   "file": "prop_round_table.png",
+   "w": 28,
+   "h": 22,
+   "pass": true
+  },
+  {
+   "name": "lantern_post",
+   "weight": 0,
+   "fade": false,
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "glow": "#ffb060",
+   "glow_y": 36,
+   "flicker": true,
+   "light_radius": 110,
+   "file": "prop_lantern_post.png",
+   "w": 14,
+   "h": 46,
+   "pass": true
+  },
+  {
+   "name": "candles",
+   "weight": 0,
+   "fade": false,
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "glow": "#ffc060",
+   "glow_y": 6,
+   "flicker": true,
+   "light_radius": 56,
+   "file": "prop_candles.png",
+   "w": 16,
+   "h": 12,
+   "pass": true
+  }
+ ],
+ "decals": [
+  {
+   "name": "tuft",
+   "file": "deco_tuft.png"
+  },
+  {
+   "name": "pebbles",
+   "file": "deco_pebbles.png"
+  },
+  {
+   "name": "flowers",
+   "file": "deco_flowers.png"
+  }
+ ]
+}

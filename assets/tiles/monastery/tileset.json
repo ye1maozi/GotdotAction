@@ -1,0 +1,217 @@
+{
+ "name": "monastery",
+ "title": "荒废修道院",
+ "kind": "dungeon",
+ "void": "#070505",
+ "has_b": true,
+ "ground_weights_a": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": false,
+ "decal_density": 0.05,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "pillar",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": true,
+   "file": "prop_pillar.png",
+   "w": 32,
+   "h": 64
+  },
+  {
+   "name": "statue",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": true,
+   "file": "prop_statue.png",
+   "w": 32,
+   "h": 64
+  },
+  {
+   "name": "candelabra",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "glow": "#ffb04a",
+   "glow_y": 34,
+   "flicker": true,
+   "file": "prop_candelabra.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "pillar_broken",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_pillar_broken.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "barrel",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_barrel.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "offering_box",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_offering_box.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "reliquary",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_reliquary.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "reliquary_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_reliquary_open.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "nun_coffin",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_nun_coffin.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "nun_coffin_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_nun_coffin_open.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "blood",
+   "file": "deco_blood.png"
+  },
+  {
+   "name": "blood_small",
+   "file": "deco_blood_small.png"
+  },
+  {
+   "name": "glass",
+   "file": "deco_glass.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  }
+ ]
+}

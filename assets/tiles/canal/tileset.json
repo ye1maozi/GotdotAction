@@ -1,0 +1,359 @@
+{
+ "name": "canal",
+ "title": "运河区",
+ "kind": "outdoor",
+ "void": "#1a4c5c",
+ "has_b": true,
+ "ground_weights_a": [
+  40,
+  30,
+  12,
+  10,
+  4,
+  4
+ ],
+ "ground_weights_b": [
+  50,
+  30,
+  10,
+  6,
+  2,
+  2
+ ],
+ "flip_ground": false,
+ "decal_density": 0.06,
+ "water": true,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": true,
+ "props": [
+  {
+   "name": "broken_column",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_broken_column.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "city_statue",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "file": "prop_city_statue.png",
+   "w": 32,
+   "h": 72
+  },
+  {
+   "name": "ruined_wall",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "file": "prop_ruined_wall.png",
+   "w": 64,
+   "h": 80
+  },
+  {
+   "name": "fountain",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_fountain.png",
+   "w": 64,
+   "h": 48
+  },
+  {
+   "name": "market_stall",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_market_stall.png",
+   "w": 64,
+   "h": 52
+  },
+  {
+   "name": "anchor",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_anchor.png",
+   "w": 32,
+   "h": 44
+  },
+  {
+   "name": "rubble",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": false,
+   "file": "prop_rubble.png",
+   "w": 32,
+   "h": 28
+  },
+  {
+   "name": "bone_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "stranded_boat",
+   "size": "large",
+   "base": [
+    3,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_stranded_boat.png",
+   "w": 96,
+   "h": 56
+  },
+  {
+   "name": "street_lamp",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#6ad0d8",
+   "glow_y": 50,
+   "flicker": true,
+   "light_radius": 170,
+   "file": "prop_street_lamp.png",
+   "w": 32,
+   "h": 64
+  },
+  {
+   "name": "gate",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_gate.png",
+   "w": 96,
+   "h": 92
+  },
+  {
+   "name": "amphora",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_amphora.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "market_crate",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_market_crate.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "looted_cart",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_looted_cart.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "looted_cart_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_looted_cart_open.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "drowned_sailor",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_drowned_sailor.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "drowned_sailor_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_drowned_sailor_open.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "boat_a",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "on_water": true,
+   "file": "prop_boat_a.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "boat_b",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "on_water": true,
+   "file": "prop_boat_b.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "burrow",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "file": "prop_burrow.png",
+   "w": 52,
+   "h": 34
+  }
+ ],
+ "decals": [
+  {
+   "name": "silt",
+   "file": "deco_silt.png"
+  },
+  {
+   "name": "puddle",
+   "file": "deco_puddle.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "weed",
+   "file": "deco_weed.png"
+  },
+  {
+   "name": "bones",
+   "file": "deco_bones.png"
+  },
+  {
+   "name": "pebbles",
+   "file": "deco_pebbles.png"
+  }
+ ]
+}

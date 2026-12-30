@@ -1,0 +1,290 @@
+[
+ {
+  "id": "gem_ruby_1",
+  "name": "碎裂的红宝石",
+  "grade": 1,
+  "drop_level": 1,
+  "weapon": {
+   "stat": "fire_dmg",
+   "value": 2,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "life_max",
+   "value": 4,
+   "unit": "life"
+  },
+  "shield": {
+   "stat": "res_fire",
+   "value": 8
+  }
+ },
+ {
+  "id": "gem_ruby_2",
+  "name": "红宝石",
+  "grade": 2,
+  "drop_level": 12,
+  "weapon": {
+   "stat": "fire_dmg",
+   "value": 3,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "life_max",
+   "value": 6,
+   "unit": "life"
+  },
+  "shield": {
+   "stat": "res_fire",
+   "value": 12
+  }
+ },
+ {
+  "id": "gem_ruby_3",
+  "name": "完美的红宝石",
+  "grade": 3,
+  "drop_level": 25,
+  "weapon": {
+   "stat": "fire_dmg",
+   "value": 5,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "life_max",
+   "value": 8,
+   "unit": "life"
+  },
+  "shield": {
+   "stat": "res_fire",
+   "value": 18
+  }
+ },
+ {
+  "id": "gem_sapphire_1",
+  "name": "碎裂的蓝宝石",
+  "grade": 1,
+  "drop_level": 1,
+  "weapon": {
+   "stat": "cold_dmg",
+   "value": 2,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "resource_max",
+   "value": 10
+  },
+  "shield": {
+   "stat": "res_cold",
+   "value": 8
+  }
+ },
+ {
+  "id": "gem_sapphire_2",
+  "name": "蓝宝石",
+  "grade": 2,
+  "drop_level": 12,
+  "weapon": {
+   "stat": "cold_dmg",
+   "value": 3,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "resource_max",
+   "value": 20
+  },
+  "shield": {
+   "stat": "res_cold",
+   "value": 12
+  }
+ },
+ {
+  "id": "gem_sapphire_3",
+  "name": "完美的蓝宝石",
+  "grade": 3,
+  "drop_level": 25,
+  "weapon": {
+   "stat": "cold_dmg",
+   "value": 5,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "resource_max",
+   "value": 30
+  },
+  "shield": {
+   "stat": "res_cold",
+   "value": 18
+  }
+ },
+ {
+  "id": "gem_topaz_1",
+  "name": "碎裂的黄宝石",
+  "grade": 1,
+  "drop_level": 1,
+  "weapon": {
+   "stat": "light_dmg",
+   "value": 2,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "magic_find",
+   "value": 10
+  },
+  "shield": {
+   "stat": "res_light",
+   "value": 8
+  }
+ },
+ {
+  "id": "gem_topaz_2",
+  "name": "黄宝石",
+  "grade": 2,
+  "drop_level": 12,
+  "weapon": {
+   "stat": "light_dmg",
+   "value": 3,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "magic_find",
+   "value": 20
+  },
+  "shield": {
+   "stat": "res_light",
+   "value": 12
+  }
+ },
+ {
+  "id": "gem_topaz_3",
+  "name": "完美的黄宝石",
+  "grade": 3,
+  "drop_level": 25,
+  "weapon": {
+   "stat": "light_dmg",
+   "value": 5,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "magic_find",
+   "value": 30
+  },
+  "shield": {
+   "stat": "res_light",
+   "value": 18
+  }
+ },
+ {
+  "id": "gem_emerald_1",
+  "name": "碎裂的翡翠",
+  "grade": 1,
+  "drop_level": 1,
+  "weapon": {
+   "stat": "poison_dmg",
+   "value": 6,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "life_regen",
+   "value": 0.4,
+   "unit": "life"
+  },
+  "shield": {
+   "stat": "res_poison",
+   "value": 8
+  }
+ },
+ {
+  "id": "gem_emerald_2",
+  "name": "翡翠",
+  "grade": 2,
+  "drop_level": 12,
+  "weapon": {
+   "stat": "poison_dmg",
+   "value": 9,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "life_regen",
+   "value": 0.6,
+   "unit": "life"
+  },
+  "shield": {
+   "stat": "res_poison",
+   "value": 12
+  }
+ },
+ {
+  "id": "gem_emerald_3",
+  "name": "完美的翡翠",
+  "grade": 3,
+  "drop_level": 25,
+  "weapon": {
+   "stat": "poison_dmg",
+   "value": 14,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "life_regen",
+   "value": 0.9,
+   "unit": "life"
+  },
+  "shield": {
+   "stat": "res_poison",
+   "value": 18
+  }
+ },
+ {
+  "id": "gem_diamond_1",
+  "name": "碎裂的钻石",
+  "grade": 1,
+  "drop_level": 1,
+  "weapon": {
+   "stat": "phys_pct",
+   "value": 4
+  },
+  "armor": {
+   "stat": "armor_pct",
+   "value": 10
+  },
+  "shield": {
+   "stat": "res_all",
+   "value": 8
+  }
+ },
+ {
+  "id": "gem_diamond_2",
+  "name": "钻石",
+  "grade": 2,
+  "drop_level": 12,
+  "weapon": {
+   "stat": "phys_pct",
+   "value": 8
+  },
+  "armor": {
+   "stat": "armor_pct",
+   "value": 20
+  },
+  "shield": {
+   "stat": "res_all",
+   "value": 12
+  }
+ },
+ {
+  "id": "gem_diamond_3",
+  "name": "完美的钻石",
+  "grade": 3,
+  "drop_level": 25,
+  "weapon": {
+   "stat": "phys_pct",
+   "value": 14
+  },
+  "armor": {
+   "stat": "armor_pct",
+   "value": 30
+  },
+  "shield": {
+   "stat": "res_all",
+   "value": 18
+  }
+ }
+]

@@ -1,0 +1,314 @@
+{
+ "name": "scorched",
+ "title": "焦土",
+ "kind": "outdoor",
+ "void": "#2e0a06",
+ "has_b": true,
+ "ground_weights_a": [
+  40,
+  30,
+  12,
+  10,
+  4,
+  4
+ ],
+ "ground_weights_b": [
+  40,
+  30,
+  12,
+  10,
+  4,
+  4
+ ],
+ "flip_ground": true,
+ "decal_density": 0.07,
+ "water": true,
+ "lava": true,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": true,
+ "props": [
+  {
+   "name": "charred_tree",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": false,
+   "file": "prop_charred_tree.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "charred_tree_big",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": true,
+   "file": "prop_charred_tree_big.png",
+   "w": 64,
+   "h": 96
+  },
+  {
+   "name": "ash_rock",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": false,
+   "file": "prop_ash_rock.png",
+   "w": 32,
+   "h": 28
+  },
+  {
+   "name": "boulder",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_boulder.png",
+   "w": 64,
+   "h": 48
+  },
+  {
+   "name": "obsidian",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_obsidian.png",
+   "w": 40,
+   "h": 56
+  },
+  {
+   "name": "obsidian_b",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_obsidian_b.png",
+   "w": 40,
+   "h": 56
+  },
+  {
+   "name": "bone_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "wreck_ribs",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_wreck_ribs.png",
+   "w": 64,
+   "h": 44
+  },
+  {
+   "name": "lava_vent",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ff7a30",
+   "glow_y": 16,
+   "flicker": true,
+   "light_radius": 160,
+   "file": "prop_lava_vent.png",
+   "w": 40,
+   "h": 36
+  },
+  {
+   "name": "gate",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_gate.png",
+   "w": 96,
+   "h": 80
+  },
+  {
+   "name": "burrow",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "file": "prop_burrow.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "cinder_urn",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_cinder_urn.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "ore_basket",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_ore_basket.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "burnt_wagon",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_burnt_wagon.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "burnt_wagon_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_burnt_wagon_open.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "dead_miner",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_dead_miner.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "dead_miner_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_dead_miner_open.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "ash",
+   "file": "deco_ash.png"
+  },
+  {
+   "name": "ash_b",
+   "file": "deco_ash_b.png"
+  },
+  {
+   "name": "scorch",
+   "file": "deco_scorch.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "pebbles",
+   "file": "deco_pebbles.png"
+  }
+ ]
+}

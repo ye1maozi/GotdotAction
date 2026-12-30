@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=4]
+
+[ext_resource type="Script" uid="uid://b1eiqdkr22fdl" path="res://game/world/block_template.gd" id="1"]
+[ext_resource type="TileSet" path="res://assets/tiles/logic/logic_tiles.tres" id="2"]
+
+[node name="SealW" type="Node2D" unique_id=1755276526]
+script = ExtResource("1")
+role = "seal"
+seal_dir = "w"
+
+[node name="Logic" type="TileMapLayer" parent="." unique_id=1178640268]
+tile_map_data = PackedByteArray("AAAAAAYAAAADAAAAAAABAAYAAAADAAAAAAAAAAcAAAADAAAAAAABAAcAAAADAAAAAAAAAAgAAAADAAAAAAABAAgAAAADAAAAAAAAAAkAAAADAAAAAAABAAkAAAADAAAAAAA=")
+tile_set = ExtResource("2")
+
+[node name="Markers" type="Node2D" parent="." unique_id=1417291437]
+
+[node name="Props" type="Node2D" parent="." unique_id=21713655]

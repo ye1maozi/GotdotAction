@@ -1,0 +1,205 @@
+{
+ "name": "hearth",
+ "title": "炉边驿",
+ "kind": "outdoor",
+ "void": "#0a0d12",
+ "has_b": true,
+ "ground_weights_a": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": true,
+ "decal_density": 0.04,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "shop",
+   "size": "building",
+   "base": [
+    5,
+    3
+   ],
+   "weight": 0,
+   "fade": true,
+   "light": "#ffb060",
+   "light_y": 30,
+   "light_radius": 170,
+   "file": "prop_shop.png",
+   "w": 160,
+   "h": 144
+  },
+  {
+   "name": "alchemy",
+   "size": "building",
+   "base": [
+    5,
+    3
+   ],
+   "weight": 0,
+   "fade": true,
+   "light": "#b0e8c0",
+   "light_y": 30,
+   "light_radius": 160,
+   "file": "prop_alchemy.png",
+   "w": 160,
+   "h": 144
+  },
+  {
+   "name": "cottage",
+   "size": "building",
+   "base": [
+    3,
+    3
+   ],
+   "weight": 0,
+   "fade": true,
+   "light": "#ffb060",
+   "light_y": 20,
+   "light_radius": 120,
+   "file": "prop_cottage.png",
+   "w": 96,
+   "h": 112
+  },
+  {
+   "name": "tent",
+   "size": "building",
+   "base": [
+    3,
+    2
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_tent.png",
+   "w": 96,
+   "h": 80
+  },
+  {
+   "name": "stash",
+   "size": "building",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_stash.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "waypoint",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "glow": "#6ab8ff",
+   "glow_y": 20,
+   "file": "prop_waypoint.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "campfire",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ff8a2a",
+   "glow_y": 10,
+   "flicker": true,
+   "light_radius": 190,
+   "file": "prop_campfire.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "well",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_well.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "signpost",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_signpost.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "tree",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "file": "prop_tree.png",
+   "w": 64,
+   "h": 96
+  },
+  {
+   "name": "bush_tree",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_bush_tree.png",
+   "w": 32,
+   "h": 48
+  }
+ ],
+ "decals": [
+  {
+   "name": "tuft",
+   "file": "deco_tuft.png"
+  },
+  {
+   "name": "pebbles",
+   "file": "deco_pebbles.png"
+  },
+  {
+   "name": "flowers",
+   "file": "deco_flowers.png"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>像素：暗黑之神 · 系统与代码手册</title>
+<style>
+:root{--ink:#202f2d;--muted:#566b65;--paper:#faf8f1;--line:#dadbd0;--pine:#143a35;--gold:#dec081;--green:#126756;--rail:270px;--bar:76px}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.8 'Microsoft YaHei UI','PingFang SC',sans-serif;color:var(--ink);background:var(--paper);overflow-wrap:anywhere}
+a{text-decoration:none;color:var(--green)}a:hover{text-decoration:underline;text-underline-offset:4px}
+button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}
+button{border:0;background:none;padding:0}button:hover{color:var(--green)}:focus-visible{outline:3px solid #c79641;outline-offset:2px}
+header{position:sticky;top:0;background:var(--pine);color:white;z-index:5;box-shadow:0 2px 8px #0001}
+.top{height:var(--bar);max-width:1400px;margin:auto;padding:0 32px;display:flex;align-items:center;gap:26px}
+.brand{font:bold 21px Georgia,SimSun,serif;letter-spacing:1.5px;color:#ffefce;white-space:nowrap;display:flex;gap:13px;align-items:center}
+.brand svg{width:30px}.version{color:#b4cec3;font-size:13px;margin-left:auto;white-space:nowrap}
+.search{display:flex;gap:12px;background:#0d2c29;border:1px solid #52726a;border-radius:6px;padding:6px 14px;align-items:center;flex:1;max-width:560px;margin:auto}
+.search svg{width:19px;flex-shrink:0;color:var(--gold)}#q{background:transparent;border:0;outline:0;width:100%;font-size:15px;color:white}
+.search:focus-within{border-color:var(--gold)}#q::placeholder{color:#b5c6c0}kbd{border:1px solid #50736b;border-radius:3px;padding:0 7px;color:#b5c6c0}
+.layout{max-width:1400px;margin:auto;display:grid;grid-template-columns:var(--rail) minmax(0,1fr)}
+aside{position:sticky;top:var(--bar);height:calc(100vh - var(--bar));border-right:1px solid var(--line);padding:26px 16px 40px 24px;overflow:auto;scrollbar-width:thin}
+#tabs{display:flex;border-bottom:1px solid var(--line);gap:20px;margin:0 8px 16px}
+#tabs button{font-weight:600;color:var(--muted);padding-bottom:8px;border-bottom:3px solid transparent}
+#tabs button.sel{color:var(--pine);border-color:#bc893a}
+nav a{display:flex;align-items:center;gap:12px;padding:7px 11px;line-height:1.7;color:#364c48;font-size:14px;border-radius:4px}
+nav a:hover,.pill:hover{background:#e9ede3;text-decoration:none}
+nav a.sel{font-weight:bold;background:#dce9df;color:#104c40}
+nav small{font:13px Consolas,monospace;color:#947444}nav em{font:12px Consolas,monospace;margin-left:auto;color:var(--muted)}
+nav h4{margin:18px 10px 4px;color:#796238;font-size:12px;letter-spacing:2px}
+.files{border-top:1px solid var(--line);margin:20px 9px;padding-top:15px;display:flex;gap:12px;font-size:13px}
+main{width:100%;max-width:1080px;padding:34px clamp(24px,4vw,64px) 80px;min-width:0}
+.eyebrow{color:#896529;font-size:13px;letter-spacing:2px;font-weight:bold;margin-bottom:8px}
+h1,h2,h3,h4,p{margin:0}h1{font:bold clamp(26px,3.3vw,39px)/1.4 Georgia,SimSun,serif;letter-spacing:1px;color:var(--pine)}
+h2{font-size:19px;margin:26px 0 8px}h3{font-size:17px;margin:20px 0 5px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:center}
+.hero img{display:block;width:100%;border:4px solid #fff;outline:1px solid #d4ccb7;box-shadow:0 5px 16px #182f2720}
+.hero p,.sub{color:var(--muted);margin-top:10px;font-size:14px}
+.numbers{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid #c8c7b8;margin:25px 0}
+.numbers a{text-align:center;margin:14px 0;color:var(--muted);font-size:13px;line-height:1.5}.numbers a+a{border-left:1px solid var(--line)}
+.numbers b{display:block;font:600 25px/1.25 Georgia;color:var(--pine)}
+article{font-size:16px;line-height:1.95;max-width:850px}
+article p{margin:15px 0}article ul{list-style:square;padding-left:21px}article li{padding-left:4px;margin:12px 0}li::marker{color:#b28c4d}
+article a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#81afa0}
+.pager,.line,.filters,.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.pager{justify-content:space-between;border-top:1px solid var(--line);padding-top:20px;margin-top:32px;font-size:14px}
+.line{justify-content:space-between}.filters{margin:18px 0}
+.pill,select{padding:5px 12px;font-size:14px;border:1px solid #c8cec1;border-radius:5px;color:var(--pine);max-width:100%;background:#fffdf8}
+.pill.sel{background:var(--pine);color:white;border-color:var(--pine)}
+.record{border:1px solid var(--line);border-radius:6px;margin:12px 0;background:#fffefa;overflow:hidden}
+summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 18px}summary::-webkit-details-marker{display:none}
+summary:after{content:'+';margin-left:auto;font-size:20px;font-family:monospace;color:var(--green)}
+details[open]>summary:after{content:'−'}summary:hover{background:#f5f5ee}summary img{image-rendering:pixelated;width:44px;height:44px;object-fit:contain}
+summary strong{font-size:17px;color:var(--pine)}.meta{font-size:13px;color:#72603a}code{font:13px/1.7 Consolas,monospace;color:var(--muted);margin-left:9px}
+.detail{padding:0 18px 14px}dl{margin:0 0 12px;display:grid;grid-template-columns:clamp(120px,22%,210px) minmax(0,1fr);font-size:14px}
+dt,dd{padding:8px 10px;border-top:1px solid #e4e5dd;white-space:pre-wrap;margin:0}dt{color:#516860;background:#f6f6ef}
+.links{font-size:13px;gap:5px 16px}pre{max-height:430px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:15px;color:#e0eee4;background:#18352f;font:13px/1.6 Consolas,monospace}
+.raw summary{font-size:13px;width:fit-content;padding:5px 0}.raw summary:after{font-size:14px}
+.tip{margin:15px 0;padding:10px 16px;border-left:3px solid #b38a40;background:#f3efdf;font-size:14px}
+.slider{display:flex;gap:15px;align-items:center;margin:24px 0}input[type=range]{flex:1;accent-color:var(--green);min-width:80px}
+.grid{overflow:auto;max-height:53vh}table{border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;width:100%}
+th,td{text-align:right;padding:8px 10px;white-space:nowrap;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;color:#fff;background:var(--pine)}tr.sel{background:#efdfb7}
+#menu{display:none}#menu:hover{color:var(--gold)}
+@media(max-width:950px){:root{--rail:230px}.top{padding:0 18px}.version{display:none}aside{padding:20px 10px}.hero{grid-template-columns:1fr}.hero img{display:none}}
+@media(max-width:750px){:root{--bar:108px}.top{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;padding:6px 17px}.brand{font-size:18px}.brand svg{width:22px}#menu{display:block}.search{grid-column:1/-1;max-width:none;margin:0}.layout{display:block}aside{display:none;position:fixed;z-index:4;width:min(90%,320px);padding:15px;background:var(--paper);box-shadow:10px 5px 40px #0003}aside.show{display:block}main{padding:24px 17px 55px}.numbers b{font-size:21px}article{font-size:15px}dl{display:block}dd{border:0}.detail{padding:0 10px 12px}summary{padding:10px}.meta{font-size:12px}code{display:block;margin:0}kbd{display:none}}
+</style>
+</head>
+<body>
+<header><div class="top">
+<button id="menu" aria-controls="rail" aria-expanded="false">☰ 目录</button>
+<a href="#c=0" class="brand"><svg viewBox="0 0 32 38" fill="#deb979" aria-hidden="true"><path fill-rule="evenodd" d="M16 0 31 12 26 29 16 38 6 29 1 12ZM16 5 6 13 10 27 16 32 22 27 26 13Z"/><path d="M16 8 19 14 17 21H21V24H17V29H15V24H11V21H15L13 14Z"/></svg>像素 · 暗黑之神</a>
+<label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="q" placeholder="搜索系统、名称、ID、字段或函数" aria-label="全局搜索" autocomplete="off"><kbd>/</kbd></label>
+<span class="version">Godot 4.8　/　桌面离线版</span>
+</div></header>
+<div class="layout">
+<aside id="rail"><div id="tabs"></div><nav id="nav"></nav><div class="files"><a href="SYSTEMS.md">系统正文</a><a href="CATALOG.md">数据表</a><a href="CODE.md">源码索引</a></div></aside>
+<main id="main"></main>
+</div>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), {groups,chapters}=JSON.parse($('data').textContent);
+const sections={'角色与成长':['职业','技能','属性字典','武器动作','等级成长','佣兵'],'装备与经济':['套装','暗金','底材','词缀','装备特效','掉落表','镶嵌材料','符文之语','炼金','赌博'],'任务与地图':['任务','职业遗物','任务物品','角色与对话','幕与路线','区域','怪物与首领','怪物词缀','神龛'],'终局与设置':['回响之门','深渊之力','深渊曲线','系统设置'],'项目结构':['脚本','场景','着色器']};
+const tips={'技能':'数值依次为技能 1、10、20 级的原始参数。基础攻击固定 1 级。法力消耗的百分数按角色基础法力换算。','套装':'先列配置与单件样本，再列角色和物等均为 70 时的件数奖励。每档为累计值，已扣除单件属性。hit、life、armor 是换算单位。','词缀':'hit、life、armor 分别按参考一击、基础生命、12.5 × 物等换算。T5 以上另有回响限制。','掉落表':'类别按权重挑选。品质按暗金、套装、稀有、魔法的顺序判定，另计寻宝、保底和追加掉落。','任务':'主线按推进顺序排列。金币和经验单位随等级换算，特殊奖励另列。','区域':'定义等级会受难度修正。此前加载测试覆盖 71 个顺序区域和 20 个支线区域，另有 8 个回响区域定义。','脚本':'L 后的数字是声明行号。类名引用通过静态文本检索得到，动态加载和信号调用请结合系统正文。','深渊曲线':'列出 0～100 层的引擎采样。游戏上限为 999 层。','等级成长':'列出角色 1～70 级的引擎采样。满级升级经验记为 0。'};
+const related=[['职业','幕与路线'],['技能','职业'],['等级成长','属性字典'],['武器动作','怪物与首领','怪物词缀'],['底材','词缀'],['套装','暗金','符文之语','装备特效'],['掉落表'],['炼金','赌博','镶嵌材料'],['任务','任务物品','职业遗物','角色与对话'],['区域','幕与路线','怪物与首领','神龛'],['佣兵'],['回响之门','深渊曲线','深渊之力'],['系统设置'],['脚本','场景','着色器']];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=o=>'#'+new URLSearchParams(o).toString();
+const link=(o,t,cl='pill')=>'<a class="'+cl+'" href="'+esc(url(o))+'">'+esc(t)+'</a>';
+const jump=g=>link({g},g+' · '+groups[g].length);
+function inline(s){return esc(s).replace(/\[([^\]]+)\]\(((?:\.\.\/|tools\/)[\w./-]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')}
+function prose(s){return s.split(/\n\n+/).map(p=>p.startsWith('### ')?'<h2>'+inline(p.slice(4))+'</h2>':p.startsWith('- ')?'<ul>'+p.split('\n').map(l=>'<li>'+inline(l.slice(2))+'</li>').join('')+'</ul>':'<p>'+inline(p)+'</p>').join('')}
+function chapter(i){
+ const [t,b]=chapters[i];
+ const hero='<div class="hero"><div><div class="eyebrow">PIXEL DARK GOD　/　开发参考</div><h1>系统与代码手册</h1><p>从灰石村到深渊，按玩法查规则，按数据查实现。<br>基于当前工程的配置、代码与引擎采样，含结局剧透。</p></div><a href="campaign/03_mage.png" target="_blank"><img src="campaign/03_mage.png" alt="游戏实机画面"></a></div><div class="numbers">'+['技能','套装','任务','区域','脚本'].map(g=>'<a href="'+url({g})+'"><b>'+groups[g].length+'</b>'+g+'</a>').join('')+'</div>';
+ return (i?'<div class="eyebrow">系统手册　/　'+t.slice(0,2)+'　共 '+chapters.length+' 章</div><h1>'+esc(t.slice(3))+'</h1>':hero+'<h2>'+esc(t)+'</h2>')+'<div class="filters">'+related[i].map(jump).join('')+'</div><article>'+prose(b)+'</article><div class="pager">'+(i?link({c:i-1},'‹ '+chapters[i-1][0]):'<span></span>')+link({c:(i+1)%chapters.length},i===chapters.length-1?'返回首页':chapters[i+1][0]+' ›')+'</div>'
+}
+
+const records=[],normalize=s=>s.toLowerCase().replace(/\s+/g,'');
+function index(g,a,i,body=''){
+ const title=normalize(a.name+' '+a.key);
+ records.push({...a,g,i,title,hay:normalize([g,a.name,a.key,a.tag,body,JSON.stringify(a.rows),JSON.stringify(a.raw),a.src.join(' ')].join(' '))});
+}
+chapters.forEach(([name,b],i)=>index('系统手册',{name,key:String(i+1),tag:'系统手册',src:[]},i,b));
+for(const [g,items] of Object.entries(groups))items.forEach((a,i)=>index(g,a,i));
+const source=p=>'<a href="../'+esc(p)+'" title="'+esc(p)+'" target="_blank" rel="noopener">'+esc(p.split('/').pop())+' ↗</a>';
+function card(a,open){
+ if(a.g==='系统手册')return '<div class="record"><div class="detail" style="padding-top:14px">系统手册　'+link({c:a.i},a.name,'')+'</div></div>';
+ const icon=a.icon?'<img src="../'+esc(a.icon)+'" loading="lazy" alt="">':'';
+ const raw=a.raw?'<details class="raw"><summary>查看原始数据</summary><pre>'+esc(JSON.stringify(a.raw,null,2))+'</pre></details>':'';
+ return '<details class="record"'+(open?' open':'')+'><summary>'+icon+'<div><strong>'+esc(a.name)+'</strong><code>'+esc(a.key)+'</code><div class="meta">'+esc(a.g)+'　/　'+esc(a.tag)+'</div></div></summary><div class="detail"><dl>'+a.rows.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>'+raw+'<div class="links">'+a.src.map(source).join('')+link({g:a.g,id:a.i},'单条链接','')+'</div></div></details>'
+}
+let state,side='系统手册';
+function sidebar(){
+ $('tabs').innerHTML=['系统手册','数据图鉴','源码'].map(t=>'<button class="'+(side===t?'sel':'')+'">'+t+'</button>').join('');
+ $('nav').innerHTML=side==='系统手册'?chapters.map(([t],i)=>'<a class="'+(state.c===i&&!state.g&&!state.q?'sel':'')+'" href="'+url({c:i})+'"><small>'+t.slice(0,2)+'</small>'+esc(t.slice(3))+'</a>').join(''):Object.entries(sections).filter(([s])=>(s==='项目结构')===(side==='源码')).map(([s,arr])=>'<h4>'+s+'</h4>'+arr.map(g=>'<a class="'+(state.g===g?'sel':'')+'" href="'+url({g})+'">'+esc(g)+'<em>'+groups[g].length+'</em></a>').join('')).join('');
+}
+function curve(rows){
+ const a=rows[0];
+ return '<div class="slider"><label for="lv">'+(a.g==='等级成长'?'等级':'层数')+'</label><input id="lv" type="range" min="0" max="'+(rows.length-1)+'" value="0"><b id="cur">'+a.key+'</b>'+source(a.src[0])+'</div><div class="grid" id="grid"><table><thead><tr><th>序号</th>'+a.rows.map(([k])=>'<th>'+esc(k)+'</th>').join('')+'</tr></thead><tbody>'+rows.map((a,i)=>'<tr class="'+(i?'':'sel')+'"><td>'+esc(a.key)+'</td>'+a.rows.map(([,v])=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+function match(q){
+ const parts=q.toLowerCase().split(/\s+/).filter(Boolean);
+ const rank=a=>[a.key.toLowerCase(),a.name.toLowerCase()].includes(q.toLowerCase())?0:parts.every(t=>a.title.includes(t))?1:2;
+ return records.filter(a=>parts.every(t=>a.hay.includes(t))).sort((a,b)=>rank(a)-rank(b))
+}
+function catalog(){
+ const {g,q,tag,id}=state;
+ let all=q?match(q):records.filter(a=>a.g===g);
+ let rows=all.filter(a=>!g||a.g===g),filters='';
+ if(q){
+  const counts=new Map();
+  for(const a of all)counts.set(a.g,1+(counts.get(a.g)||0));
+  filters=link({q},'全部 '+all.length,'pill'+(!g?' sel':''))+[...counts].map(([k,n])=>link({q,g:k},k+' '+n,'pill'+(g===k?' sel':''))).join('');
+ }
+ if(g&&g!=='系统手册'){
+  const tags=[...new Set(rows.map(a=>a.tag))];
+  if(tags.length>1&&id===undefined)filters+='<select id="tag" aria-label="分类筛选"><option value="">所有分类</option>'+tags.map(t=>'<option'+(t===tag?' selected':'')+'>'+esc(t)+'</option>').join('')+'</select>';
+  if(tag)rows=rows.filter(a=>a.tag===tag);
+  if(id!==undefined){rows=rows.filter(a=>a.i===Number(id));filters+=link({g},'‹ 全部'+g)}
+ }
+ const head='<div class="eyebrow">'+(q?'全局检索':side)+'　/　'+rows.length+' 条</div><h1>'+esc(q?'“'+q+'”':g)+'</h1>'+(tips[g]?'<div class="tip">'+esc(tips[g])+'</div>':'')+'<div class="filters">'+filters+'</div>';
+ if(!rows.length)return head+'<p>没有匹配的结果。可以试试“火球”、set_storm 或 take_damage。</p><br>'+link({c:0},'返回首页');
+ if(!q&&id===undefined&&['等级成长','深渊曲线'].includes(g))return head+curve(rows);
+ const pages=Math.ceil(rows.length/20),p=Math.min(pages,Math.max(1,parseInt(state.p)||1)),offset=(p-1)*20;
+ const pager=pages>1?'<div class="pager">'+(p>1?link({...state,p:p-1},'‹ 上一页'):'<span></span>')+'<span>第 '+p+' / '+pages+' 页</span>'+(p<pages?link({...state,p:p+1},'下一页 ›'):'<span></span>')+'</div>':'';
+ return head+'<div class="line"><span class="sub">点击条目查看参数与来源</span><button class="pill" id="expand">展开本页</button></div>'+rows.slice(offset,offset+20).map((a,i)=>card(a,i===0||rows.length<=3)).join('')+pager
+}
+function menu(show){$('rail').classList.toggle('show',show);$('menu').setAttribute('aria-expanded',show)}
+function render(){
+ const opt=new URLSearchParams(location.hash.slice(1)),g=opt.get('g'),q=(opt.get('q')||'').trim();
+ state={q,g:Object.hasOwn(groups,g)||(q&&g==='系统手册')?g:'',c:Math.max(0,Math.min(chapters.length-1,parseInt(opt.get('c'))||0)),p:opt.get('p')||1,tag:opt.get('tag')||''};
+ if(opt.has('id'))state.id=opt.get('id');
+ if($('q').value.trim()!==q)$('q').value=q;
+ const old=side;
+ side=state.g&&state.g!=='系统手册'?(sections['项目结构'].includes(state.g)?'源码':'数据图鉴'):'系统手册';
+ sidebar();if(old!==side)$('rail').scrollTop=0;
+ $('main').innerHTML=q||state.g?catalog():chapter(state.c);
+ if($('tag'))$('tag').onchange=e=>location.hash=url({q,g,tag:e.target.value});
+ if($('expand'))$('expand').onclick=e=>{const open=e.target.textContent==='展开本页';document.querySelectorAll('details.record').forEach(el=>el.open=open);e.target.textContent=open?'收起本页':'展开本页'};
+ if($('lv'))$('lv').oninput=e=>{
+  const grid=$('grid'),rows=grid.querySelectorAll('tbody tr'),tr=rows[e.target.value];
+  grid.querySelector('.sel').classList.remove('sel');tr.classList.add('sel');$('cur').textContent=tr.cells[0].textContent;
+  grid.scrollTop=tr.offsetTop-rows[0].offsetTop-grid.clientHeight/2+tr.offsetHeight;
+ };
+ document.title=(q||state.g||chapters[state.c][0])+' · 像素暗黑之神手册';
+ menu(false);window.scrollTo(0,0);
+}
+$('tabs').onclick=e=>{if(e.target.tagName==='BUTTON'){side=e.target.textContent;sidebar();$('rail').scrollTop=0}};
+$('menu').onclick=()=>menu(!$('rail').classList.contains('show'));
+$('nav').onclick=()=>menu(false);
+$('main').addEventListener('click',()=>menu(false));
+let timer;
+function search(){
+ clearTimeout(timer);
+ const q=$('q').value.trim(),next=q?url({q}):url({c:0});
+ if(state.q)location.replace(next);else location.hash=next
+}
+$('q').oninput=e=>{clearTimeout(timer);if(!e.isComposing)timer=setTimeout(search,160)};
+$('q').oncompositionend=()=>{clearTimeout(timer);timer=setTimeout(search,160)};
+document.onkeydown=e=>{
+ if(e.key==='/'&&!e.ctrlKey&&document.activeElement!==$('q')){e.preventDefault();$('q').focus();$('q').select()}
+ if(e.key==='Enter'&&document.activeElement===$('q')&&!e.isComposing)search();
+ if(e.key==='Escape'){menu(false);if($('q').value){$('q').value='';search()}}
+};
+window.onhashchange=()=>{clearTimeout(timer);render()};
+render();
+</script>
+</body>
+</html>

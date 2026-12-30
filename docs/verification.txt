@@ -1,0 +1,723 @@
+=== Kenney 与原创资源替换 ===
+Godot 4.8 Windows Compatibility。使用当前工程的快照和隔离测试档案。
+备份目录 assets_original_backup 保存原 assets、项目图标及其导入设置。
+备份的 4,932 份 assets 文件已逐文件核对 SHA-256。
+媒体体积统计含活动 PNG 和音频，共 8,387,776 字节，替换前为 90,867,615 字节。
+THEME_PASS {"images": 2151, "logical_files": 53, "music_events": 26, "new_media_bytes": 8387776, "previous_media_bytes": 90867615, "sfx_files": 262, "tilesets": 45, "unique_cues": 6}
+AUDIT_PASS
+CORE_PASS checks=90
+GEAR_SNAPSHOT 426 d2a560bb42f778b69a0210621d133f0c4f6f8cb2c3e916e762f6d3510141c074
+RULES_SNAPSHOT 152 80bba52643c74d8f34c75801772faf3ce5f547195d0c7fc6182af069089386e1
+CHECK Game rules and presentation checks=97
+FLOW_PASS 图形主流程，32 张截图
+Maps visited 99
+FLOW_PASS 图形地图检查，6 张截图
+SCOPE_PASS checks=38 scripts=332
+RANGE_CHECK scenarios=25 shapes=3 matches=true
+KIT_SPATIAL_PASS
+CAST_CHECK berserker loadouts=135 casts=1755 hits=1654
+CAST_CHECK mage loadouts=135 casts=1890 hits=4977
+CAST_CHECK necro loadouts=135 casts=1755 hits=1349
+CAST_PASS active=40 casts=5400 passive_checks=1755
+最终图标与传送点更新后，导入、双世界、图形主流程和图形地图复测均通过。
+两次图形复测生成的 38 张截图保存在 docs/campaign，尺寸均为 1280×720。
+
+=== 当前工程与 PixelDarkGod 的依赖及文件对照 ===
+Layer checks 12 rule files, 4 screens, 2 status providers
+framework/combat/combat_body.gd <- game/actors/actor.gd
+framework/combat/damage_rules.gd <- framework/combat/combat_body.gd, game/core/progression.gd
+framework/combat/effect_set.gd <- game/actors/monsters/monster.gd, game/actors/player/player.gd
+framework/combat/effect_triggers.gd <- game/actors/player/player_triggers.gd, game/actors/player/skills/skill.gd
+framework/combat/hit_context.gd <- framework/combat/combat_body.gd
+framework/combat/skill_bar.gd <- game/core/skill_slots.gd
+framework/combat/skill_executor.gd <- game/actors/player/player.gd
+framework/combat/timed_skill.gd <- framework/combat/skill_executor.gd, game/actors/player/skills/skill.gd
+framework/combat/timed_stacks.gd <- framework/combat/effect_set.gd, game/combat/poison.gd
+framework/combat/trigger_gate.gd <- framework/combat/effect_triggers.gd, game/actors/player/player.gd
+framework/input/joystick.gd <- game/ui/hud/virtual_joystick.gd
+framework/input/key_bindings.gd <- game/input/input_actions.gd
+framework/persistence/json_file.gd <- game/core/save_manager.gd
+framework/progression/affix_pool.gd <- game/items/items.gd
+framework/progression/item_stacks.gd <- framework/progression/loadout.gd, game/items/items.gd
+framework/progression/level_curve.gd <- game/core/progression.gd
+framework/progression/loadout.gd <- game/items/equipment.gd
+framework/progression/modifiers.gd <- game/core/stat_block.gd
+framework/progression/pity_counter.gd <- game/items/loot.gd
+framework/progression/point_allocation.gd <- game/core/skill_training.gd
+framework/progression/set_bonuses.gd <- game/core/stat_block.gd
+framework/progression/weighted_roll.gd <- game/items/loot.gd
+framework/quests/objective_rules.gd <- framework/quests/quest_journal.gd, game/quests/quests.gd
+framework/quests/quest_journal.gd <- game/core/character_session.gd
+framework/quests/quest_progress.gd <- game/core/leaderboard.gd, game/quests/quests.gd
+framework/world/crowd_grid.gd <- game/combat/combat.gd
+framework/world/tile_grid.gd <- framework/combat/combat_body.gd, game/world/map_grid.gd
+Modules 27 | game scripts 329 | framework declarations 167
+Reference 306 scripts, 3693 top-level methods, 238 adapted
+ADAPTED game/actors/actor.gd
+ADAPTED game/actors/allies/ally.gd
+ADAPTED game/actors/allies/merc.gd
+ADAPTED game/actors/allies/merc_defs.gd
+ADAPTED game/actors/allies/minion.gd
+ADAPTED game/actors/anim/body_animator.gd
+ADAPTED game/actors/monsters/act7/altar_demon.gd
+ADAPTED game/actors/monsters/act7/ancient_berserker.gd
+ADAPTED game/actors/monsters/act7/bone_storm.gd
+ADAPTED game/actors/monsters/act7/corpse_blast.gd
+ADAPTED game/actors/monsters/act7/demon_bolts.gd
+ADAPTED game/actors/monsters/act7/demon_darkness.gd
+ADAPTED game/actors/monsters/act7/demon_fireball.gd
+ADAPTED game/actors/monsters/act7/demon_fx.gd
+ADAPTED game/actors/monsters/act7/evil_warlock.gd
+ADAPTED game/actors/monsters/act7/fallen_king.gd
+ADAPTED game/actors/monsters/act7/fire_demon.gd
+ADAPTED game/actors/monsters/act7/frost_wave.gd
+ADAPTED game/actors/monsters/act7/giant_fireball.gd
+ADAPTED game/actors/monsters/act7/ice_demon.gd
+ADAPTED game/actors/monsters/act7/ice_spire.gd
+ADAPTED game/actors/monsters/act7/king_part.gd
+ADAPTED game/actors/monsters/act7/plague.gd
+ADAPTED game/actors/monsters/act7/plague_aura.gd
+ADAPTED game/actors/monsters/act7/plague_cloud.gd
+ADAPTED game/actors/monsters/act7/plague_mage.gd
+ADAPTED game/actors/monsters/act7/plague_mark.gd
+ADAPTED game/actors/monsters/act7/plague_zombie.gd
+ADAPTED game/actors/monsters/act7/soul_orb.gd
+ADAPTED game/actors/monsters/act7/spark_orb.gd
+ADAPTED game/actors/monsters/act7/warlock_beam.gd
+ADAPTED game/actors/monsters/act7/water_fiend.gd
+ADAPTED game/actors/monsters/act7/water_fx.gd
+ADAPTED game/actors/monsters/act7/water_lord.gd
+ADAPTED game/actors/monsters/ai/burrower.gd
+ADAPTED game/actors/monsters/ai/caster.gd
+ADAPTED game/actors/monsters/ai/charger.gd
+ADAPTED game/actors/monsters/ai/drifter.gd
+ADAPTED game/actors/monsters/ai/exploder.gd
+ADAPTED game/actors/monsters/ai/fire_taker.gd
+ADAPTED game/actors/monsters/ai/heavy.gd
+ADAPTED game/actors/monsters/ai/lurker.gd
+ADAPTED game/actors/monsters/ai/melee.gd
+ADAPTED game/actors/monsters/ai/phantom.gd
+ADAPTED game/actors/monsters/ai/ranged.gd
+ADAPTED game/actors/monsters/ai/reviver.gd
+ADAPTED game/actors/monsters/ai/skirmisher.gd
+ADAPTED game/actors/monsters/ai/snow_wolf.gd
+ADAPTED game/actors/monsters/ai/swarm.gd
+ADAPTED game/actors/monsters/bosses/anvil_boss.gd
+ADAPTED game/actors/monsters/bosses/blood_queen.gd
+ADAPTED game/actors/monsters/bosses/bone_cage.gd
+ADAPTED game/actors/monsters/bosses/bone_king.gd
+ADAPTED game/actors/monsters/bosses/boss.gd
+ADAPTED game/actors/monsters/bosses/burn_throat.gd
+ADAPTED game/actors/monsters/bosses/dark_god.gd
+ADAPTED game/actors/monsters/bosses/drown_hook.gd
+ADAPTED game/actors/monsters/bosses/face_decoy.gd
+ADAPTED game/actors/monsters/bosses/furnace_lord.gd
+ADAPTED game/actors/monsters/bosses/gravedigger.gd
+ADAPTED game/actors/monsters/bosses/iron_jaw.gd
+ADAPTED game/actors/monsters/bosses/kamen.gd
+ADAPTED game/actors/monsters/bosses/pustule.gd
+ADAPTED game/actors/monsters/bosses/rot_mother.gd
+ADAPTED game/actors/monsters/bosses/salt_hag.gd
+ADAPTED game/actors/monsters/bosses/thousand_face.gd
+ADAPTED game/actors/monsters/bosses/tide_caller.gd
+ADAPTED game/actors/monsters/bosses/tide_lord.gd
+ADAPTED game/actors/monsters/bosses/tusk.gd
+ADAPTED game/actors/monsters/bosses/vasily.gd
+ADAPTED game/actors/monsters/bosses/whitethroat.gd
+ADAPTED game/actors/monsters/elites/barnacle_guard.gd
+ADAPTED game/actors/monsters/elites/captain.gd
+ADAPTED game/actors/monsters/elites/caravan_leader.gd
+ADAPTED game/actors/monsters/elites/fire_douser.gd
+ADAPTED game/actors/monsters/elites/ice_coffin.gd
+ADAPTED game/actors/monsters/elites/matron.gd
+ADAPTED game/actors/monsters/elites/overseer.gd
+ADAPTED game/actors/monsters/elites/wailer.gd
+ADAPTED game/actors/monsters/monster.gd
+ADAPTED game/actors/monsters/training_dummy.gd
+ADAPTED game/actors/player/class_defs.gd
+ADAPTED game/actors/player/player.gd
+ADAPTED game/actors/player/skills/bash.gd
+ADAPTED game/actors/player/skills/basic_attack.gd
+ADAPTED game/actors/player/skills/chain_axe.gd
+ADAPTED game/actors/player/skills/execute.gd
+ADAPTED game/actors/player/skills/frenzy.gd
+ADAPTED game/actors/player/skills/fury.gd
+ADAPTED game/actors/player/skills/howl.gd
+ADAPTED game/actors/player/skills/leap.gd
+ADAPTED game/actors/player/skills/mage/chain_lightning.gd
+ADAPTED game/actors/player/skills/mage/combust.gd
+ADAPTED game/actors/player/skills/mage/fireball.gd
+ADAPTED game/actors/player/skills/mage/flame_jet.gd
+ADAPTED game/actors/player/skills/mage/frost_nova.gd
+ADAPTED game/actors/player/skills/mage/ice_lance.gd
+ADAPTED game/actors/player/skills/mage/ice_prison.gd
+ADAPTED game/actors/player/skills/mage/ice_turret.gd
+ADAPTED game/actors/player/skills/mage/magic_bolt.gd
+ADAPTED game/actors/player/skills/mage/mana_shield.gd
+ADAPTED game/actors/player/skills/mage/meteor.gd
+ADAPTED game/actors/player/skills/mage/spell.gd
+ADAPTED game/actors/player/skills/mage/static_field.gd
+ADAPTED game/actors/player/skills/mage/teleport.gd
+ADAPTED game/actors/player/skills/mage/thunderstorm.gd
+ADAPTED game/actors/player/skills/necro/bone_spear.gd
+ADAPTED game/actors/player/skills/necro/bone_spirit.gd
+ADAPTED game/actors/player/skills/necro/bone_teeth.gd
+ADAPTED game/actors/player/skills/necro/corpse_explosion.gd
+ADAPTED game/actors/player/skills/necro/curse.gd
+ADAPTED game/actors/player/skills/necro/raise.gd
+ADAPTED game/actors/player/skills/necro/sacrifice.gd
+ADAPTED game/actors/player/skills/scavenge.gd
+ADAPTED game/actors/player/skills/skill.gd
+ADAPTED game/actors/player/skills/skill_defs.gd
+ADAPTED game/actors/player/skills/slam.gd
+ADAPTED game/actors/player/skills/war_shout.gd
+ADAPTED game/actors/player/skills/warcry.gd
+ADAPTED game/actors/player/skills/whirlwind.gd
+ADAPTED game/actors/player/weapon_rig.gd
+ADAPTED game/combat/bell_wave.gd
+ADAPTED game/combat/blood_pool.gd
+ADAPTED game/combat/bone_pile.gd
+ADAPTED game/combat/burning_ground.gd
+ADAPTED game/combat/chain_hook.gd
+ADAPTED game/combat/combat.gd
+ADAPTED game/combat/delayed_blast.gd
+ADAPTED game/combat/fire_stripes.gd
+ADAPTED game/combat/flood_ring.gd
+ADAPTED game/combat/guide_axe.gd
+ADAPTED game/combat/ice_turret.gd
+ADAPTED game/combat/knock_slam.gd
+ADAPTED game/combat/meteor_strike.gd
+ADAPTED game/combat/mirror_decoy.gd
+ADAPTED game/combat/poison.gd
+ADAPTED game/combat/projectile.gd
+ADAPTED game/combat/storm_cloud.gd
+ADAPTED game/combat/water_jet.gd
+ADAPTED game/combat/water_wave.gd
+ADAPTED game/combat/whisper_wave.gd
+ADAPTED game/core/follow_camera.gd
+ADAPTED game/core/game_feel.gd
+ADAPTED game/core/gg.gd
+ADAPTED game/core/leaderboard.gd
+ADAPTED game/core/music.gd
+ADAPTED game/core/progression.gd
+ADAPTED game/core/save_manager.gd
+ADAPTED game/core/sfx.gd
+ADAPTED game/core/skill_slots.gd
+ADAPTED game/core/stat_block.gd
+ADAPTED game/core/tiers.gd
+ADAPTED game/core/tuning.gd
+ADAPTED game/fx/fx_afterimage.gd
+ADAPTED game/fx/fx_art.gd
+ADAPTED game/fx/fx_atmos.gd
+ADAPTED game/fx/fx_beam.gd
+ADAPTED game/fx/fx_bolt.gd
+ADAPTED game/fx/fx_boss.gd
+ADAPTED game/fx/fx_chain_axe.gd
+ADAPTED game/fx/fx_lib.gd
+ADAPTED game/fx/fx_light.gd
+ADAPTED game/fx/fx_ripple.gd
+ADAPTED game/fx/fx_shards.gd
+ADAPTED game/fx/fx_sheet.gd
+ADAPTED game/fx/fx_spell.gd
+ADAPTED game/fx/fx_telegraph.gd
+ADAPTED game/input/input_actions.gd
+ADAPTED game/items/items.gd
+ADAPTED game/items/loot.gd
+ADAPTED game/main/main.gd
+ADAPTED game/quests/quest_item.gd
+ADAPTED game/quests/quests.gd
+ADAPTED game/ui/hud/boss_bar.gd
+ADAPTED game/ui/hud/button_layout.gd
+ADAPTED game/ui/hud/button_layout_editor.gd
+ADAPTED game/ui/hud/dummy_meter.gd
+ADAPTED game/ui/hud/hud.gd
+ADAPTED game/ui/hud/loot_labels.gd
+ADAPTED game/ui/hud/minimap.gd
+ADAPTED game/ui/hud/monster_labels.gd
+ADAPTED game/ui/hud/npc_labels.gd
+ADAPTED game/ui/hud/status_bars.gd
+ADAPTED game/ui/hud/virtual_joystick.gd
+ADAPTED game/ui/item_detail.gd
+ADAPTED game/ui/screens/alchemy_screen.gd
+ADAPTED game/ui/screens/boss_power_panel.gd
+ADAPTED game/ui/screens/char_create.gd
+ADAPTED game/ui/screens/char_select.gd
+ADAPTED game/ui/screens/codex_screen.gd
+ADAPTED game/ui/screens/death_screen.gd
+ADAPTED game/ui/screens/dialog_box.gd
+ADAPTED game/ui/screens/echo_gate_screen.gd
+ADAPTED game/ui/screens/gamble_screen.gd
+ADAPTED game/ui/screens/inventory_screen.gd
+ADAPTED game/ui/screens/leaderboard_screen.gd
+ADAPTED game/ui/screens/merc_screen.gd
+ADAPTED game/ui/screens/merchant_screen.gd
+ADAPTED game/ui/screens/pause_menu.gd
+ADAPTED game/ui/screens/settings_screen.gd
+ADAPTED game/ui/screens/skill_screen.gd
+ADAPTED game/ui/screens/stash_screen.gd
+ADAPTED game/ui/screens/title_screen.gd
+ADAPTED game/ui/screens/ui_screen.gd
+ADAPTED game/ui/screens/waypoint_list.gd
+ADAPTED game/ui/ui_kit.gd
+ADAPTED game/world/act7/bone_palace.gd
+ADAPTED game/world/act7/ice_lake.gd
+ADAPTED game/world/act7/night_tavern.gd
+ADAPTED game/world/act7/plague_land.gd
+ADAPTED game/world/act7/shallows.gd
+ADAPTED game/world/act7/spike_trap.gd
+ADAPTED game/world/act7/war_portals.gd
+ADAPTED game/world/ad_altar.gd
+ADAPTED game/world/beacon.gd
+ADAPTED game/world/bell_works.gd
+ADAPTED game/world/bellows_works.gd
+ADAPTED game/world/breakable.gd
+ADAPTED game/world/campfire.gd
+ADAPTED game/world/currents.gd
+ADAPTED game/world/echo_gate.gd
+ADAPTED game/world/ferry.gd
+ADAPTED game/world/frost.gd
+ADAPTED game/world/ground_loot.gd
+ADAPTED game/world/hearth_town.gd
+ADAPTED game/world/icicle_rain.gd
+ADAPTED game/world/intro.gd
+ADAPTED game/world/lighting.gd
+ADAPTED game/world/map_grid.gd
+ADAPTED game/world/map_props.gd
+ADAPTED game/world/map_spawner.gd
+ADAPTED game/world/sealed_chest.gd
+ADAPTED game/world/shrine.gd
+ADAPTED game/world/tide.gd
+ADAPTED game/world/tide_bell.gd
+ADAPTED game/world/tips.gd
+ADAPTED game/world/water_patch.gd
+ADAPTED game/world/world.gd
+Compared files {'.png': 2151, '.import': 2439, '.ogg': 23, '.mp3': 11, '.json': 61, '.wav': 254, '.tres': 1, '.uid': 312, '.gdshader': 6, '.tscn': 119, '.txt': 1}
+AUDIT_PASS
+
+=== 独立框架检查 ===
+CORE_PASS checks=90
+
+=== GodotActionRPGKit 图形流程 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 566.24 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3060
+CHECK 01_title
+CHECK 02_mage
+CHECK Skills mage definitions=17 active=14
+CHECK 03_mage
+Fight mage done=true
+CHECK 04_mage
+CHECK Content monsters=119 quests=61
+GEAR_SNAPSHOT 426 d2a560bb42f778b69a0210621d133f0c4f6f8cb2c3e916e762f6d3510141c074
+RULES_SNAPSHOT 152 80bba52643c74d8f34c75801772faf3ce5f547195d0c7fc6182af069089386e1
+CHECK Character sessions and quest rewards
+CHECK Impact, triggers, drops, wave and town sequence
+CHECK Game rules and presentation checks=77
+CHECK 05_inventory
+CHECK 06_skills
+CHECK ui_map
+CHECK ui_layout
+CHECK ui_codex_0
+CHECK ui_codex_1
+CHECK ui_codex_2
+CHECK ui_merc
+CHECK ui_echo
+CHECK UI and controls
+CHECK Gear unique=81 effects=55 sets=11 pieces=43 runewords=10
+CHECK ui_merchant
+CHECK Stash rune baseline=0
+CHECK ui_stash
+CHECK ui_alchemy
+CHECK ui_gamble
+CHECK ui_waypoint
+CHECK 07_wilds
+CHECK 08_death
+CHECK 10_boss
+CHECK 11_drops
+CHECK Deferred quest event and HUD
+CHECK Quest reward
+CHECK 02_necro
+CHECK Skills necro definitions=16 active=13
+CHECK 03_necro
+Fight necro done=true
+CHECK 04_necro
+CHECK 02_berserker
+CHECK Skills berserker definitions=20 active=13
+CHECK 03_berserker
+Fight berserker done=true
+CHECK 04_berserker
+CHECK 09_resume
+CHECK 12_ending
+CHECK Credits and nightmare unlock
+CHECK ui_leaderboard
+CHECK ui_boss_power
+CHECK Abyss and boss power
+FLOW_PASS
+
+=== PixelDarkGod 原版流程（同一测试脚本，原版基线） ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+CHECK 01_title
+CHECK 02_mage
+CHECK Skills mage definitions=17 active=14
+CHECK 03_mage
+Fight mage done=true
+CHECK 04_mage
+CHECK Content monsters=119 quests=61
+GEAR_SNAPSHOT 426 d2a560bb42f778b69a0210621d133f0c4f6f8cb2c3e916e762f6d3510141c074
+RULES_SNAPSHOT 152 80bba52643c74d8f34c75801772faf3ce5f547195d0c7fc6182af069089386e1
+CHECK 05_inventory
+CHECK 06_skills
+CHECK ui_map
+CHECK ui_layout
+CHECK ui_codex_0
+CHECK ui_codex_1
+CHECK ui_codex_2
+CHECK ui_merc
+CHECK ui_echo
+CHECK UI and controls
+CHECK Gear unique=81 effects=55 sets=11 pieces=43 runewords=10
+CHECK ui_merchant
+CHECK Stash rune baseline=0
+CHECK ui_stash
+CHECK ui_alchemy
+CHECK ui_gamble
+CHECK ui_waypoint
+CHECK 07_wilds
+CHECK 08_death
+CHECK 10_boss
+CHECK 11_drops
+CHECK Quest reward
+CHECK 02_necro
+CHECK Skills necro definitions=16 active=13
+CHECK 03_necro
+Fight necro done=true
+CHECK 04_necro
+CHECK 02_berserker
+CHECK Skills berserker definitions=20 active=13
+CHECK 03_berserker
+Fight berserker done=true
+CHECK 04_berserker
+CHECK 09_resume
+CHECK 12_ending
+CHECK Credits and nightmare unlock
+CHECK ui_boss_power
+CHECK Abyss and boss power
+FLOW_PASS
+
+=== GodotActionRPGKit 区域加载 ===
+MAP town blocks=0
+MAP wilds blocks=2
+MAP tusk_den blocks=1
+MAP bone_hills blocks=1
+MAP graveyard blocks=2
+MAP gravedigger_yard blocks=1
+MAP fog_marsh blocks=1
+MAP catacombs_1 blocks=1
+MAP catacombs_2 blocks=1
+MAP catacombs_3 blocks=2
+MAP cloister blocks=1
+MAP monastery blocks=1
+MAP monastery_2 blocks=1
+MAP sanctum blocks=0
+MAP duanqiao blocks=0
+MAP mud_flats blocks=2
+MAP hook_ditch blocks=1
+MAP outer_city blocks=1
+MAP old_sluice blocks=1
+MAP canal_ward blocks=1
+MAP royal_drains blocks=1
+MAP inner_city blocks=2
+MAP palace blocks=1
+MAP bone_sanctum blocks=0
+MAP xuantie blocks=0
+MAP ash_slope blocks=2
+MAP burn_rift blocks=1
+MAP old_mine blocks=1
+MAP slag_sea blocks=1
+MAP foundry_yard blocks=1
+MAP foundry_hall blocks=1
+MAP furnace_heart blocks=2
+MAP fire_sanctum blocks=0
+MAP wangmen blocks=0
+MAP cliff_road blocks=2
+MAP old_field blocks=1
+MAP whisper_hall blocks=1
+MAP gate_front blocks=1
+MAP gate_inside blocks=0
+MAP roofs blocks=0
+MAP reef_beach blocks=1
+MAP pier_docks blocks=1
+MAP fish_market blocks=2
+MAP salt_works blocks=1
+MAP lower_canals blocks=1
+MAP tide_bell blocks=1
+MAP ship_graveyard blocks=1
+MAP causeway blocks=1
+MAP seabed_city blocks=1
+MAP manor_1 blocks=1
+MAP manor_2 blocks=1
+MAP manor_3 blocks=2
+MAP tide_altar blocks=0
+MAP hearth blocks=0
+MAP snow_line blocks=6
+MAP kiln_slope blocks=8
+MAP frozen_mill blocks=5
+MAP frozen_lake blocks=8
+MAP wolf_road blocks=7
+MAP wind_gap blocks=6
+MAP ice_falls blocks=7
+MAP snow_hollow blocks=5
+MAP shelter blocks=0
+MAP night_tavern blocks=0
+MAP act7_scorched blocks=0
+MAP act7_shallows blocks=0
+MAP act7_battlefield blocks=0
+MAP act7_altar blocks=0
+MAP act7_icelake blocks=0
+MAP act7_plague blocks=0
+MAP act7_bone_palace blocks=0
+MAP imp_burrow blocks=1
+MAP robber_tunnel blocks=2
+MAP old_tomb_1 blocks=1
+MAP old_tomb_2 blocks=1
+MAP sunken_chapel blocks=2
+MAP bat_pit_1 blocks=1
+MAP bat_pit_2 blocks=1
+MAP bell_tower_1 blocks=1
+MAP bell_tower_2 blocks=1
+MAP bell_tower_3 blocks=1
+MAP wreck_yard blocks=1
+MAP ice_cellar blocks=2
+MAP royal_library blocks=2
+MAP tag_vault blocks=1
+MAP obsidian_cave blocks=1
+MAP watcher_tomb blocks=1
+MAP lighthouse_1 blocks=1
+MAP lighthouse_2 blocks=2
+MAP lighthouse_3 blocks=1
+MAP ice_cave blocks=1
+MAP echo_blood
+MAP echo_blood_core
+MAP echo_bone
+MAP echo_bone_core
+MAP echo_fire
+MAP echo_fire_core
+MAP echo_gate
+MAP echo_beyond
+Maps visited 99
+FLOW_PASS
+
+=== PixelDarkGod 上轮记录 区域加载 ===
+MAP town blocks=0
+MAP wilds blocks=2
+MAP tusk_den blocks=1
+MAP bone_hills blocks=1
+MAP graveyard blocks=2
+MAP gravedigger_yard blocks=1
+MAP fog_marsh blocks=1
+MAP catacombs_1 blocks=1
+MAP catacombs_2 blocks=1
+MAP catacombs_3 blocks=2
+MAP cloister blocks=1
+MAP monastery blocks=1
+MAP monastery_2 blocks=1
+MAP sanctum blocks=0
+MAP duanqiao blocks=0
+MAP mud_flats blocks=2
+MAP hook_ditch blocks=1
+MAP outer_city blocks=1
+MAP old_sluice blocks=1
+MAP canal_ward blocks=1
+MAP royal_drains blocks=1
+MAP inner_city blocks=2
+MAP palace blocks=1
+MAP bone_sanctum blocks=0
+MAP xuantie blocks=0
+MAP ash_slope blocks=2
+MAP burn_rift blocks=1
+MAP old_mine blocks=1
+MAP slag_sea blocks=1
+MAP foundry_yard blocks=1
+MAP foundry_hall blocks=1
+MAP furnace_heart blocks=2
+MAP fire_sanctum blocks=0
+MAP wangmen blocks=0
+MAP cliff_road blocks=2
+MAP old_field blocks=1
+MAP whisper_hall blocks=1
+MAP gate_front blocks=1
+MAP gate_inside blocks=0
+MAP roofs blocks=0
+MAP reef_beach blocks=1
+MAP pier_docks blocks=1
+MAP fish_market blocks=2
+MAP salt_works blocks=1
+MAP lower_canals blocks=1
+MAP tide_bell blocks=1
+MAP ship_graveyard blocks=1
+MAP causeway blocks=1
+MAP seabed_city blocks=1
+MAP manor_1 blocks=1
+MAP manor_2 blocks=1
+MAP manor_3 blocks=2
+MAP tide_altar blocks=0
+MAP hearth blocks=0
+MAP snow_line blocks=6
+MAP kiln_slope blocks=8
+MAP frozen_mill blocks=5
+MAP frozen_lake blocks=8
+MAP wolf_road blocks=7
+MAP wind_gap blocks=6
+MAP ice_falls blocks=7
+MAP snow_hollow blocks=5
+MAP shelter blocks=0
+MAP night_tavern blocks=0
+MAP act7_scorched blocks=0
+MAP act7_shallows blocks=0
+MAP act7_battlefield blocks=0
+MAP act7_altar blocks=0
+MAP act7_icelake blocks=0
+MAP act7_plague blocks=0
+MAP act7_bone_palace blocks=0
+MAP imp_burrow blocks=1
+MAP robber_tunnel blocks=2
+MAP old_tomb_1 blocks=1
+MAP old_tomb_2 blocks=1
+MAP sunken_chapel blocks=2
+MAP bat_pit_1 blocks=1
+MAP bat_pit_2 blocks=1
+MAP bell_tower_1 blocks=1
+MAP bell_tower_2 blocks=1
+MAP bell_tower_3 blocks=1
+MAP wreck_yard blocks=1
+MAP ice_cellar blocks=2
+MAP royal_library blocks=2
+MAP tag_vault blocks=1
+MAP obsidian_cave blocks=1
+MAP watcher_tomb blocks=1
+MAP lighthouse_1 blocks=1
+MAP lighthouse_2 blocks=2
+MAP lighthouse_3 blocks=1
+MAP ice_cave blocks=1
+MAP echo_blood
+MAP echo_blood_core
+MAP echo_bone
+MAP echo_bone_core
+MAP echo_fire
+MAP echo_fire_core
+MAP echo_gate
+MAP echo_beyond
+Maps visited 99
+FLOW_PASS
+
+=== 三职业施放与装备对照 ===
+CAST_CHECK berserker loadouts=135 casts=1755 hits=1654
+CAST_CHECK mage loadouts=135 casts=1890 hits=4905
+CAST_CHECK necro loadouts=135 casts=1755 hits=1347
+CAST_PASS active=40 casts=5400 passive_checks=1755
+
+=== 双世界场景隔离 ===
+SCOPE_PASS checks=29 scripts=329
+
+=== 迁移设置与奖励入口之前 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+SCOPE_CHECK independent_worlds=true
+RANGE_CHECK scenarios=25 shapes=3 matches=true
+CAMPAIGN_CROWD {"dense":false,"grid_ms":1.202,"linear_ms":7.652,"matches":true,"monsters":100}
+CAMPAIGN_CROWD {"dense":false,"grid_ms":5.063,"linear_ms":146.921,"matches":true,"monsters":500}
+CAMPAIGN_CROWD {"dense":false,"grid_ms":15.22,"linear_ms":776.038,"matches":true,"monsters":1000}
+CAMPAIGN_CROWD {"dense":true,"grid_ms":63.042,"linear_ms":219.729,"matches":true,"monsters":500}
+KIT_SPATIAL_PASS
+PixelDarkGod
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 566.24 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3060
+FRAME_TIME {"alive":32,"display":"Windows","frames":180,"max_ms":24.198,"p50_ms":8.652,"p95_ms":12.755,"spawn_ms":26.04}
+FRAME_TIME {"alive":100,"display":"Windows","frames":180,"max_ms":44.016,"p50_ms":19.733,"p95_ms":29.192,"spawn_ms":11.417}
+FRAME_TIME {"alive":128,"display":"Windows","frames":180,"max_ms":54.467,"p50_ms":26.981,"p95_ms":38.071,"spawn_ms":4.965}
+FRAME_TIME {"alive":256,"display":"Windows","frames":180,"max_ms":116.247,"p50_ms":73.468,"p95_ms":97.876,"spawn_ms":24.153}
+FLOW_PASS
+GodotActionRPGKit
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 566.24 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3060
+FRAME_TIME {"alive":32,"display":"Windows","frames":180,"max_ms":14.027,"p50_ms":7.103,"p95_ms":9.699,"spawn_ms":23.124}
+FRAME_TIME {"alive":100,"display":"Windows","frames":180,"max_ms":21.909,"p50_ms":13.331,"p95_ms":17.844,"spawn_ms":11.702}
+FRAME_TIME {"alive":128,"display":"Windows","frames":180,"max_ms":30.049,"p50_ms":15.24,"p95_ms":22.704,"spawn_ms":4.616}
+FRAME_TIME {"alive":256,"display":"Windows","frames":180,"max_ms":50.744,"p50_ms":28.042,"p95_ms":40.41,"spawn_ms":28.412}
+FLOW_PASS
+
+=== 本轮性能对照 ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+SCOPE_CHECK independent_worlds=true
+RANGE_CHECK scenarios=25 shapes=3 matches=true
+CAMPAIGN_CROWD {"dense":false,"grid_ms":0.71,"linear_ms":5.204,"matches":true,"monsters":100}
+CAMPAIGN_CROWD {"dense":false,"grid_ms":5.81,"linear_ms":133.59,"matches":true,"monsters":500}
+CAMPAIGN_CROWD {"dense":false,"grid_ms":13.483,"linear_ms":626.026,"matches":true,"monsters":1000}
+CAMPAIGN_CROWD {"dense":true,"grid_ms":58.527,"linear_ms":161.391,"matches":true,"monsters":500}
+KIT_SPATIAL_PASS
+PixelDarkGod
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 566.24 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3060
+FRAME_TIME {"alive":32,"display":"Windows","frames":180,"max_ms":25.745,"p50_ms":9.137,"p95_ms":13.238,"spawn_ms":28.822}
+FRAME_TIME {"alive":100,"display":"Windows","frames":180,"max_ms":41.794,"p50_ms":20.296,"p95_ms":28.764,"spawn_ms":15.314}
+FRAME_TIME {"alive":128,"display":"Windows","frames":180,"max_ms":69.693,"p50_ms":25.751,"p95_ms":37.678,"spawn_ms":6.121}
+FRAME_TIME {"alive":256,"display":"Windows","frames":180,"max_ms":122.483,"p50_ms":79.91,"p95_ms":105.932,"spawn_ms":19.017}
+FLOW_PASS
+GodotActionRPGKit
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 566.24 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3060
+FRAME_TIME {"alive":32,"display":"Windows","frames":180,"max_ms":19.432,"p50_ms":7.873,"p95_ms":10.553,"spawn_ms":23.454}
+FRAME_TIME {"alive":100,"display":"Windows","frames":180,"max_ms":18.212,"p50_ms":11.464,"p95_ms":15.253,"spawn_ms":11.11}
+FRAME_TIME {"alive":128,"display":"Windows","frames":180,"max_ms":28.49,"p50_ms":14.891,"p95_ms":22.015,"spawn_ms":8.747}
+FRAME_TIME {"alive":256,"display":"Windows","frames":180,"max_ms":44.075,"p50_ms":27.512,"p95_ms":38.199,"spawn_ms":25.246}
+FLOW_PASS
+
+=== 历史性能对照（本轮提炼之前） ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+SCOPE_CHECK independent_worlds=true
+RANGE_CHECK scenarios=25 shapes=3 matches=true
+CAMPAIGN_CROWD {"dense":false,"grid_ms":0.779,"linear_ms":6.097,"matches":true,"monsters":100}
+CAMPAIGN_CROWD {"dense":false,"grid_ms":5.54,"linear_ms":155.942,"matches":true,"monsters":500}
+CAMPAIGN_CROWD {"dense":false,"grid_ms":12.146,"linear_ms":730.952,"matches":true,"monsters":1000}
+CAMPAIGN_CROWD {"dense":true,"grid_ms":64.055,"linear_ms":189.219,"matches":true,"monsters":500}
+KIT_SPATIAL_PASS
+PixelDarkGod
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 566.24 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3060
+FRAME_TIME {"alive":32,"display":"Windows","frames":180,"max_ms":23.911,"p50_ms":9.628,"p95_ms":13.884,"spawn_ms":31.883}
+FRAME_TIME {"alive":100,"display":"Windows","frames":180,"max_ms":46.902,"p50_ms":21.233,"p95_ms":32.221,"spawn_ms":11.954}
+FRAME_TIME {"alive":128,"display":"Windows","frames":180,"max_ms":53.402,"p50_ms":27.212,"p95_ms":42.069,"spawn_ms":4.081}
+FRAME_TIME {"alive":256,"display":"Windows","frames":180,"max_ms":123.322,"p50_ms":82.323,"p95_ms":104.487,"spawn_ms":27.441}
+FLOW_PASS
+GodotActionRPGKit
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 566.24 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3060
+FRAME_TIME {"alive":32,"display":"Windows","frames":180,"max_ms":16.246,"p50_ms":7.434,"p95_ms":10.541,"spawn_ms":37.217}
+FRAME_TIME {"alive":100,"display":"Windows","frames":180,"max_ms":29.142,"p50_ms":12.182,"p95_ms":17.684,"spawn_ms":14.1}
+FRAME_TIME {"alive":128,"display":"Windows","frames":180,"max_ms":28.368,"p50_ms":13.949,"p95_ms":21.411,"spawn_ms":4.438}
+FRAME_TIME {"alive":256,"display":"Windows","frames":180,"max_ms":51.689,"p50_ms":28.893,"p95_ms":41.403,"spawn_ms":28.395}
+FLOW_PASS
+
+=== 炼金、任务与关卡组件联合回归 ===
+Godot 4.8 Windows，图形主流程与临时存档。工程导入、依赖和原版文件对照通过。
+Layer checks 15 rule files, 5 screens, 2 status providers
+Modules 27 | game scripts 332 | framework declarations 167
+Reference 306 scripts, 3693 top-level methods, 238 adapted
+AUDIT_PASS
+CORE_PASS checks=90
+GEAR_SNAPSHOT 426 d2a560bb42f778b69a0210621d133f0c4f6f8cb2c3e916e762f6d3510141c074
+RULES_SNAPSHOT 152 80bba52643c74d8f34c75801772faf3ce5f547195d0c7fc6182af069089386e1
+CHECK Game rules and presentation checks=97
+CHECK UI and controls
+CHECK ui_alchemy
+CHECK Deferred quest event and HUD
+CHECK Quest reward
+FLOW_PASS
+Maps visited 99
+FLOW_PASS
+SCOPE_PASS checks=36 scripts=332
+RANGE_CHECK scenarios=25 shapes=3 matches=true
+KIT_SPATIAL_PASS
+CAST_CHECK berserker loadouts=135 casts=1755 hits=1654
+CAST_CHECK mage loadouts=135 casts=1890 hits=4914
+CAST_CHECK necro loadouts=135 casts=1755 hits=1349
+CAST_PASS active=40 casts=5400 passive_checks=1755

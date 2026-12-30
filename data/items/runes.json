@@ -1,0 +1,200 @@
+[
+ {
+  "id": "rune_ember",
+  "name": "烬",
+  "index": 1,
+  "grade": "低",
+  "drop_level": 1,
+  "weapon": {
+   "stat": "fire_dmg",
+   "value": 2,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "life_max",
+   "value": 6,
+   "unit": "life"
+  },
+  "shield": {
+   "stat": "res_fire",
+   "value": 15
+  }
+ },
+ {
+  "id": "rune_frost",
+  "name": "霜",
+  "index": 2,
+  "grade": "低",
+  "drop_level": 3,
+  "weapon": {
+   "stat": "cold_dmg",
+   "value": 2,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "armor_pct",
+   "value": 10
+  },
+  "shield": {
+   "stat": "res_cold",
+   "value": 15
+  }
+ },
+ {
+  "id": "rune_thunder",
+  "name": "霆",
+  "index": 3,
+  "grade": "低",
+  "drop_level": 5,
+  "weapon": {
+   "stat": "light_dmg",
+   "value": 2,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "resource_max",
+   "value": 5
+  },
+  "shield": {
+   "stat": "res_light",
+   "value": 15
+  }
+ },
+ {
+  "id": "rune_blight",
+  "name": "蚀",
+  "index": 4,
+  "grade": "低",
+  "drop_level": 8,
+  "weapon": {
+   "stat": "poison_dmg",
+   "value": 6,
+   "unit": "hit"
+  },
+  "armor": {
+   "stat": "life_regen",
+   "value": 0.5,
+   "unit": "life"
+  },
+  "shield": {
+   "stat": "res_poison",
+   "value": 15
+  }
+ },
+ {
+  "id": "rune_edge",
+  "name": "锋",
+  "index": 5,
+  "grade": "中",
+  "drop_level": 15,
+  "weapon": {
+   "stat": "phys_pct",
+   "value": 15
+  },
+  "armor": {
+   "stat": "armor_flat",
+   "value": 6,
+   "unit": "armor"
+  },
+  "shield": {
+   "stat": "block",
+   "value": 5
+  }
+ },
+ {
+  "id": "rune_swift",
+  "name": "迅",
+  "index": 6,
+  "grade": "中",
+  "drop_level": 18,
+  "weapon": {
+   "stat": "atk_speed",
+   "value": 10
+  },
+  "armor": {
+   "stat": "move_speed",
+   "value": 5
+  },
+  "shield": {
+   "stat": "block",
+   "value": 8
+  }
+ },
+ {
+  "id": "rune_devour",
+  "name": "噬",
+  "index": 7,
+  "grade": "中",
+  "drop_level": 21,
+  "weapon": {
+   "stat": "life_steal",
+   "value": 3
+  },
+  "armor": {
+   "stat": "resource_on_hit",
+   "value": 2
+  },
+  "shield": {
+   "stat": "life_regen",
+   "value": 0.6,
+   "unit": "life"
+  }
+ },
+ {
+  "id": "rune_wrath",
+  "name": "怒",
+  "index": 8,
+  "grade": "高",
+  "drop_level": 30,
+  "weapon": {
+   "stat": "crit_dmg",
+   "value": 20
+  },
+  "armor": {
+   "stat": "cost_reduction",
+   "value": 10
+  },
+  "shield": {
+   "stat": "res_all",
+   "value": 10
+  }
+ },
+ {
+  "id": "rune_fortune",
+  "name": "运",
+  "index": 9,
+  "grade": "高",
+  "drop_level": 34,
+  "weapon": {
+   "stat": "magic_find",
+   "value": 15
+  },
+  "armor": {
+   "stat": "magic_find",
+   "value": 15
+  },
+  "shield": {
+   "stat": "magic_find",
+   "value": 15
+  }
+ },
+ {
+  "id": "rune_king",
+  "name": "王",
+  "index": 10,
+  "grade": "高",
+  "drop_level": 38,
+  "weapon": {
+   "stat": "phys_pct",
+   "value": 30
+  },
+  "armor": {
+   "stat": "all_skills",
+   "value": 1
+  },
+  "shield": {
+   "stat": "res_all",
+   "value": 15
+  }
+ }
+]

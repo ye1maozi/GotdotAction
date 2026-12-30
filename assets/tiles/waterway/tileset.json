@@ -1,0 +1,285 @@
+{
+ "name": "waterway",
+ "title": "水道",
+ "kind": "dungeon",
+ "void": "#040607",
+ "has_b": true,
+ "ground_weights_a": [
+  40,
+  30,
+  12,
+  10,
+  4,
+  4
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": false,
+ "decal_density": 0.06,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": true,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "big_pipe",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_big_pipe.png",
+   "w": 64,
+   "h": 56
+  },
+  {
+   "name": "column",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": true,
+   "file": "prop_column.png",
+   "w": 32,
+   "h": 64
+  },
+  {
+   "name": "column_broken",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_column_broken.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "water_gauge",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_water_gauge.png",
+   "w": 32,
+   "h": 56
+  },
+  {
+   "name": "sluice_wheel",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_sluice_wheel.png",
+   "w": 32,
+   "h": 44
+  },
+  {
+   "name": "slime_rock",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_slime_rock.png",
+   "w": 32,
+   "h": 28
+  },
+  {
+   "name": "bone_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "ice_cluster",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_ice_cluster.png",
+   "w": 48,
+   "h": 52
+  },
+  {
+   "name": "ice_cluster_b",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_ice_cluster_b.png",
+   "w": 48,
+   "h": 52
+  },
+  {
+   "name": "frozen_fish",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_frozen_fish.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "torch",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ffa040",
+   "glow_y": 36,
+   "flicker": true,
+   "light_radius": 150,
+   "file": "prop_torch.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "rusty_barrel",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_rusty_barrel.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "slime_pot",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_slime_pot.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "sewer_hoard",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_sewer_hoard.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "sewer_hoard_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_sewer_hoard_open.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "slime",
+   "file": "deco_slime.png"
+  },
+  {
+   "name": "puddle",
+   "file": "deco_puddle.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "rust",
+   "file": "deco_rust.png"
+  },
+  {
+   "name": "pebbles",
+   "file": "deco_pebbles.png"
+  }
+ ]
+}

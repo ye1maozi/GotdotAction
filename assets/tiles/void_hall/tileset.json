@@ -1,0 +1,314 @@
+{
+ "name": "void_hall",
+ "title": "虚空回廊",
+ "kind": "dungeon",
+ "void": "#040308",
+ "has_b": true,
+ "ground_weights_a": [
+  40,
+  30,
+  12,
+  10,
+  4,
+  4
+ ],
+ "ground_weights_b": [
+  50,
+  30,
+  10,
+  6,
+  2,
+  2
+ ],
+ "flip_ground": false,
+ "decal_density": 0.05,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "marble_column",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 5,
+   "fade": true,
+   "file": "prop_marble_column.png",
+   "w": 32,
+   "h": 72
+  },
+  {
+   "name": "watcher_statue",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "file": "prop_watcher_statue.png",
+   "w": 48,
+   "h": 96
+  },
+  {
+   "name": "bone_column",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": true,
+   "file": "prop_bone_column.png",
+   "w": 32,
+   "h": 72
+  },
+  {
+   "name": "armor_stand",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_armor_stand.png",
+   "w": 32,
+   "h": 52
+  },
+  {
+   "name": "column_broken",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_column_broken.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "bone_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "shard",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_shard.png",
+   "w": 40,
+   "h": 56
+  },
+  {
+   "name": "abyss_door",
+   "size": "building",
+   "base": [
+    5,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#7a5aff",
+   "glow_y": 60,
+   "flicker": true,
+   "light_radius": 260,
+   "file": "prop_abyss_door.png",
+   "w": 160,
+   "h": 128
+  },
+  {
+   "name": "candelabra",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#9a7aff",
+   "glow_y": 40,
+   "flicker": true,
+   "light_radius": 150,
+   "file": "prop_candelabra.png",
+   "w": 32,
+   "h": 56
+  },
+  {
+   "name": "gate",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_gate.png",
+   "w": 96,
+   "h": 88
+  },
+  {
+   "name": "burrow",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "file": "prop_burrow.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "void_urn",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_void_urn.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "ash_jar",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_ash_jar.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "watcher_coffin",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_watcher_coffin.png",
+   "w": 64,
+   "h": 40
+  },
+  {
+   "name": "watcher_coffin_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_watcher_coffin_open.png",
+   "w": 64,
+   "h": 40
+  },
+  {
+   "name": "watcher_relic",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_watcher_relic.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "watcher_relic_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_watcher_relic_open.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "stain",
+   "file": "deco_stain.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "bones",
+   "file": "deco_bones.png"
+  },
+  {
+   "name": "shards",
+   "file": "deco_shards.png"
+  }
+ ]
+}

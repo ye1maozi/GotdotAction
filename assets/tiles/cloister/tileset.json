@@ -1,0 +1,278 @@
+{
+ "name": "cloister",
+ "title": "修道院外庭",
+ "kind": "outdoor",
+ "void": "#0b0808",
+ "has_b": true,
+ "ground_weights_a": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": true,
+ "decal_density": 0.07,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "pillar_broken",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": false,
+   "file": "prop_pillar_broken.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "pillar",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": true,
+   "file": "prop_pillar.png",
+   "w": 32,
+   "h": 64
+  },
+  {
+   "name": "statue",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": true,
+   "file": "prop_statue.png",
+   "w": 32,
+   "h": 64
+  },
+  {
+   "name": "cross",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_cross.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "tombstone",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_tombstone.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "dead_tree",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_dead_tree.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "dead_tree_big",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": true,
+   "file": "prop_dead_tree_big.png",
+   "w": 64,
+   "h": 96
+  },
+  {
+   "name": "grave_lantern",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ffc870",
+   "glow_y": 37,
+   "flicker": true,
+   "light_radius": 140,
+   "file": "prop_grave_lantern.png",
+   "w": 32,
+   "h": 52
+  },
+  {
+   "name": "urn_niche",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_urn_niche.png",
+   "w": 32,
+   "h": 44
+  },
+  {
+   "name": "grave_vase",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_grave_vase.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "coffin",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_coffin.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "coffin_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_coffin_open.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "fresh_grave",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_fresh_grave.png",
+   "w": 64,
+   "h": 48
+  },
+  {
+   "name": "fresh_grave_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_fresh_grave_open.png",
+   "w": 64,
+   "h": 48
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "blood",
+   "file": "deco_blood.png"
+  },
+  {
+   "name": "blood_small",
+   "file": "deco_blood_small.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "leaves",
+   "file": "deco_leaves.png"
+  },
+  {
+   "name": "tuft",
+   "file": "deco_tuft.png"
+  },
+  {
+   "name": "rubble",
+   "file": "deco_rubble.png"
+  }
+ ]
+}

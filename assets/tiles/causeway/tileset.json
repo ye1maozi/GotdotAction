@@ -1,0 +1,318 @@
+{
+ "name": "causeway",
+ "title": "献祭长堤",
+ "kind": "outdoor",
+ "void": "#183238",
+ "has_b": true,
+ "ground_weights_a": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": true,
+ "decal_density": 0.07,
+ "water": true,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": true,
+ "props": [
+  {
+   "name": "reeds",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 5,
+   "fade": false,
+   "file": "prop_reeds.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "reeds_b",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": false,
+   "file": "prop_reeds_b.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "mooring_post",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_mooring_post.png",
+   "w": 32,
+   "h": 44
+  },
+  {
+   "name": "net_heap",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_net_heap.png",
+   "w": 32,
+   "h": 20
+  },
+  {
+   "name": "beached_boat",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 4,
+   "fade": false,
+   "file": "prop_beached_boat.png",
+   "w": 64,
+   "h": 36
+  },
+  {
+   "name": "beached_boat_b",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_beached_boat_b.png",
+   "w": 64,
+   "h": 36
+  },
+  {
+   "name": "wreck_ribs",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "file": "prop_wreck_ribs.png",
+   "w": 96,
+   "h": 72
+  },
+  {
+   "name": "wreck_ribs_b",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_wreck_ribs_b.png",
+   "w": 96,
+   "h": 72
+  },
+  {
+   "name": "lantern_post",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ffb860",
+   "glow_y": 36,
+   "flicker": true,
+   "light_radius": 150,
+   "file": "prop_lantern_post.png",
+   "w": 32,
+   "h": 56
+  },
+  {
+   "name": "gate",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_gate.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "burrow",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "file": "prop_burrow.png",
+   "w": 64,
+   "h": 34
+  },
+  {
+   "name": "fish_basket",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_fish_basket.png",
+   "w": 32,
+   "h": 28
+  },
+  {
+   "name": "silt_jar",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_silt_jar.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "sunk_cargo",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_sunk_cargo.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "sunk_cargo_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_sunk_cargo_open.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "drowned_sailor",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_drowned_sailor.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "drowned_sailor_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_drowned_sailor_open.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "puddle",
+   "file": "deco_puddle.png"
+  },
+  {
+   "name": "puddle_b",
+   "file": "deco_puddle_b.png"
+  },
+  {
+   "name": "shells",
+   "file": "deco_shells.png"
+  },
+  {
+   "name": "tuft",
+   "file": "deco_tuft.png"
+  },
+  {
+   "name": "weed",
+   "file": "deco_weed.png"
+  },
+  {
+   "name": "bones",
+   "file": "deco_bones.png"
+  }
+ ]
+}

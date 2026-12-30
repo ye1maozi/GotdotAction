@@ -1,0 +1,7182 @@
+[
+ {
+  "id": "phys_flat_t1",
+  "kind": "prefix",
+  "group": "phys_flat",
+  "tier": 1,
+  "name": "粗糙的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_flat",
+    "min": 2,
+    "max": 4,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "phys_flat_t2",
+  "kind": "prefix",
+  "group": "phys_flat",
+  "tier": 2,
+  "name": "锐利的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_flat",
+    "min": 3,
+    "max": 6,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "phys_flat_t3",
+  "kind": "prefix",
+  "group": "phys_flat",
+  "tier": 3,
+  "name": "致命的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_flat",
+    "min": 4,
+    "max": 7,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "phys_flat_t4",
+  "kind": "prefix",
+  "group": "phys_flat",
+  "tier": 4,
+  "name": "破甲的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_flat",
+    "min": 5,
+    "max": 9,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "phys_flat_t5",
+  "kind": "prefix",
+  "group": "phys_flat",
+  "tier": 5,
+  "name": "裂魂的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_flat",
+    "min": 6,
+    "max": 11,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "spell_flat_t1",
+  "kind": "prefix",
+  "group": "spell_flat",
+  "tier": 1,
+  "name": "灵光的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "staff",
+   "wand"
+  ],
+  "classes": [
+   "mage",
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "spell_flat",
+    "min": 1,
+    "max": 3,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "spell_flat_t2",
+  "kind": "prefix",
+  "group": "spell_flat",
+  "tier": 2,
+  "name": "咒力的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "staff",
+   "wand"
+  ],
+  "classes": [
+   "mage",
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "spell_flat",
+    "min": 2,
+    "max": 4,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "spell_flat_t3",
+  "kind": "prefix",
+  "group": "spell_flat",
+  "tier": 3,
+  "name": "秘焰的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "staff",
+   "wand"
+  ],
+  "classes": [
+   "mage",
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "spell_flat",
+    "min": 3,
+    "max": 5,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "spell_flat_t4",
+  "kind": "prefix",
+  "group": "spell_flat",
+  "tier": 4,
+  "name": "法潮的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "staff",
+   "wand"
+  ],
+  "classes": [
+   "mage",
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "spell_flat",
+    "min": 4,
+    "max": 7,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "spell_flat_t5",
+  "kind": "prefix",
+  "group": "spell_flat",
+  "tier": 5,
+  "name": "神谕的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "staff",
+   "wand"
+  ],
+  "classes": [
+   "mage",
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "spell_flat",
+    "min": 4,
+    "max": 8,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "phys_pct_t1",
+  "kind": "prefix",
+  "group": "phys_pct",
+  "tier": 1,
+  "name": "锋利的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 15,
+    "max": 25
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "phys_pct_t2",
+  "kind": "prefix",
+  "group": "phys_pct",
+  "tier": 2,
+  "name": "精良的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 25,
+    "max": 40
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "phys_pct_t3",
+  "kind": "prefix",
+  "group": "phys_pct",
+  "tier": 3,
+  "name": "残暴的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 35,
+    "max": 55
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "phys_pct_t4",
+  "kind": "prefix",
+  "group": "phys_pct",
+  "tier": 4,
+  "name": "屠戮的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 45,
+    "max": 65
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "phys_pct_t5",
+  "kind": "prefix",
+  "group": "phys_pct",
+  "tier": 5,
+  "name": "神匠的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon"
+  ],
+  "mods": [
+   {
+    "stat": "phys_pct",
+    "min": 55,
+    "max": 80
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "fire_dmg_t1",
+  "kind": "prefix",
+  "group": "fire_dmg",
+  "tier": 1,
+  "name": "炽热的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "fire_dmg",
+    "min": 1,
+    "max": 3,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "fire_dmg_t2",
+  "kind": "prefix",
+  "group": "fire_dmg",
+  "tier": 2,
+  "name": "燃烧的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "fire_dmg",
+    "min": 2,
+    "max": 4,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "fire_dmg_t3",
+  "kind": "prefix",
+  "group": "fire_dmg",
+  "tier": 3,
+  "name": "熔岩的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "fire_dmg",
+    "min": 2,
+    "max": 5,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "fire_dmg_t4",
+  "kind": "prefix",
+  "group": "fire_dmg",
+  "tier": 4,
+  "name": "焚天的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "fire_dmg",
+    "min": 3,
+    "max": 7,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "fire_dmg_t5",
+  "kind": "prefix",
+  "group": "fire_dmg",
+  "tier": 5,
+  "name": "炎魔的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "fire_dmg",
+    "min": 3,
+    "max": 7,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "cold_dmg_t1",
+  "kind": "prefix",
+  "group": "cold_dmg",
+  "tier": 1,
+  "name": "寒冷的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cold_dmg",
+    "min": 1,
+    "max": 3,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "cold_dmg_t2",
+  "kind": "prefix",
+  "group": "cold_dmg",
+  "tier": 2,
+  "name": "冰霜的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cold_dmg",
+    "min": 2,
+    "max": 4,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "cold_dmg_t3",
+  "kind": "prefix",
+  "group": "cold_dmg",
+  "tier": 3,
+  "name": "冰川的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cold_dmg",
+    "min": 2,
+    "max": 5,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "cold_dmg_t4",
+  "kind": "prefix",
+  "group": "cold_dmg",
+  "tier": 4,
+  "name": "极寒的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cold_dmg",
+    "min": 3,
+    "max": 7,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "cold_dmg_t5",
+  "kind": "prefix",
+  "group": "cold_dmg",
+  "tier": 5,
+  "name": "永冻的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cold_dmg",
+    "min": 3,
+    "max": 7,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "light_dmg_t1",
+  "kind": "prefix",
+  "group": "light_dmg",
+  "tier": 1,
+  "name": "闪电的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "light_dmg",
+    "min": 1,
+    "max": 4,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "light_dmg_t2",
+  "kind": "prefix",
+  "group": "light_dmg",
+  "tier": 2,
+  "name": "雷鸣的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "light_dmg",
+    "min": 1,
+    "max": 6,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "light_dmg_t3",
+  "kind": "prefix",
+  "group": "light_dmg",
+  "tier": 3,
+  "name": "风暴的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "light_dmg",
+    "min": 1,
+    "max": 7,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "light_dmg_t4",
+  "kind": "prefix",
+  "group": "light_dmg",
+  "tier": 4,
+  "name": "霹雳的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "light_dmg",
+    "min": 2,
+    "max": 9,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "light_dmg_t5",
+  "kind": "prefix",
+  "group": "light_dmg",
+  "tier": 5,
+  "name": "天雷的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "light_dmg",
+    "min": 2,
+    "max": 10,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "poison_dmg_t1",
+  "kind": "prefix",
+  "group": "poison_dmg",
+  "tier": 1,
+  "name": "腐蚀的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "poison_dmg",
+    "min": 3,
+    "max": 8,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "poison_dmg_t2",
+  "kind": "prefix",
+  "group": "poison_dmg",
+  "tier": 2,
+  "name": "剧毒的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "poison_dmg",
+    "min": 5,
+    "max": 12,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "poison_dmg_t3",
+  "kind": "prefix",
+  "group": "poison_dmg",
+  "tier": 3,
+  "name": "瘟疫的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "poison_dmg",
+    "min": 6,
+    "max": 15,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "poison_dmg_t4",
+  "kind": "prefix",
+  "group": "poison_dmg",
+  "tier": 4,
+  "name": "枯萎的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "poison_dmg",
+    "min": 8,
+    "max": 20,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "poison_dmg_t5",
+  "kind": "prefix",
+  "group": "poison_dmg",
+  "tier": 5,
+  "name": "死疫的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "ring",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "poison_dmg",
+    "min": 9,
+    "max": 21,
+    "unit": "hit"
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "berserker",
+   "merc"
+  ]
+ },
+ {
+  "id": "armor_flat_t1",
+  "kind": "prefix",
+  "group": "armor_flat",
+  "tier": 1,
+  "name": "坚固的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_flat",
+    "min": 3,
+    "max": 6,
+    "unit": "armor"
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "armor_flat_t2",
+  "kind": "prefix",
+  "group": "armor_flat",
+  "tier": 2,
+  "name": "加固的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_flat",
+    "min": 3,
+    "max": 7,
+    "unit": "armor"
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "armor_flat_t3",
+  "kind": "prefix",
+  "group": "armor_flat",
+  "tier": 3,
+  "name": "坚不可摧的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_flat",
+    "min": 3,
+    "max": 8,
+    "unit": "armor"
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "armor_flat_t4",
+  "kind": "prefix",
+  "group": "armor_flat",
+  "tier": 4,
+  "name": "磐石的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_flat",
+    "min": 4,
+    "max": 9,
+    "unit": "armor"
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "armor_flat_t5",
+  "kind": "prefix",
+  "group": "armor_flat",
+  "tier": 5,
+  "name": "山岳的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_flat",
+    "min": 4,
+    "max": 11,
+    "unit": "armor"
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "armor_pct_t1",
+  "kind": "prefix",
+  "group": "armor_pct",
+  "tier": 1,
+  "name": "硬化的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "min": 10,
+    "max": 20
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "armor_pct_t2",
+  "kind": "prefix",
+  "group": "armor_pct",
+  "tier": 2,
+  "name": "铁质的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "min": 10,
+    "max": 25
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "armor_pct_t3",
+  "kind": "prefix",
+  "group": "armor_pct",
+  "tier": 3,
+  "name": "钢铁的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "min": 10,
+    "max": 30
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "armor_pct_t4",
+  "kind": "prefix",
+  "group": "armor_pct",
+  "tier": 4,
+  "name": "精钢的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "min": 12,
+    "max": 32
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "armor_pct_t5",
+  "kind": "prefix",
+  "group": "armor_pct",
+  "tier": 5,
+  "name": "秘银的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "armor_pct",
+    "min": 12,
+    "max": 40
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "life_max_t1",
+  "kind": "prefix",
+  "group": "life_max",
+  "tier": 1,
+  "name": "强健的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 5,
+    "max": 8,
+    "unit": "life"
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "life_max_t2",
+  "kind": "prefix",
+  "group": "life_max",
+  "tier": 2,
+  "name": "茁壮的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 5,
+    "max": 9,
+    "unit": "life"
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "life_max_t3",
+  "kind": "prefix",
+  "group": "life_max",
+  "tier": 3,
+  "name": "巨人的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 5,
+    "max": 10,
+    "unit": "life"
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "life_max_t4",
+  "kind": "prefix",
+  "group": "life_max",
+  "tier": 4,
+  "name": "泰坦的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 5,
+    "max": 11,
+    "unit": "life"
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "life_max_t5",
+  "kind": "prefix",
+  "group": "life_max",
+  "tier": 5,
+  "name": "神祇的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_max",
+    "min": 5,
+    "max": 12,
+    "unit": "life"
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "resource_max_t1",
+  "kind": "prefix",
+  "group": "resource_max",
+  "tier": 1,
+  "name": "愤怒的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_max",
+    "min": 3,
+    "max": 6
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "resource_max_t2",
+  "kind": "prefix",
+  "group": "resource_max",
+  "tier": 2,
+  "name": "狂怒的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_max",
+    "min": 7,
+    "max": 12
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "resource_max_t3",
+  "kind": "prefix",
+  "group": "resource_max",
+  "tier": 3,
+  "name": "暴怒的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_max",
+    "min": 13,
+    "max": 20
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "resource_max_t4",
+  "kind": "prefix",
+  "group": "resource_max",
+  "tier": 4,
+  "name": "狂暴的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "curve": false,
+  "mods": [
+   {
+    "stat": "resource_max",
+    "min": 18,
+    "max": 26
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "resource_max_t5",
+  "kind": "prefix",
+  "group": "resource_max",
+  "tier": 5,
+  "name": "焚怒的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "curve": false,
+  "mods": [
+   {
+    "stat": "resource_max",
+    "min": 24,
+    "max": 32
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "all_skills_t3",
+  "kind": "prefix",
+  "group": "all_skills",
+  "tier": 3,
+  "name": "狂战士的",
+  "alvl": 35,
+  "weight": 10,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "all_skills",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "skill_bash_t1",
+  "kind": "prefix",
+  "group": "skill_bash",
+  "tier": 1,
+  "name": "重击的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_bash",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_bash_t2",
+  "kind": "prefix",
+  "group": "skill_bash",
+  "tier": 2,
+  "name": "粉碎的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_bash",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_leap_t1",
+  "kind": "prefix",
+  "group": "skill_leap",
+  "tier": 1,
+  "name": "跳跃的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_leap",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_leap_t2",
+  "kind": "prefix",
+  "group": "skill_leap",
+  "tier": 2,
+  "name": "飞跃的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_leap",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_warcry_t1",
+  "kind": "prefix",
+  "group": "skill_warcry",
+  "tier": 1,
+  "name": "呐喊的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_warcry",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_warcry_t2",
+  "kind": "prefix",
+  "group": "skill_warcry",
+  "tier": 2,
+  "name": "咆哮的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_warcry",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_slam_t1",
+  "kind": "prefix",
+  "group": "skill_slam",
+  "tier": 1,
+  "name": "裂地的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_slam",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_slam_t2",
+  "kind": "prefix",
+  "group": "skill_slam",
+  "tier": 2,
+  "name": "崩山的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_slam",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_whirl_t1",
+  "kind": "prefix",
+  "group": "skill_whirl",
+  "tier": 1,
+  "name": "旋风的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_whirlwind",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_whirl_t2",
+  "kind": "prefix",
+  "group": "skill_whirl",
+  "tier": 2,
+  "name": "飓风的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_whirlwind",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_frenzy_t1",
+  "kind": "prefix",
+  "group": "skill_frenzy",
+  "tier": 1,
+  "name": "狂乱的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_frenzy",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_frenzy_t2",
+  "kind": "prefix",
+  "group": "skill_frenzy",
+  "tier": 2,
+  "name": "癫狂的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_frenzy",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_chain_axe_t1",
+  "kind": "prefix",
+  "group": "skill_chain_axe",
+  "tier": 1,
+  "name": "锁链的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_chain_axe",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_chain_axe_t2",
+  "kind": "prefix",
+  "group": "skill_chain_axe",
+  "tier": 2,
+  "name": "铁索的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_chain_axe",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_execute_t1",
+  "kind": "prefix",
+  "group": "skill_execute",
+  "tier": 1,
+  "name": "处刑的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_execute",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_execute_t2",
+  "kind": "prefix",
+  "group": "skill_execute",
+  "tier": 2,
+  "name": "斩首的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_execute",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_fury_t1",
+  "kind": "prefix",
+  "group": "skill_fury",
+  "tier": 1,
+  "name": "怒斩的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_fury",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_fury_t2",
+  "kind": "prefix",
+  "group": "skill_fury",
+  "tier": 2,
+  "name": "劈山的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_fury",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_howl_t1",
+  "kind": "prefix",
+  "group": "skill_howl",
+  "tier": 1,
+  "name": "挑衅的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_howl",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_howl_t2",
+  "kind": "prefix",
+  "group": "skill_howl",
+  "tier": 2,
+  "name": "激怒的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_howl",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_war_shout_t1",
+  "kind": "prefix",
+  "group": "skill_war_shout",
+  "tier": 1,
+  "name": "震吼的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_war_shout",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_war_shout_t2",
+  "kind": "prefix",
+  "group": "skill_war_shout",
+  "tier": 2,
+  "name": "雷吼的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_war_shout",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_scavenge_t1",
+  "kind": "prefix",
+  "group": "skill_scavenge",
+  "tier": 1,
+  "name": "搜刮的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_scavenge",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_scavenge_t2",
+  "kind": "prefix",
+  "group": "skill_scavenge",
+  "tier": 2,
+  "name": "掠夺的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_scavenge",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_m_sword_t1",
+  "kind": "prefix",
+  "group": "skill_m_sword",
+  "tier": 1,
+  "name": "剑士的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_m_sword",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_m_sword_t2",
+  "kind": "prefix",
+  "group": "skill_m_sword",
+  "tier": 2,
+  "name": "剑圣的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_m_sword",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_m_axe_t1",
+  "kind": "prefix",
+  "group": "skill_m_axe",
+  "tier": 1,
+  "name": "斧手的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_m_axe",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_m_axe_t2",
+  "kind": "prefix",
+  "group": "skill_m_axe",
+  "tier": 2,
+  "name": "斧王的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_m_axe",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_m_mace_t1",
+  "kind": "prefix",
+  "group": "skill_m_mace",
+  "tier": 1,
+  "name": "锤手的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_m_mace",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_m_mace_t2",
+  "kind": "prefix",
+  "group": "skill_m_mace",
+  "tier": 2,
+  "name": "锤王的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_m_mace",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_pain_rage_t1",
+  "kind": "prefix",
+  "group": "skill_pain_rage",
+  "tier": 1,
+  "name": "吃痛的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_pain_rage",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_pain_rage_t2",
+  "kind": "prefix",
+  "group": "skill_pain_rage",
+  "tier": 2,
+  "name": "受难的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_pain_rage",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_blood_rage_t1",
+  "kind": "prefix",
+  "group": "skill_blood_rage",
+  "tier": 1,
+  "name": "嗜血的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_blood_rage",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_blood_rage_t2",
+  "kind": "prefix",
+  "group": "skill_blood_rage",
+  "tier": 2,
+  "name": "血怒的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_blood_rage",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_unbroken_t1",
+  "kind": "prefix",
+  "group": "skill_unbroken",
+  "tier": 1,
+  "name": "不倒的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_unbroken",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_unbroken_t2",
+  "kind": "prefix",
+  "group": "skill_unbroken",
+  "tier": 2,
+  "name": "不灭的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_unbroken",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_iron_bone_t1",
+  "kind": "prefix",
+  "group": "skill_iron_bone",
+  "tier": 1,
+  "name": "铁骨的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_iron_bone",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_iron_bone_t2",
+  "kind": "prefix",
+  "group": "skill_iron_bone",
+  "tier": 2,
+  "name": "钢骨的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_iron_bone",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "atk_speed_t1",
+  "kind": "suffix",
+  "group": "atk_speed",
+  "tier": 1,
+  "name": "之迅捷",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves"
+  ],
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 4,
+    "max": 8
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "atk_speed_t2",
+  "kind": "suffix",
+  "group": "atk_speed",
+  "tier": 2,
+  "name": "之疾速",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves"
+  ],
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 6,
+    "max": 10
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "atk_speed_t3",
+  "kind": "suffix",
+  "group": "atk_speed",
+  "tier": 3,
+  "name": "之狂热",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves"
+  ],
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 8,
+    "max": 12
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "atk_speed_t4",
+  "kind": "suffix",
+  "group": "atk_speed",
+  "tier": 4,
+  "name": "之激昂",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves"
+  ],
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 10,
+    "max": 15
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "atk_speed_t5",
+  "kind": "suffix",
+  "group": "atk_speed",
+  "tier": 5,
+  "name": "之癫狂",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves"
+  ],
+  "mods": [
+   {
+    "stat": "atk_speed",
+    "min": 12,
+    "max": 16
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "crit_chance_t1",
+  "kind": "suffix",
+  "group": "crit_chance",
+  "tier": 1,
+  "name": "之精准",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring",
+   "amulet",
+   "helm"
+  ],
+  "mods": [
+   {
+    "stat": "crit_chance",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "crit_chance_t2",
+  "kind": "suffix",
+  "group": "crit_chance",
+  "tier": 2,
+  "name": "之锐眼",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring",
+   "amulet",
+   "helm"
+  ],
+  "mods": [
+   {
+    "stat": "crit_chance",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "crit_chance_t3",
+  "kind": "suffix",
+  "group": "crit_chance",
+  "tier": 3,
+  "name": "之必杀",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring",
+   "amulet",
+   "helm"
+  ],
+  "mods": [
+   {
+    "stat": "crit_chance",
+    "min": 2,
+    "max": 4
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "crit_chance_t4",
+  "kind": "suffix",
+  "group": "crit_chance",
+  "tier": 4,
+  "name": "之鹰眼",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring",
+   "amulet",
+   "helm"
+  ],
+  "mods": [
+   {
+    "stat": "crit_chance",
+    "min": 3,
+    "max": 6
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "crit_chance_t5",
+  "kind": "suffix",
+  "group": "crit_chance",
+  "tier": 5,
+  "name": "之死神",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring",
+   "amulet",
+   "helm"
+  ],
+  "mods": [
+   {
+    "stat": "crit_chance",
+    "min": 4,
+    "max": 7
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "crit_dmg_t1",
+  "kind": "suffix",
+  "group": "crit_dmg",
+  "tier": 1,
+  "name": "之残忍",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "amulet",
+   "belt"
+  ],
+  "mods": [
+   {
+    "stat": "crit_dmg",
+    "min": 8,
+    "max": 15
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "crit_dmg_t2",
+  "kind": "suffix",
+  "group": "crit_dmg",
+  "tier": 2,
+  "name": "之屠戮",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "amulet",
+   "belt"
+  ],
+  "mods": [
+   {
+    "stat": "crit_dmg",
+    "min": 12,
+    "max": 20
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "crit_dmg_t3",
+  "kind": "suffix",
+  "group": "crit_dmg",
+  "tier": 3,
+  "name": "之毁灭",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "amulet",
+   "belt"
+  ],
+  "mods": [
+   {
+    "stat": "crit_dmg",
+    "min": 15,
+    "max": 25
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "crit_dmg_t4",
+  "kind": "suffix",
+  "group": "crit_dmg",
+  "tier": 4,
+  "name": "之碎骨",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "amulet",
+   "belt"
+  ],
+  "mods": [
+   {
+    "stat": "crit_dmg",
+    "min": 20,
+    "max": 30
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "crit_dmg_t5",
+  "kind": "suffix",
+  "group": "crit_dmg",
+  "tier": 5,
+  "name": "之灭绝",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "amulet",
+   "belt"
+  ],
+  "mods": [
+   {
+    "stat": "crit_dmg",
+    "min": 25,
+    "max": 40
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "life_steal_t1",
+  "kind": "suffix",
+  "group": "life_steal",
+  "tier": 1,
+  "name": "之水蛭",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_steal",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "life_steal_t2",
+  "kind": "suffix",
+  "group": "life_steal",
+  "tier": 2,
+  "name": "之吸血鬼",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_steal",
+    "min": 4,
+    "max": 5
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "life_steal_t3",
+  "kind": "suffix",
+  "group": "life_steal",
+  "tier": 3,
+  "name": "之饮血者",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_steal",
+    "min": 6,
+    "max": 8
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "resource_on_hit_t1",
+  "kind": "suffix",
+  "group": "resource_on_hit",
+  "tier": 1,
+  "name": "之怒火",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_on_hit",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "resource_on_hit_t2",
+  "kind": "suffix",
+  "group": "resource_on_hit",
+  "tier": 2,
+  "name": "之狂怒",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_on_hit",
+    "min": 2,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "resource_on_hit_t3",
+  "kind": "suffix",
+  "group": "resource_on_hit",
+  "tier": 3,
+  "name": "之暴烈",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_on_hit",
+    "min": 3,
+    "max": 4
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "resource_on_hit_t4",
+  "kind": "suffix",
+  "group": "resource_on_hit",
+  "tier": 4,
+  "name": "之怒涛",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "curve": false,
+  "mods": [
+   {
+    "stat": "resource_on_hit",
+    "min": 4,
+    "max": 5
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "resource_on_hit_t5",
+  "kind": "suffix",
+  "group": "resource_on_hit",
+  "tier": 5,
+  "name": "之焚怒",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "weapon",
+   "gloves",
+   "ring"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "curve": false,
+  "mods": [
+   {
+    "stat": "resource_on_hit",
+    "min": 5,
+    "max": 6
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "life_regen_t1",
+  "kind": "suffix",
+  "group": "life_regen",
+  "tier": 1,
+  "name": "之再生",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "armor",
+   "belt",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_regen",
+    "min": 0.3,
+    "max": 0.6,
+    "unit": "life"
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "life_regen_t2",
+  "kind": "suffix",
+  "group": "life_regen",
+  "tier": 2,
+  "name": "之复苏",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "armor",
+   "belt",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_regen",
+    "min": 0.4,
+    "max": 0.8,
+    "unit": "life"
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "life_regen_t3",
+  "kind": "suffix",
+  "group": "life_regen",
+  "tier": 3,
+  "name": "之不朽",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "armor",
+   "belt",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_regen",
+    "min": 0.5,
+    "max": 1.0,
+    "unit": "life"
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "life_regen_t4",
+  "kind": "suffix",
+  "group": "life_regen",
+  "tier": 4,
+  "name": "之长生",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "armor",
+   "belt",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_regen",
+    "min": 0.6,
+    "max": 1.2,
+    "unit": "life"
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "life_regen_t5",
+  "kind": "suffix",
+  "group": "life_regen",
+  "tier": 5,
+  "name": "之涅槃",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "armor",
+   "belt",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "life_regen",
+    "min": 0.7,
+    "max": 1.4,
+    "unit": "life"
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "resource_regen_t1",
+  "kind": "suffix",
+  "group": "resource_regen",
+  "tier": 1,
+  "name": "之专注",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_regen",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "resource_regen_t2",
+  "kind": "suffix",
+  "group": "resource_regen",
+  "tier": 2,
+  "name": "之意志",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_regen",
+    "min": 2,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "resource_regen_t3",
+  "kind": "suffix",
+  "group": "resource_regen",
+  "tier": 3,
+  "name": "之战意",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "resource_regen",
+    "min": 3,
+    "max": 4
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "resource_regen_t4",
+  "kind": "suffix",
+  "group": "resource_regen",
+  "tier": 4,
+  "name": "之战魂",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "curve": false,
+  "mods": [
+   {
+    "stat": "resource_regen",
+    "min": 4,
+    "max": 5
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "resource_regen_t5",
+  "kind": "suffix",
+  "group": "resource_regen",
+  "tier": 5,
+  "name": "之不屈",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "ring"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "curve": false,
+  "mods": [
+   {
+    "stat": "resource_regen",
+    "min": 5,
+    "max": 6
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "cost_reduction_t1",
+  "kind": "suffix",
+  "group": "cost_reduction",
+  "tier": 1,
+  "name": "之节制",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "gloves",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cost_reduction",
+    "min": 3,
+    "max": 5
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "cost_reduction_t2",
+  "kind": "suffix",
+  "group": "cost_reduction",
+  "tier": 2,
+  "name": "之从容",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "gloves",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cost_reduction",
+    "min": 6,
+    "max": 8
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "cost_reduction_t3",
+  "kind": "suffix",
+  "group": "cost_reduction",
+  "tier": 3,
+  "name": "之大师",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "gloves",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cost_reduction",
+    "min": 9,
+    "max": 12
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "res_fire_t1",
+  "kind": "suffix",
+  "group": "res_fire",
+  "tier": 1,
+  "name": "之防火",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_fire",
+    "min": 5,
+    "max": 10
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "res_fire_t2",
+  "kind": "suffix",
+  "group": "res_fire",
+  "tier": 2,
+  "name": "之抗焰",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_fire",
+    "min": 11,
+    "max": 20
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "res_fire_t3",
+  "kind": "suffix",
+  "group": "res_fire",
+  "tier": 3,
+  "name": "之炎魔",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_fire",
+    "min": 21,
+    "max": 30
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "res_cold_t1",
+  "kind": "suffix",
+  "group": "res_cold",
+  "tier": 1,
+  "name": "之御寒",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_cold",
+    "min": 5,
+    "max": 10
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "res_cold_t2",
+  "kind": "suffix",
+  "group": "res_cold",
+  "tier": 2,
+  "name": "之抗冻",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_cold",
+    "min": 11,
+    "max": 20
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "res_cold_t3",
+  "kind": "suffix",
+  "group": "res_cold",
+  "tier": 3,
+  "name": "之冰原",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_cold",
+    "min": 21,
+    "max": 30
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "res_light_t1",
+  "kind": "suffix",
+  "group": "res_light",
+  "tier": 1,
+  "name": "之绝缘",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_light",
+    "min": 5,
+    "max": 10
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "res_light_t2",
+  "kind": "suffix",
+  "group": "res_light",
+  "tier": 2,
+  "name": "之避雷",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_light",
+    "min": 11,
+    "max": 20
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "res_light_t3",
+  "kind": "suffix",
+  "group": "res_light",
+  "tier": 3,
+  "name": "之雷神",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_light",
+    "min": 21,
+    "max": 30
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "res_poison_t1",
+  "kind": "suffix",
+  "group": "res_poison",
+  "tier": 1,
+  "name": "之解毒",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_poison",
+    "min": 5,
+    "max": 10
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "res_poison_t2",
+  "kind": "suffix",
+  "group": "res_poison",
+  "tier": 2,
+  "name": "之净化",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_poison",
+    "min": 11,
+    "max": 20
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "res_poison_t3",
+  "kind": "suffix",
+  "group": "res_poison",
+  "tier": 3,
+  "name": "之不腐",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "armor",
+   "gloves",
+   "belt",
+   "boots",
+   "shield",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "res_poison",
+    "min": 21,
+    "max": 30
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "res_all_t2",
+  "kind": "suffix",
+  "group": "res_all",
+  "tier": 2,
+  "name": "之守护",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "shield",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "res_all",
+    "min": 5,
+    "max": 8
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "res_all_t3",
+  "kind": "suffix",
+  "group": "res_all",
+  "tier": 3,
+  "name": "之庇护",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "shield",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "res_all",
+    "min": 9,
+    "max": 15
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "block_t1",
+  "kind": "suffix",
+  "group": "block",
+  "tier": 1,
+  "name": "之格挡",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "block",
+    "min": 2,
+    "max": 4
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "block_t2",
+  "kind": "suffix",
+  "group": "block",
+  "tier": 2,
+  "name": "之壁垒",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "block",
+    "min": 2,
+    "max": 5
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "block_t3",
+  "kind": "suffix",
+  "group": "block",
+  "tier": 3,
+  "name": "之城墙",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "block",
+    "min": 3,
+    "max": 6
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "block_t4",
+  "kind": "suffix",
+  "group": "block",
+  "tier": 4,
+  "name": "之要塞",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "block",
+    "min": 3,
+    "max": 7
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "block_t5",
+  "kind": "suffix",
+  "group": "block",
+  "tier": 5,
+  "name": "之不破",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "shield"
+  ],
+  "mods": [
+   {
+    "stat": "block",
+    "min": 3,
+    "max": 9
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "move_speed_t1",
+  "kind": "suffix",
+  "group": "move_speed",
+  "tier": 1,
+  "name": "之旅人",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "boots"
+  ],
+  "mods": [
+   {
+    "stat": "move_speed",
+    "min": 5,
+    "max": 10
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "move_speed_t2",
+  "kind": "suffix",
+  "group": "move_speed",
+  "tier": 2,
+  "name": "之疾行",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "boots"
+  ],
+  "mods": [
+   {
+    "stat": "move_speed",
+    "min": 11,
+    "max": 15
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "move_speed_t3",
+  "kind": "suffix",
+  "group": "move_speed",
+  "tier": 3,
+  "name": "之风行",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "boots"
+  ],
+  "mods": [
+   {
+    "stat": "move_speed",
+    "min": 16,
+    "max": 20
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "magic_find_t1",
+  "kind": "suffix",
+  "group": "magic_find",
+  "tier": 1,
+  "name": "之幸运",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "boots",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "magic_find",
+    "min": 5,
+    "max": 10
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "magic_find_t2",
+  "kind": "suffix",
+  "group": "magic_find",
+  "tier": 2,
+  "name": "之财富",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "boots",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "magic_find",
+    "min": 11,
+    "max": 20
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "magic_find_t3",
+  "kind": "suffix",
+  "group": "magic_find",
+  "tier": 3,
+  "name": "之命运",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "boots",
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "magic_find",
+    "min": 21,
+    "max": 30
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "gold_find_t1",
+  "kind": "suffix",
+  "group": "gold_find",
+  "tier": 1,
+  "name": "之贪婪",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "belt",
+   "boots",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "gold_find",
+    "min": 10,
+    "max": 20
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "gold_find_t2",
+  "kind": "suffix",
+  "group": "gold_find",
+  "tier": 2,
+  "name": "之聚财",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "belt",
+   "boots",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "gold_find",
+    "min": 21,
+    "max": 40
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "gold_find_t3",
+  "kind": "suffix",
+  "group": "gold_find",
+  "tier": 3,
+  "name": "之敛金",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "belt",
+   "boots",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "gold_find",
+    "min": 41,
+    "max": 60
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "extra_drop_t3",
+  "kind": "suffix",
+  "group": "extra_drop",
+  "tier": 3,
+  "name": "之丰收",
+  "alvl": 35,
+  "weight": 30,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "extra_drop",
+    "min": 3,
+    "max": 5
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "cooldown_t1",
+  "kind": "suffix",
+  "group": "cooldown",
+  "tier": 1,
+  "name": "之冷静",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cooldown",
+    "min": 3,
+    "max": 5
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "cooldown_t2",
+  "kind": "suffix",
+  "group": "cooldown",
+  "tier": 2,
+  "name": "之沉着",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cooldown",
+    "min": 6,
+    "max": 8
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "cooldown_t3",
+  "kind": "suffix",
+  "group": "cooldown",
+  "tier": 3,
+  "name": "之永恒",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "cooldown",
+    "min": 9,
+    "max": 12
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "skill_area_t1",
+  "kind": "suffix",
+  "group": "skill_area",
+  "tier": 1,
+  "name": "之扩张",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm"
+  ],
+  "mods": [
+   {
+    "stat": "skill_area",
+    "min": 5,
+    "max": 10
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_area_t2",
+  "kind": "suffix",
+  "group": "skill_area",
+  "tier": 2,
+  "name": "之震荡",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm"
+  ],
+  "mods": [
+   {
+    "stat": "skill_area",
+    "min": 11,
+    "max": 15
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_area_t3",
+  "kind": "suffix",
+  "group": "skill_area",
+  "tier": 3,
+  "name": "之天崩",
+  "alvl": 35,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "helm"
+  ],
+  "mods": [
+   {
+    "stat": "skill_area",
+    "min": 16,
+    "max": 20
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "spell_dmg_t1",
+  "kind": "prefix",
+  "group": "spell_dmg",
+  "tier": 1,
+  "name": "秘法的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 8,
+    "max": 15
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "spell_dmg_t2",
+  "kind": "prefix",
+  "group": "spell_dmg",
+  "tier": 2,
+  "name": "奥术的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 12,
+    "max": 22
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "spell_dmg_t3",
+  "kind": "prefix",
+  "group": "spell_dmg",
+  "tier": 3,
+  "name": "星辰的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 18,
+    "max": 30
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "spell_dmg_t4",
+  "kind": "prefix",
+  "group": "spell_dmg",
+  "tier": 4,
+  "name": "奥秘的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 25,
+    "max": 40
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "spell_dmg_t5",
+  "kind": "prefix",
+  "group": "spell_dmg",
+  "tier": 5,
+  "name": "天启的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 32,
+    "max": 50
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "jewel_spell_t1",
+  "kind": "prefix",
+  "group": "jewel_spell",
+  "tier": 1,
+  "name": "低语的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 3,
+    "max": 6
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "mage",
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_spell_t2",
+  "kind": "prefix",
+  "group": "jewel_spell",
+  "tier": 2,
+  "name": "咒文的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 5,
+    "max": 8
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "mage",
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_spell_t3",
+  "kind": "prefix",
+  "group": "jewel_spell",
+  "tier": 3,
+  "name": "秘术的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 6,
+    "max": 10
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "mage",
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_spell_t4",
+  "kind": "prefix",
+  "group": "jewel_spell",
+  "tier": 4,
+  "name": "奥义的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 8,
+    "max": 14
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "mage",
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_spell_t5",
+  "kind": "prefix",
+  "group": "jewel_spell",
+  "tier": 5,
+  "name": "星辰的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "spell_dmg",
+    "min": 10,
+    "max": 18
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "mage",
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_minion_t1",
+  "kind": "prefix",
+  "group": "jewel_minion",
+  "tier": 1,
+  "name": "引魂的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 2,
+    "max": 4
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_minion_t2",
+  "kind": "prefix",
+  "group": "jewel_minion",
+  "tier": 2,
+  "name": "役鬼的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 3,
+    "max": 5
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_minion_t3",
+  "kind": "prefix",
+  "group": "jewel_minion",
+  "tier": 3,
+  "name": "号令的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 4,
+    "max": 6
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_minion_t4",
+  "kind": "prefix",
+  "group": "jewel_minion",
+  "tier": 4,
+  "name": "葬主的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 5,
+    "max": 8
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "jewel_minion_t5",
+  "kind": "prefix",
+  "group": "jewel_minion",
+  "tier": 5,
+  "name": "万骨的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "amulet",
+   "ring"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 6,
+    "max": 11
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "proj_dmg_t1",
+  "kind": "prefix",
+  "group": "proj_dmg",
+  "tier": 1,
+  "name": "疾射的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "proj_dmg",
+    "min": 6,
+    "max": 12
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "proj_dmg_t2",
+  "kind": "prefix",
+  "group": "proj_dmg",
+  "tier": 2,
+  "name": "穿云的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "proj_dmg",
+    "min": 10,
+    "max": 18
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "proj_dmg_t3",
+  "kind": "prefix",
+  "group": "proj_dmg",
+  "tier": 3,
+  "name": "贯日的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "proj_dmg",
+    "min": 14,
+    "max": 24
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "proj_dmg_t4",
+  "kind": "prefix",
+  "group": "proj_dmg",
+  "tier": 4,
+  "name": "流星的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "proj_dmg",
+    "min": 18,
+    "max": 32
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "proj_dmg_t5",
+  "kind": "prefix",
+  "group": "proj_dmg",
+  "tier": 5,
+  "name": "陨落的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "proj_dmg",
+    "min": 22,
+    "max": 40
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "area_dmg_t1",
+  "kind": "prefix",
+  "group": "area_dmg",
+  "tier": 1,
+  "name": "波荡的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "area_dmg",
+    "min": 6,
+    "max": 12
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "area_dmg_t2",
+  "kind": "prefix",
+  "group": "area_dmg",
+  "tier": 2,
+  "name": "轰鸣的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "area_dmg",
+    "min": 10,
+    "max": 18
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "area_dmg_t3",
+  "kind": "prefix",
+  "group": "area_dmg",
+  "tier": 3,
+  "name": "崩裂的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "area_dmg",
+    "min": 14,
+    "max": 24
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "area_dmg_t4",
+  "kind": "prefix",
+  "group": "area_dmg",
+  "tier": 4,
+  "name": "浩劫的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "area_dmg",
+    "min": 18,
+    "max": 32
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "area_dmg_t5",
+  "kind": "prefix",
+  "group": "area_dmg",
+  "tier": 5,
+  "name": "天倾的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "area_dmg",
+    "min": 22,
+    "max": 40
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "dot_dmg_t1",
+  "kind": "prefix",
+  "group": "dot_dmg",
+  "tier": 1,
+  "name": "绵延的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "dot_dmg",
+    "min": 6,
+    "max": 12
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "dot_dmg_t2",
+  "kind": "prefix",
+  "group": "dot_dmg",
+  "tier": 2,
+  "name": "蚀骨的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "dot_dmg",
+    "min": 10,
+    "max": 18
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "dot_dmg_t3",
+  "kind": "prefix",
+  "group": "dot_dmg",
+  "tier": 3,
+  "name": "不灭的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "dot_dmg",
+    "min": 14,
+    "max": 24
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "dot_dmg_t4",
+  "kind": "prefix",
+  "group": "dot_dmg",
+  "tier": 4,
+  "name": "蚀骨的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "dot_dmg",
+    "min": 18,
+    "max": 32
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "dot_dmg_t5",
+  "kind": "prefix",
+  "group": "dot_dmg",
+  "tier": 5,
+  "name": "凋零的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "dot_dmg",
+    "min": 22,
+    "max": 40
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "extra_proj_t2",
+  "kind": "suffix",
+  "group": "extra_proj",
+  "tier": 2,
+  "name": "之分裂",
+  "alvl": 15,
+  "weight": 18,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "extra_proj",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "extra_proj_t3",
+  "kind": "suffix",
+  "group": "extra_proj",
+  "tier": 3,
+  "name": "之群星",
+  "alvl": 35,
+  "weight": 9,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "extra_proj",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "proj_pierce_t1",
+  "kind": "suffix",
+  "group": "proj_pierce",
+  "tier": 1,
+  "name": "之穿刺",
+  "alvl": 1,
+  "weight": 50,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "proj_pierce",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "proj_pierce_t2",
+  "kind": "suffix",
+  "group": "proj_pierce",
+  "tier": 2,
+  "name": "之贯穿",
+  "alvl": 15,
+  "weight": 30,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "proj_pierce",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "proj_pierce_t3",
+  "kind": "suffix",
+  "group": "proj_pierce",
+  "tier": 3,
+  "name": "之透骨",
+  "alvl": 35,
+  "weight": 15,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "proj_pierce",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "duration_t1",
+  "kind": "suffix",
+  "group": "duration",
+  "tier": 1,
+  "name": "之延续",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "duration",
+    "min": 8,
+    "max": 15
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "duration_t2",
+  "kind": "suffix",
+  "group": "duration",
+  "tier": 2,
+  "name": "之长明",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "duration",
+    "min": 16,
+    "max": 25
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "duration_t3",
+  "kind": "suffix",
+  "group": "duration",
+  "tier": 3,
+  "name": "之永燃",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "duration",
+    "min": 26,
+    "max": 40
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "duration_t4",
+  "kind": "suffix",
+  "group": "duration",
+  "tier": 4,
+  "name": "之绵长",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "duration",
+    "min": 30,
+    "max": 45
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "duration_t5",
+  "kind": "suffix",
+  "group": "duration",
+  "tier": 5,
+  "name": "之永续",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "duration",
+    "min": 35,
+    "max": 50
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "cast_speed_t1",
+  "kind": "suffix",
+  "group": "cast_speed",
+  "tier": 1,
+  "name": "之迅咒",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "cast_speed",
+    "min": 4,
+    "max": 8
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "cast_speed_t2",
+  "kind": "suffix",
+  "group": "cast_speed",
+  "tier": 2,
+  "name": "之疾咒",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "cast_speed",
+    "min": 6,
+    "max": 10
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "cast_speed_t3",
+  "kind": "suffix",
+  "group": "cast_speed",
+  "tier": 3,
+  "name": "之瞬咒",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "cast_speed",
+    "min": 8,
+    "max": 12
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "cast_speed_t4",
+  "kind": "suffix",
+  "group": "cast_speed",
+  "tier": 4,
+  "name": "之吟唱",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "cast_speed",
+    "min": 10,
+    "max": 15
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "cast_speed_t5",
+  "kind": "suffix",
+  "group": "cast_speed",
+  "tier": 5,
+  "name": "之瞬念",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "cast_speed",
+    "min": 12,
+    "max": 18
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "minion_speed_t1",
+  "kind": "suffix",
+  "group": "minion_speed",
+  "tier": 1,
+  "name": "之骨鼓",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "minion_speed",
+    "min": 3,
+    "max": 6
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "minion_speed_t2",
+  "kind": "suffix",
+  "group": "minion_speed",
+  "tier": 2,
+  "name": "之战鼓",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "minion_speed",
+    "min": 5,
+    "max": 8
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "minion_speed_t3",
+  "kind": "suffix",
+  "group": "minion_speed",
+  "tier": 3,
+  "name": "之催魂",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "minion_speed",
+    "min": 6,
+    "max": 9
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "minion_speed_t4",
+  "kind": "suffix",
+  "group": "minion_speed",
+  "tier": 4,
+  "name": "之亡潮",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "minion_speed",
+    "min": 8,
+    "max": 11
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "minion_speed_t5",
+  "kind": "suffix",
+  "group": "minion_speed",
+  "tier": 5,
+  "name": "之不息",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "minion_speed",
+    "min": 9,
+    "max": 14
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "necro"
+  ]
+ },
+ {
+  "id": "burn_dmg_t1",
+  "kind": "suffix",
+  "group": "burn_dmg",
+  "tier": 1,
+  "name": "之余烬",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "burn_dmg",
+    "min": 10,
+    "max": 20
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "burn_dmg_t2",
+  "kind": "suffix",
+  "group": "burn_dmg",
+  "tier": 2,
+  "name": "之烈焰",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "burn_dmg",
+    "min": 21,
+    "max": 35
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "burn_dmg_t3",
+  "kind": "suffix",
+  "group": "burn_dmg",
+  "tier": 3,
+  "name": "之焚天",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "burn_dmg",
+    "min": 36,
+    "max": 50
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "burn_dmg_t4",
+  "kind": "suffix",
+  "group": "burn_dmg",
+  "tier": 4,
+  "name": "之焚烧",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "burn_dmg",
+    "min": 40,
+    "max": 60
+   }
+  ],
+  "req_level": 48,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "burn_dmg_t5",
+  "kind": "suffix",
+  "group": "burn_dmg",
+  "tier": 5,
+  "name": "之业火",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "burn_dmg",
+    "min": 45,
+    "max": 70
+   }
+  ],
+  "req_level": 60,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "freeze_chance_t1",
+  "kind": "suffix",
+  "group": "freeze_chance",
+  "tier": 1,
+  "name": "之霜寒",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "freeze_chance",
+    "min": 3,
+    "max": 5
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "freeze_chance_t2",
+  "kind": "suffix",
+  "group": "freeze_chance",
+  "tier": 2,
+  "name": "之冰封",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "freeze_chance",
+    "min": 6,
+    "max": 9
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "freeze_chance_t3",
+  "kind": "suffix",
+  "group": "freeze_chance",
+  "tier": 3,
+  "name": "之永冻",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "freeze_chance",
+    "min": 10,
+    "max": 15
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "shock_jumps_t1",
+  "kind": "suffix",
+  "group": "shock_jumps",
+  "tier": 1,
+  "name": "之导电",
+  "alvl": 1,
+  "weight": 60,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "shock_jumps",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "shock_jumps_t2",
+  "kind": "suffix",
+  "group": "shock_jumps",
+  "tier": 2,
+  "name": "之雷链",
+  "alvl": 15,
+  "weight": 36,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "shock_jumps",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "shock_jumps_t3",
+  "kind": "suffix",
+  "group": "shock_jumps",
+  "tier": 3,
+  "name": "之天殛",
+  "alvl": 35,
+  "weight": 18,
+  "tags_allow": [
+   "caster"
+  ],
+  "mods": [
+   {
+    "stat": "shock_jumps",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "req_level": 33,
+  "classes": [
+   "mage"
+  ]
+ },
+ {
+  "id": "skill_fireball_t1",
+  "kind": "prefix",
+  "group": "skill_fireball",
+  "tier": 1,
+  "name": "火球的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_fireball",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_fireball_t2",
+  "kind": "prefix",
+  "group": "skill_fireball",
+  "tier": 2,
+  "name": "炎爆的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_fireball",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_flame_jet_t1",
+  "kind": "prefix",
+  "group": "skill_flame_jet",
+  "tier": 1,
+  "name": "喷火的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_flame_jet",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_flame_jet_t2",
+  "kind": "prefix",
+  "group": "skill_flame_jet",
+  "tier": 2,
+  "name": "炎息的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_flame_jet",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_meteor_t1",
+  "kind": "prefix",
+  "group": "skill_meteor",
+  "tier": 1,
+  "name": "陨星的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_meteor",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_meteor_t2",
+  "kind": "prefix",
+  "group": "skill_meteor",
+  "tier": 2,
+  "name": "天火的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_meteor",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_combust_t1",
+  "kind": "prefix",
+  "group": "skill_combust",
+  "tier": 1,
+  "name": "引燃的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_combust",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_combust_t2",
+  "kind": "prefix",
+  "group": "skill_combust",
+  "tier": 2,
+  "name": "焚尽的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_combust",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_frost_nova_t1",
+  "kind": "prefix",
+  "group": "skill_frost_nova",
+  "tier": 1,
+  "name": "霜环的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_frost_nova",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_frost_nova_t2",
+  "kind": "prefix",
+  "group": "skill_frost_nova",
+  "tier": 2,
+  "name": "凛冬的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_frost_nova",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_ice_turret_t1",
+  "kind": "prefix",
+  "group": "skill_ice_turret",
+  "tier": 1,
+  "name": "冰晶的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_ice_turret",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_ice_turret_t2",
+  "kind": "prefix",
+  "group": "skill_ice_turret",
+  "tier": 2,
+  "name": "霜塔的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_ice_turret",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_ice_prison_t1",
+  "kind": "prefix",
+  "group": "skill_ice_prison",
+  "tier": 1,
+  "name": "冰笼的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_ice_prison",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_ice_prison_t2",
+  "kind": "prefix",
+  "group": "skill_ice_prison",
+  "tier": 2,
+  "name": "冰狱的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_ice_prison",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_ice_lance_t1",
+  "kind": "prefix",
+  "group": "skill_ice_lance",
+  "tier": 1,
+  "name": "冰锥的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_ice_lance",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_ice_lance_t2",
+  "kind": "prefix",
+  "group": "skill_ice_lance",
+  "tier": 2,
+  "name": "寒枪的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_ice_lance",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_chain_lightning_t1",
+  "kind": "prefix",
+  "group": "skill_chain_lightning",
+  "tier": 1,
+  "name": "电链的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_chain_lightning",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_chain_lightning_t2",
+  "kind": "prefix",
+  "group": "skill_chain_lightning",
+  "tier": 2,
+  "name": "雷蛇的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_chain_lightning",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_static_field_t1",
+  "kind": "prefix",
+  "group": "skill_static_field",
+  "tier": 1,
+  "name": "静电的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_static_field",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_static_field_t2",
+  "kind": "prefix",
+  "group": "skill_static_field",
+  "tier": 2,
+  "name": "磁暴的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_static_field",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_thunderstorm_t1",
+  "kind": "prefix",
+  "group": "skill_thunderstorm",
+  "tier": 1,
+  "name": "雷云的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_thunderstorm",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_thunderstorm_t2",
+  "kind": "prefix",
+  "group": "skill_thunderstorm",
+  "tier": 2,
+  "name": "天雷的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_thunderstorm",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_teleport_t1",
+  "kind": "prefix",
+  "group": "skill_teleport",
+  "tier": 1,
+  "name": "瞬移的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_teleport",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_teleport_t2",
+  "kind": "prefix",
+  "group": "skill_teleport",
+  "tier": 2,
+  "name": "跃迁的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_teleport",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_mana_shield_t1",
+  "kind": "prefix",
+  "group": "skill_mana_shield",
+  "tier": 1,
+  "name": "护法的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_mana_shield",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_mana_shield_t2",
+  "kind": "prefix",
+  "group": "skill_mana_shield",
+  "tier": 2,
+  "name": "守心的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_mana_shield",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_warmth_t1",
+  "kind": "prefix",
+  "group": "skill_warmth",
+  "tier": 1,
+  "name": "温暖的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_warmth",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_warmth_t2",
+  "kind": "prefix",
+  "group": "skill_warmth",
+  "tier": 2,
+  "name": "炉心的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_warmth",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_resonance_t1",
+  "kind": "prefix",
+  "group": "skill_resonance",
+  "tier": 1,
+  "name": "共鸣的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_resonance",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_resonance_t2",
+  "kind": "prefix",
+  "group": "skill_resonance",
+  "tier": 2,
+  "name": "合鸣的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_resonance",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_alternation_t1",
+  "kind": "prefix",
+  "group": "skill_alternation",
+  "tier": 1,
+  "name": "交替的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_alternation",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_alternation_t2",
+  "kind": "prefix",
+  "group": "skill_alternation",
+  "tier": 2,
+  "name": "轮转的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_alternation",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "minion_life_t1",
+  "kind": "prefix",
+  "group": "minion_life",
+  "tier": 1,
+  "name": "骨肉的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 5,
+    "max": 8
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "minion_life_t2",
+  "kind": "prefix",
+  "group": "minion_life",
+  "tier": 2,
+  "name": "不朽的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 9,
+    "max": 14
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "minion_life_t3",
+  "kind": "prefix",
+  "group": "minion_life",
+  "tier": 3,
+  "name": "亡军的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 14,
+    "max": 22
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "minion_life_t4",
+  "kind": "prefix",
+  "group": "minion_life",
+  "tier": 4,
+  "name": "死魂的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 17,
+    "max": 26
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "minion_life_t5",
+  "kind": "prefix",
+  "group": "minion_life",
+  "tier": 5,
+  "name": "冥府的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_life",
+    "min": 20,
+    "max": 30
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "minion_leech_t2",
+  "kind": "suffix",
+  "group": "minion_leech",
+  "tier": 2,
+  "name": "吸髓的",
+  "alvl": 15,
+  "weight": 60,
+  "tags_allow": [
+   "skull",
+   "amulet"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_leech",
+    "min": 2,
+    "max": 3
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "minion_leech_t3",
+  "kind": "suffix",
+  "group": "minion_leech",
+  "tier": 3,
+  "name": "噬血的",
+  "alvl": 35,
+  "weight": 60,
+  "tags_allow": [
+   "skull",
+   "amulet"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_leech",
+    "min": 3,
+    "max": 4
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "minion_leech_t4",
+  "kind": "suffix",
+  "group": "minion_leech",
+  "tier": 4,
+  "name": "饮魂的",
+  "alvl": 50,
+  "weight": 60,
+  "tags_allow": [
+   "skull",
+   "amulet"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_leech",
+    "min": 4,
+    "max": 6
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "minion_leech_t5",
+  "kind": "suffix",
+  "group": "minion_leech",
+  "tier": 5,
+  "name": "冥饕的",
+  "alvl": 62,
+  "weight": 60,
+  "tags_allow": [
+   "skull",
+   "amulet"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_leech",
+    "min": 5,
+    "max": 7
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "minion_dmg_t1",
+  "kind": "prefix",
+  "group": "minion_dmg",
+  "tier": 1,
+  "name": "驱使的",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 5,
+    "max": 8
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "minion_dmg_t2",
+  "kind": "prefix",
+  "group": "minion_dmg",
+  "tier": 2,
+  "name": "统御的",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 9,
+    "max": 14
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "minion_dmg_t3",
+  "kind": "prefix",
+  "group": "minion_dmg",
+  "tier": 3,
+  "name": "冥王的",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 14,
+    "max": 22
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "minion_dmg_t4",
+  "kind": "prefix",
+  "group": "minion_dmg",
+  "tier": 4,
+  "name": "亡军的",
+  "alvl": 50,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 17,
+    "max": 26
+   }
+  ],
+  "req_level": 48
+ },
+ {
+  "id": "minion_dmg_t5",
+  "kind": "prefix",
+  "group": "minion_dmg",
+  "tier": 5,
+  "name": "冥王的",
+  "alvl": 62,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "minion_dmg",
+    "min": 20,
+    "max": 30
+   }
+  ],
+  "req_level": 60
+ },
+ {
+  "id": "curse_area_t1",
+  "kind": "suffix",
+  "group": "curse_area",
+  "tier": 1,
+  "name": "之蔓延",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "curse_area",
+    "min": 10,
+    "max": 20
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "curse_area_t2",
+  "kind": "suffix",
+  "group": "curse_area",
+  "tier": 2,
+  "name": "之笼罩",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "curse_area",
+    "min": 21,
+    "max": 30
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "curse_area_t3",
+  "kind": "suffix",
+  "group": "curse_area",
+  "tier": 3,
+  "name": "之遮天",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "curse_area",
+    "min": 31,
+    "max": 45
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "curse_time_t1",
+  "kind": "suffix",
+  "group": "curse_time",
+  "tier": 1,
+  "name": "之缠绕",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "curse_time",
+    "min": 10,
+    "max": 20
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "curse_time_t2",
+  "kind": "suffix",
+  "group": "curse_time",
+  "tier": 2,
+  "name": "之纠缠",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "curse_time",
+    "min": 21,
+    "max": 30
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "curse_time_t3",
+  "kind": "suffix",
+  "group": "curse_time",
+  "tier": 3,
+  "name": "之不散",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "caster"
+  ],
+  "classes": [
+   "necro"
+  ],
+  "mods": [
+   {
+    "stat": "curse_time",
+    "min": 31,
+    "max": 45
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "shout_time_t1",
+  "kind": "suffix",
+  "group": "shout_time",
+  "tier": 1,
+  "name": "之怒吼",
+  "alvl": 1,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "belt"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "mods": [
+   {
+    "stat": "shout_time",
+    "min": 10,
+    "max": 20
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "shout_time_t2",
+  "kind": "suffix",
+  "group": "shout_time",
+  "tier": 2,
+  "name": "之咆哮",
+  "alvl": 15,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "belt"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "mods": [
+   {
+    "stat": "shout_time",
+    "min": 21,
+    "max": 30
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "shout_time_t3",
+  "kind": "suffix",
+  "group": "shout_time",
+  "tier": 3,
+  "name": "之雷鸣",
+  "alvl": 35,
+  "weight": 100,
+  "tags_allow": [
+   "helm",
+   "amulet",
+   "belt"
+  ],
+  "classes": [
+   "berserker"
+  ],
+  "mods": [
+   {
+    "stat": "shout_time",
+    "min": 31,
+    "max": 45
+   }
+  ],
+  "req_level": 33
+ },
+ {
+  "id": "skill_raise_skeleton_t1",
+  "kind": "prefix",
+  "group": "skill_raise_skeleton",
+  "tier": 1,
+  "name": "白骨的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_raise_skeleton",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_raise_skeleton_t2",
+  "kind": "prefix",
+  "group": "skill_raise_skeleton",
+  "tier": 2,
+  "name": "骨兵的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_raise_skeleton",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_raise_archer_t1",
+  "kind": "prefix",
+  "group": "skill_raise_archer",
+  "tier": 1,
+  "name": "骨弓的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_raise_archer",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_raise_archer_t2",
+  "kind": "prefix",
+  "group": "skill_raise_archer",
+  "tier": 2,
+  "name": "箭冢的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_raise_archer",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_bone_golem_t1",
+  "kind": "prefix",
+  "group": "skill_bone_golem",
+  "tier": 1,
+  "name": "骨像的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_bone_golem",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_bone_golem_t2",
+  "kind": "prefix",
+  "group": "skill_bone_golem",
+  "tier": 2,
+  "name": "巨骸的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_bone_golem",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_sacrifice_t1",
+  "kind": "prefix",
+  "group": "skill_sacrifice",
+  "tier": 1,
+  "name": "献祭的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_sacrifice",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_sacrifice_t2",
+  "kind": "prefix",
+  "group": "skill_sacrifice",
+  "tier": 2,
+  "name": "殉葬的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_sacrifice",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_minion_mastery_t1",
+  "kind": "prefix",
+  "group": "skill_minion_mastery",
+  "tier": 1,
+  "name": "驭亡的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_minion_mastery",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_minion_mastery_t2",
+  "kind": "prefix",
+  "group": "skill_minion_mastery",
+  "tier": 2,
+  "name": "亡主的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_minion_mastery",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_bone_spear_t1",
+  "kind": "prefix",
+  "group": "skill_bone_spear",
+  "tier": 1,
+  "name": "骨矛的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_bone_spear",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_bone_spear_t2",
+  "kind": "prefix",
+  "group": "skill_bone_spear",
+  "tier": 2,
+  "name": "穿骨的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_bone_spear",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_bone_spirit_t1",
+  "kind": "prefix",
+  "group": "skill_bone_spirit",
+  "tier": 1,
+  "name": "骨灵的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_bone_spirit",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_bone_spirit_t2",
+  "kind": "prefix",
+  "group": "skill_bone_spirit",
+  "tier": 2,
+  "name": "游魂的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_bone_spirit",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_corpse_explosion_t1",
+  "kind": "prefix",
+  "group": "skill_corpse_explosion",
+  "tier": 1,
+  "name": "尸爆的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_corpse_explosion",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_corpse_explosion_t2",
+  "kind": "prefix",
+  "group": "skill_corpse_explosion",
+  "tier": 2,
+  "name": "裂尸的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_corpse_explosion",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_soul_harvest_t1",
+  "kind": "prefix",
+  "group": "skill_soul_harvest",
+  "tier": 1,
+  "name": "收魂的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_soul_harvest",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_soul_harvest_t2",
+  "kind": "prefix",
+  "group": "skill_soul_harvest",
+  "tier": 2,
+  "name": "噬魂的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_soul_harvest",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_amplify_t1",
+  "kind": "prefix",
+  "group": "skill_amplify",
+  "tier": 1,
+  "name": "加深的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_amplify",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_amplify_t2",
+  "kind": "prefix",
+  "group": "skill_amplify",
+  "tier": 2,
+  "name": "破败的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_amplify",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_decrepify_t1",
+  "kind": "prefix",
+  "group": "skill_decrepify",
+  "tier": 1,
+  "name": "衰老的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_decrepify",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_decrepify_t2",
+  "kind": "prefix",
+  "group": "skill_decrepify",
+  "tier": 2,
+  "name": "枯朽的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_decrepify",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_thirst_t1",
+  "kind": "prefix",
+  "group": "skill_thirst",
+  "tier": 1,
+  "name": "饥渴的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_thirst",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_thirst_t2",
+  "kind": "prefix",
+  "group": "skill_thirst",
+  "tier": 2,
+  "name": "嗜血的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_thirst",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_reanimate_t1",
+  "kind": "prefix",
+  "group": "skill_reanimate",
+  "tier": 1,
+  "name": "尸变的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_reanimate",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_reanimate_t2",
+  "kind": "prefix",
+  "group": "skill_reanimate",
+  "tier": 2,
+  "name": "起尸的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_reanimate",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_terror_t1",
+  "kind": "prefix",
+  "group": "skill_terror",
+  "tier": 1,
+  "name": "恐慌的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_terror",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_terror_t2",
+  "kind": "prefix",
+  "group": "skill_terror",
+  "tier": 2,
+  "name": "惊魂的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_terror",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ },
+ {
+  "id": "skill_curse_reach_t1",
+  "kind": "prefix",
+  "group": "skill_curse_reach",
+  "tier": 1,
+  "name": "咒延的",
+  "alvl": 1,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_curse_reach",
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "req_level": 1
+ },
+ {
+  "id": "skill_curse_reach_t2",
+  "kind": "prefix",
+  "group": "skill_curse_reach",
+  "tier": 2,
+  "name": "咒蔓的",
+  "alvl": 15,
+  "weight": 33,
+  "tags_allow": [
+   "weapon",
+   "caster",
+   "helm",
+   "amulet"
+  ],
+  "mods": [
+   {
+    "stat": "skill_curse_reach",
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "req_level": 13
+ }
+]

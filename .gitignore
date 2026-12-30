@@ -1,0 +1,13 @@
+/.godot/
+/.import/
+/exports/
+/builds/
+*.pck
+*.apk
+*.aab
+export_credentials.cfg
+/assets_original_backup/
+*.log
+__pycache__/
+Thumbs.db
+.DS_Store

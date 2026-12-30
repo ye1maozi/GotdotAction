@@ -1,0 +1,287 @@
+{
+ "name": "mine",
+ "title": "矿道",
+ "kind": "dungeon",
+ "void": "#060403",
+ "has_b": true,
+ "ground_weights_a": [
+  40,
+  30,
+  12,
+  10,
+  4,
+  4
+ ],
+ "ground_weights_b": [
+  38,
+  30,
+  12,
+  10,
+  5,
+  5
+ ],
+ "flip_ground": false,
+ "decal_density": 0.06,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "timber_prop",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 4,
+   "fade": true,
+   "file": "prop_timber_prop.png",
+   "w": 64,
+   "h": 72
+  },
+  {
+   "name": "ore_cart",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_ore_cart.png",
+   "w": 48,
+   "h": 36
+  },
+  {
+   "name": "coal_pile",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_coal_pile.png",
+   "w": 48,
+   "h": 28
+  },
+  {
+   "name": "boulder",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": false,
+   "file": "prop_boulder.png",
+   "w": 32,
+   "h": 28
+  },
+  {
+   "name": "vein_rock",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_vein_rock.png",
+   "w": 40,
+   "h": 36
+  },
+  {
+   "name": "bone_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "tag_board",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_tag_board.png",
+   "w": 48,
+   "h": 44
+  },
+  {
+   "name": "tag_board_b",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_tag_board_b.png",
+   "w": 48,
+   "h": 44
+  },
+  {
+   "name": "torch",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ffb860",
+   "glow_y": 40,
+   "flicker": true,
+   "light_radius": 150,
+   "file": "prop_torch.png",
+   "w": 32,
+   "h": 60
+  },
+  {
+   "name": "miner_crate",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_miner_crate.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "oil_keg",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_oil_keg.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "ore_vein",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_ore_vein.png",
+   "w": 40,
+   "h": 36
+  },
+  {
+   "name": "ore_vein_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_ore_vein_open.png",
+   "w": 40,
+   "h": 36
+  },
+  {
+   "name": "dead_miner",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_dead_miner.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "dead_miner_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_dead_miner_open.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "dust",
+   "file": "deco_dust.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "pebbles",
+   "file": "deco_pebbles.png"
+  },
+  {
+   "name": "coal_dust",
+   "file": "deco_coal_dust.png"
+  },
+  {
+   "name": "bones",
+   "file": "deco_bones.png"
+  }
+ ]
+}

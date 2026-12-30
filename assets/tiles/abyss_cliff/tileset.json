@@ -1,0 +1,353 @@
+{
+ "name": "abyss_cliff",
+ "title": "深渊断崖",
+ "kind": "outdoor",
+ "void": "#05040a",
+ "has_b": true,
+ "ground_weights_a": [
+  46,
+  36,
+  8,
+  6,
+  2,
+  2
+ ],
+ "ground_weights_b": [
+  46,
+  36,
+  8,
+  6,
+  2,
+  2
+ ],
+ "flip_ground": true,
+ "decal_density": 0.07,
+ "water": true,
+ "lava": false,
+ "abyss": true,
+ "water_low": false,
+ "flat_water": true,
+ "props": [
+  {
+   "name": "dead_tree",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_dead_tree.png",
+   "w": 32,
+   "h": 48
+  },
+  {
+   "name": "dead_tree_big",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": true,
+   "file": "prop_dead_tree_big.png",
+   "w": 64,
+   "h": 96
+  },
+  {
+   "name": "cliff_rock",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 4,
+   "fade": false,
+   "file": "prop_cliff_rock.png",
+   "w": 32,
+   "h": 28
+  },
+  {
+   "name": "boulder",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_boulder.png",
+   "w": 64,
+   "h": 48
+  },
+  {
+   "name": "shard",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_shard.png",
+   "w": 40,
+   "h": 56
+  },
+  {
+   "name": "bone_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "broken_sword",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_broken_sword.png",
+   "w": 24,
+   "h": 44
+  },
+  {
+   "name": "broken_sword_b",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_broken_sword_b.png",
+   "w": 24,
+   "h": 44
+  },
+  {
+   "name": "war_banner",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_war_banner.png",
+   "w": 40,
+   "h": 72
+  },
+  {
+   "name": "war_banner_b",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_war_banner_b.png",
+   "w": 40,
+   "h": 72
+  },
+  {
+   "name": "wreck_ribs",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_wreck_ribs.png",
+   "w": 96,
+   "h": 64
+  },
+  {
+   "name": "soul_lamp",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#9a7aff",
+   "glow_y": 40,
+   "flicker": true,
+   "light_radius": 150,
+   "file": "prop_soul_lamp.png",
+   "w": 32,
+   "h": 56
+  },
+  {
+   "name": "gate",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_gate.png",
+   "w": 96,
+   "h": 80
+  },
+  {
+   "name": "burrow",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "file": "prop_burrow.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "camp_urn",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_camp_urn.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "camp_crate",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_camp_crate.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "fallen_pack",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_fallen_pack.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "fallen_pack_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_fallen_pack_open.png",
+   "w": 40,
+   "h": 32
+  },
+  {
+   "name": "dead_watcher",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_dead_watcher.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "dead_watcher_open",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_dead_watcher_open.png",
+   "w": 64,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "moss",
+   "file": "deco_moss.png"
+  },
+  {
+   "name": "moss_b",
+   "file": "deco_moss_b.png"
+  },
+  {
+   "name": "scorch",
+   "file": "deco_scorch.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "pebbles",
+   "file": "deco_pebbles.png"
+  }
+ ]
+}

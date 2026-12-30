@@ -1,0 +1,350 @@
+{
+ "name": "foundry",
+ "title": "铸造厂",
+ "kind": "dungeon",
+ "void": "#060405",
+ "has_b": true,
+ "ground_weights_a": [
+  46,
+  26,
+  12,
+  8,
+  4,
+  4
+ ],
+ "ground_weights_b": [
+  46,
+  26,
+  12,
+  8,
+  4,
+  4
+ ],
+ "flip_ground": false,
+ "decal_density": 0.05,
+ "water": false,
+ "lava": false,
+ "abyss": false,
+ "water_low": false,
+ "flat_water": false,
+ "props": [
+  {
+   "name": "crucible",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": true,
+   "glow": "#ff7a30",
+   "glow_y": 44,
+   "flicker": true,
+   "light_radius": 130,
+   "file": "prop_crucible.png",
+   "w": 72,
+   "h": 72
+  },
+  {
+   "name": "gearwheel",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_gearwheel.png",
+   "w": 56,
+   "h": 56
+  },
+  {
+   "name": "anvil",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_anvil.png",
+   "w": 48,
+   "h": 36
+  },
+  {
+   "name": "pipes",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 3,
+   "fade": false,
+   "file": "prop_pipes.png",
+   "w": 56,
+   "h": 28
+  },
+  {
+   "name": "coal_pile",
+   "size": "small",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 2,
+   "fade": false,
+   "file": "prop_coal_pile.png",
+   "w": 48,
+   "h": 28
+  },
+  {
+   "name": "bone_pile",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 1,
+   "fade": false,
+   "file": "prop_bone_pile.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "fountain",
+   "size": "large",
+   "base": [
+    2,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_fountain.png",
+   "w": 72,
+   "h": 56
+  },
+  {
+   "name": "stranded_boat",
+   "size": "large",
+   "base": [
+    3,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "file": "prop_stranded_boat.png",
+   "w": 64,
+   "h": 44
+  },
+  {
+   "name": "marble_column",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_marble_column.png",
+   "w": 40,
+   "h": 80
+  },
+  {
+   "name": "bone_column",
+   "size": "large",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_bone_column.png",
+   "w": 40,
+   "h": 96
+  },
+  {
+   "name": "great_furnace",
+   "size": "building",
+   "base": [
+    3,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ff8a30",
+   "glow_y": 30,
+   "flicker": true,
+   "light_radius": 260,
+   "file": "prop_great_furnace.png",
+   "w": 160,
+   "h": 148
+  },
+  {
+   "name": "candelabra",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ffa040",
+   "glow_y": 36,
+   "flicker": true,
+   "light_radius": 150,
+   "file": "prop_candelabra.png",
+   "w": 32,
+   "h": 40
+  },
+  {
+   "name": "street_lamp",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "glow": "#ffb860",
+   "glow_y": 40,
+   "flicker": true,
+   "light_radius": 160,
+   "file": "prop_street_lamp.png",
+   "w": 32,
+   "h": 60
+  },
+  {
+   "name": "gate",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": true,
+   "file": "prop_gate.png",
+   "w": 96,
+   "h": 88
+  },
+  {
+   "name": "burrow",
+   "size": "building",
+   "base": [
+    0,
+    0
+   ],
+   "weight": 0,
+   "fade": false,
+   "flat": true,
+   "file": "prop_burrow.png",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "name": "slag_bucket",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_slag_bucket.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "mold_box",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_mold_box.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "foundry_safe",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_foundry_safe.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "foundry_safe_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_foundry_safe_open.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest.png",
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chest_open",
+   "size": "small",
+   "base": [
+    1,
+    1
+   ],
+   "weight": 0,
+   "fade": false,
+   "breakable": true,
+   "file": "prop_chest_open.png",
+   "w": 32,
+   "h": 32
+  }
+ ],
+ "decals": [
+  {
+   "name": "scorch",
+   "file": "deco_scorch.png"
+  },
+  {
+   "name": "slag",
+   "file": "deco_slag.png"
+  },
+  {
+   "name": "crack",
+   "file": "deco_crack.png"
+  },
+  {
+   "name": "filings",
+   "file": "deco_filings.png"
+  },
+  {
+   "name": "coal_dust",
+   "file": "deco_coal_dust.png"
+  }
+ ]
+}
