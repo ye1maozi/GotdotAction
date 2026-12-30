@@ -6,6 +6,14 @@
 *.apk
 *.aab
 export_credentials.cfg
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
 /assets_original_backup/
 *.log
 __pycache__/
