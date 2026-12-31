@@ -60,11 +60,10 @@ func populate(grid: MapGrid, def: Dictionary, parent: Node2D, lazy := false, cou
 	for c: Vector2i in grid.forks:
 		_fill(grid, def, parent, rng, c, &"", out)
 	_extra_elites(grid, def, parent, rng, out)
-	for cell in grid.encounter_pockets:
-		var at := MapGrid.center(cell)
-		var zone := grid.zone_at(at)
-		var pack := _pick_kinds(def, rng, zone)
-		_place(pack.kinds, pack.champion, false, at, zone, cell / MapGenerator.BLOCK, grid, parent, rng, out)
+	for pocket: Dictionary in grid.encounter_pockets:
+		var cell: Vector2i = pocket.cell
+		_place(pocket.kinds, false, false, MapGrid.center(cell), pocket.zone,
+			cell / MapGenerator.BLOCK, grid, parent, rng, out)
 	return out
 
 

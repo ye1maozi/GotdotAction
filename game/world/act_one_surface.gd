@@ -2,17 +2,24 @@ class_name ActOneSurface
 extends RefCounted
 
 const LAYOUT := "res://data/act_one_surface.json"
-const REVISION := 1
+const REVISION := 2
+const PREVIOUS_REVISION := 1
+const PREVIOUS_BOUNDS := {
+	&"town": Rect2i(144, 128, 96, 96),
+	&"wilds": Rect2i(0, 224, 224, 128),
+	&"fog_marsh": Rect2i(0, 0, 144, 160),
+	&"cloister": Rect2i(144, 64, 144, 64),
+}
 const LINKS := {
-	&"south_gate": {"a": &"town", "b": &"wilds", "at": Vector2i(192, 224), "normal": Vector2i.DOWN},
+	&"south_gate": {"a": &"town", "b": &"wilds", "at": Vector2i(192, 208), "normal": Vector2i.DOWN},
 	&"hunting_trail": {"a": &"wilds", "b": &"tusk_den", "at": Vector2i(224, 286), "normal": Vector2i.RIGHT},
 	&"ridge_pass": {"a": &"tusk_den", "b": &"bone_hills", "at": Vector2i(320, 224), "normal": Vector2i.UP},
 	&"grave_road": {"a": &"bone_hills", "b": &"graveyard", "at": Vector2i(324, 128), "normal": Vector2i.UP},
 	&"grave_gate": {"a": &"graveyard", "b": &"gravedigger_yard", "at": Vector2i(288, 44), "normal": Vector2i.LEFT},
 	&"marsh_pass": {"a": &"gravedigger_yard", "b": &"fog_marsh", "at": Vector2i(144, 24), "normal": Vector2i.LEFT},
 	&"east_gate": {"a": &"town", "b": &"bone_hills", "at": Vector2i(240, 176), "normal": Vector2i.RIGHT},
-	&"west_gate": {"a": &"town", "b": &"fog_marsh", "at": Vector2i(144, 148), "normal": Vector2i.LEFT},
-	&"north_gate": {"a": &"town", "b": &"cloister", "at": Vector2i(192, 128), "normal": Vector2i.UP},
+	&"west_gate": {"a": &"town", "b": &"fog_marsh", "at": Vector2i(144, 169), "normal": Vector2i.LEFT},
+	&"north_gate": {"a": &"town", "b": &"cloister", "at": Vector2i(192, 160), "normal": Vector2i.UP},
 }
 
 static var _layout := {}
@@ -21,6 +28,10 @@ static var _previews: Dictionary[StringName, MapGrid] = {}
 
 static func has_region(id: StringName) -> bool:
 	return id in RegionDefs.WALK_ROUTE
+
+
+static func previous_bounds(grid: MapGrid) -> Rect2i:
+	return PREVIOUS_BOUNDS.get(grid.region, Rect2i(grid.origin_cell, grid.size))
 
 
 static func link_between(a: StringName, b: StringName) -> StringName:
@@ -73,7 +84,10 @@ static func make_grid(id: StringName) -> MapGrid:
 		g.side_entries[&"watch_crypt"] = MapGrid.center(entrance)
 		g.markers.append({"type": &"Prop", "cell": entrance, "arg": "stairs_down"})
 	for pocket: Array in row.get("pockets", []):
-		g.encounter_pockets.append(_cell(pocket))
+		var kinds: Array[StringName] = []
+		for kind: String in pocket[3]:
+			kinds.append(StringName(kind))
+		g.encounter_pockets.append({"cell": _cell(pocket), "zone": int(pocket[2]), "kinds": kinds})
 	for block: Array in row.route:
 		g.route.append(_cell(block))
 	for block: Array in row.forks:

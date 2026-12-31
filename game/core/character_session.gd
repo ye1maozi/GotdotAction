@@ -276,10 +276,36 @@ func _map_fog_bits(grid: MapGrid) -> PackedByteArray:
 	if hero.is_empty() or tier() != 0 or RegionDefs.act_of(grid.region) != 0:
 		return PackedByteArray()
 	var fog: Dictionary = progress().get("map_fog", {}).get(String(grid.region), {})
-	if fog.get("layout", "") != _fog_layout(grid):
+	if fog.is_empty():
 		return PackedByteArray()
 	var bits := Marshalls.base64_to_raw(String(fog.get("bits", "")))
-	return bits if bits.size() == ((grid.size.x * grid.size.y + 7) >> 3) else PackedByteArray()
+	if fog.get("layout", "") == _fog_layout(grid):
+		return bits if bits.size() == ((grid.size.x * grid.size.y + 7) >> 3) else PackedByteArray()
+	return _migrate_surface_fog(grid, fog, bits)
+
+
+func _migrate_surface_fog(grid: MapGrid, fog: Dictionary, bits: PackedByteArray) -> PackedByteArray:
+	if grid.layout_revision != ActOneSurface.REVISION or bits.is_empty():
+		return PackedByteArray()
+	var old_bounds := ActOneSurface.previous_bounds(grid)
+	var old_layout := "%d/%d/%d/%d" % [ActOneSurface.PREVIOUS_REVISION, grid.seed, old_bounds.size.x, old_bounds.size.y]
+	if fog.get("layout", "") != old_layout or bits.size() != ((old_bounds.get_area() + 7) >> 3):
+		return PackedByteArray()
+	var overlap := old_bounds.intersection(Rect2i(grid.origin_cell, grid.size))
+	var migrated := PackedByteArray()
+	migrated.resize((grid.size.x * grid.size.y + 7) >> 3)
+	for y in range(overlap.position.y, overlap.end.y):
+		var old_index := (y - old_bounds.position.y) * old_bounds.size.x + overlap.position.x - old_bounds.position.x
+		var new_index := (y - grid.origin_cell.y) * grid.size.x + overlap.position.x - grid.origin_cell.x
+		for x in overlap.size.x:
+			var src := old_index + x
+			var dst := new_index + x
+			if (bits[src >> 3] & (1 << (src & 7))) != 0:
+				migrated[dst >> 3] |= 1 << (dst & 7)
+	fog.layout = _fog_layout(grid)
+	fog.bits = Marshalls.raw_to_base64(migrated)
+	mark_dirty()
+	return migrated
 
 
 func _fog_layout(grid: MapGrid) -> String:

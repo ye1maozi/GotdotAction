@@ -936,6 +936,7 @@ func _apply_region(lv: Level, walking := false) -> void:
 			_truth_show.call_deferred()
 	var places: Array = []
 	if RegionDefs.is_town(lv.region):
+		places.append_array(_stream.town_gate_labels(lv))
 		var sm := _facility_marker(&"stash")
 		if not sm.is_empty():
 			places.append({"pos": lv.position + MapGrid.center(sm.cell) + Vector2(0, 8), "title": "共享仓库", "role": "所有角色共用"})

@@ -343,6 +343,16 @@ func seamless_route() -> void:
 	check(town.grid.roads.size() == 4, "Greystone has four physical outlets")
 	check(not world._stream._unlocked(&"east_gate") and not world._stream._unlocked(&"west_gate") and not world._stream._unlocked(&"north_gate"), "Town shortcuts start locked")
 	await frames()
+	var north_gate := town.road_world(&"cloister")
+	check(north_gate.distance_to(town.position + town.grid.start) < 20 * MapGrid.TILE,
+		"The closed north gate is close to the village square")
+	world.player.global_position = north_gate + Vector2(0, 52)
+	await wait_for_region(&"cloister")
+	Input.action_press(&"move_up")
+	await frames(35)
+	Input.action_release(&"move_up")
+	check(world.level == town and world.player.global_position.y > north_gate.y, "The north gate blocks walking before Catacombs III")
+	await shot("seam_north_locked")
 	var village_gate := town.road_world(&"wilds")
 	world.player.global_position = village_gate - Vector2(0, 56)
 	await wait_for_region(&"wilds")
@@ -371,6 +381,33 @@ func seamless_route() -> void:
 	await shot("seam_town_wilds")
 	await walk_across(&"wilds", &"move_down")
 	check(world.level == wilds and world.player.get_parent() == wilds.actors, "Walk into preloaded Wilds")
+	var started := world.session_time
+	Input.action_press(&"move_down")
+	for i in 170:
+		if wilds.encounter.living_monsters().any(func(m: Monster) -> bool: return m.kind == &"imp" and m.aware):
+			break
+		await frames(1)
+	Input.action_release(&"move_down")
+	check(wilds.encounter.living_monsters().any(func(m: Monster) -> bool: return m.kind == &"imp" and m.aware) and world.session_time - started < 3.0,
+		"The first three-imp patrol responds within three seconds on foot from the south gate")
+	print("CHECK First Wilds encounter seconds=", snappedf(world.session_time - started, 0.01))
+	await shot("seam_wilds_first_patrol")
+	var approach := world.player.global_position
+	var field_center := village_gate + Vector2(0, 10.5 * MapGrid.TILE)
+	for direction: StringName in [&"move_left", &"move_right"]:
+		var side := -1.0 if direction == &"move_left" else 1.0
+		world.player.global_position = field_center
+		await frames(1)
+		Input.action_press(direction)
+		for i in 300:
+			if side * (world.player.global_position.x - field_center.x) >= 16 * MapGrid.TILE:
+				break
+			await frames(1)
+		Input.action_release(direction)
+		check(world.level == wilds and side * (world.player.global_position.x - field_center.x) >= 16 * MapGrid.TILE,
+			"The field just past the south gate opens at least 16 walkable tiles on each side (%s)" % direction)
+		await shot("seam_wilds_open_field_" + String(direction))
+	world.player.global_position = approach
 	await walk_across(&"town", &"move_up")
 	check(world.level == town, "Walk back into the same town")
 	world.hud.toggle_big_map()
@@ -563,18 +600,29 @@ func legacy_surface_fog() -> void:
 	var hero := SaveManager.make_character("Older map save", "mage")
 	hero.intro_done = true
 	var legacy_save := CharacterSession.new(hero, {})
+	var wild_interior := Vector2.INF
 	for id: StringName in [&"wilds", &"bone_hills"]:
 		var grid := ActOneSurface.preview(id)
+		var old_bounds := ActOneSurface.previous_bounds(grid)
+		var old_grid := MapGrid.new(old_bounds.size.x, old_bounds.size.y)
+		old_grid.region = id
+		old_grid.seed = grid.seed
+		old_grid.layout_revision = ActOneSurface.PREVIOUS_REVISION
 		var seen := PackedByteArray()
-		seen.resize(grid.cells.size())
-		var cell: Vector2i = grid.size / 2 if id == &"wilds" else grid.roads[&"town"].cell
-		seen[cell.y * grid.size.x + cell.x] = 1
-		legacy_save.remember_map_fog(grid, seen)
+		seen.resize(old_grid.cells.size())
+		var cell: Vector2i = old_grid.size / 2 if id == &"wilds" else grid.roads[&"town"].cell
+		seen[cell.y * old_grid.size.x + cell.x] = 1
+		legacy_save.remember_map_fog(old_grid, seen)
+		if id == &"wilds":
+			wild_interior = MapGrid.center(old_bounds.position + cell)
 	main._enter(hero, false)
 	world = main._screen
 	await frames()
 	check(world.hud.big_map._visible_regions().size() == 2 and world._session.has_surface_visit(&"wilds"),
 		"Older saves recover areas with interior exploration and hide areas with only border fog")
+	var restored := world.hud.minimap.region_at(wild_interior)
+	check(restored != null and restored.is_seen(MapGrid.cell_of(wild_interior - restored.origin)),
+		"Older fog is migrated by world position after moving the south gate")
 	print("CHECK Legacy fog migration")
 
 

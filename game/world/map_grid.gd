@@ -30,7 +30,7 @@ var origin_cell := Vector2i.ZERO
 var layout_revision := 0
 var roads: Dictionary[StringName, Dictionary] = {}
 var road_cells: Array[Rect2i] = []
-var encounter_pockets: Array[Vector2i] = []
+var encounter_pockets: Array[Dictionary] = []
 
 
 func has_roads() -> bool:
@@ -51,12 +51,13 @@ func roads_connected() -> bool:
 
 
 func paint_at(c: Vector2i) -> int:
-	if not inside(c):
+	if not inside(c) and has_roads():
 		for road: Dictionary in roads.values():
 			var normal: Vector2i = road.normal
 			var delta: Vector2i = c - road.cell
 			if delta.x * normal.x + delta.y * normal.y > 0 and absi(delta.x * normal.y - delta.y * normal.x) <= ROAD_HALF_WIDTH:
 				return GROUND_A
+		return VOID
 	return at(c)
 
 

@@ -152,8 +152,11 @@ func _has_interior_fog(grid: MapGrid, seen: PackedByteArray) -> bool:
 		return false
 	# Fog near an edge may come from a player who was still in the neighboring area.
 	var margin := Minimap.REVEAL_RADIUS + 1
-	for y in range(margin, grid.size.y - margin):
-		for x in range(margin, grid.size.x - margin):
+	var interior := Rect2i(grid.origin_cell, grid.size).grow(-margin)
+	interior = interior.intersection(ActOneSurface.previous_bounds(grid).grow(-margin))
+	interior.position -= grid.origin_cell
+	for y in range(interior.position.y, interior.end.y):
+		for x in range(interior.position.x, interior.end.x):
 			if seen[y * grid.size.x + x]:
 				return true
 	return false
@@ -177,9 +180,7 @@ func request_road(destination: StringName) -> void:
 		return
 	var road := source.grid.roads[destination]
 	if not _unlocked(road.id):
-		var hint: String = {&"south_gate": "先把村口的小鬼打退", &"east_gate": "近路需要从枯骨丘陵侧打开",
-			&"west_gate": "西堤需要从灰雾沼泽侧打开", &"north_gate": "先清理地下墓穴第三层"}.get(road.id, "先完成本区的关底战斗")
-		host.hud.show_toast(hint, 2.0)
+		host.hud.show_toast(_gate_hint(road.id), 2.0)
 		return
 	if navigation.levels.has(destination):
 		_update_roads()
@@ -310,6 +311,22 @@ func _unlock_nearby_shortcut(lv: Level) -> void:
 
 func _gate_name(key: StringName) -> String:
 	return {&"south_gate": "南门", &"east_gate": "东门", &"west_gate": "西堤", &"north_gate": "北门"}.get(key, "")
+
+
+func _gate_hint(key: StringName) -> String:
+	return {&"south_gate": "先把村口的小鬼打退", &"east_gate": "从枯骨丘陵侧打开",
+		&"west_gate": "从灰雾沼泽侧打开", &"north_gate": "清理地下墓穴第三层后开放"}.get(key, "先完成本区的关底战斗")
+
+
+func town_gate_labels(lv: Level) -> Array[Dictionary]:
+	var labels: Array[Dictionary] = []
+	for neighbor: StringName in lv.grid.roads:
+		var road := lv.grid.roads[neighbor]
+		var destination: String = RegionDefs.get_def(neighbor).title
+		var description := destination if road.id == &"south_gate" or _unlocked(road.id) else _gate_hint(road.id)
+		labels.append({"pos": lv.road_world(neighbor) - Vector2(road.normal) * 32.0,
+			"title": _gate_name(road.id), "role": description})
+	return labels
 
 
 func _update_roads() -> void:
